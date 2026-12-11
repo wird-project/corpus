@@ -1,0 +1,10 @@
+# The Qurʾān corpus row. The Qurʾān itself is fetched from Quran Foundation by `bun src/cli.ts quran`,
+# never stored here. translations.<lang>.resource names the Content Sync translation each published
+# language gets.
+name: "القُرْآن"
+description: "القُرْآنُ الكَرِيمُ — مُصْحَفُ المَدِينَةِ النَّبَوِيَّةِ، طَبْعَةُ ١٤٢١هـ."
+translations:
+  en:
+    name: "Qurʾān"
+    description: "Qurʾān — Madinah muṣḥaf, 1421H print. Translation: Saheeh International."
+    resource: 20

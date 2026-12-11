@@ -1,0 +1,12 @@
+id: 81
+text: "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نَافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً (إذا أصبحَ)"
+hadith: [295, 68]
+citations:
+  - "حسّن إسناده عبد القادر وشعيب الأرناؤوط في تحقيق زاد المعاد، ٢/ ٣٧٥"
+translations:
+  en:
+    text: "O Allah, I ask You for knowledge that is of benefit, a good provision, and deeds that will be accepted. (Recite in Arabic upon rising in the morning.)"
+    transliteration: "Allāhumma innī as'aluka `ilman nāfi`a, wa rizqan ṭayyiba, wa `amalan mutaqabbala."
+    citations:
+      - "Ibn Al-Qayyim 2/375"
+    checked: { text: "b27855c5", transliteration: "b27855c5", citation.0: "268740e9" }

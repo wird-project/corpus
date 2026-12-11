@@ -1,0 +1,20 @@
+id: 4001
+book_item: 40
+name: "دعاء من أصابه شك في الإيمان"
+translations:
+  en:
+    name: "For one afflicted with doubt in his faith"
+    checked: { name: "82efe661" }
+practices:
+  - id: 400101
+    selection: { kind: dhikr, dhikr_id: 113 }
+    goal: null
+    proof: [257]
+  - id: 400102
+    selection: { kind: dhikr, dhikr_id: 114 }
+    goal: null
+    proof: []
+  - id: 400103
+    selection: { kind: quran_ayah, ref: "57:3" }
+    goal: null
+    proof: [114]

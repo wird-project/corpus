@@ -1,0 +1,14 @@
+id: 142
+text: "اللَّهُمَّ اغْفِرْ لَهُ اللَّهُمَّ ثَبِّتْهُ"
+hadith: [261]
+citations:
+  - "الحاكم وصححه، ووافقه الذهبي ١/ ٣٧٠"
+  - "وافقه الذهبي"
+translations:
+  en:
+    text: "O Allah, forgive him. O Allah, strengthen him."
+    transliteration: "Allāhumma’ghfir lah Allāhumma thabbit’h."
+    citations:
+      - "Al-Hakim 1/370 who graded it authentic"
+      - "Ath-Thahabi agreed"
+    checked: { text: "c6fab64d", transliteration: "c6fab64d", citation.0: "f7a3dcf2", citation.1: "0d5880d1" }

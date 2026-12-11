@@ -1,0 +1,36 @@
+id: 1901
+book_item: 19
+name: "دعاء السجود"
+translations:
+  en:
+    name: "While prostrating"
+    checked: { name: "641235e9" }
+practices:
+  - id: 190101
+    selection: { kind: dhikr, dhikr_id: 37 }
+    goal: { count: 3, open: false }
+    proof: [334, 32, 335, 281]
+  - id: 190102
+    selection: { kind: dhikr, dhikr_id: 38 }
+    goal: null
+    proof: [33, 34]
+  - id: 190103
+    selection: { kind: dhikr, dhikr_id: 39 }
+    goal: null
+    proof: [35]
+  - id: 190104
+    selection: { kind: dhikr, dhikr_id: 243 }
+    goal: null
+    proof: [28]
+  - id: 190105
+    selection: { kind: dhikr, dhikr_id: 40 }
+    goal: null
+    proof: [38, 282]
+  - id: 190106
+    selection: { kind: dhikr, dhikr_id: 41 }
+    goal: null
+    proof: [42]
+  - id: 190107
+    selection: { kind: dhikr, dhikr_id: 42 }
+    goal: null
+    proof: [43]

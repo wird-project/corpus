@@ -1,0 +1,12 @@
+id: 97
+text: "يقوم يصلي إن أراد ذلك.ويَقُومُ يُصَلِّي إِنْ أَرَادَ ذَلِكَ."
+note: "ما يفعل من رأى الرؤيا أو الحلم"
+citations:
+  - "مسلم، ٤/ ١٧٧٣"
+translations:
+  en:
+    text: "Get up and pray if you desire to do so."
+    note: "Upon seeing a good dream or a bad dream"
+    citations:
+      - "Muslim 4/1773"
+    checked: { text: "504970d7", note: "1439e381", citation.0: "83112939" }

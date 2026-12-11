@@ -1,0 +1,72 @@
+# The release files
+
+A release holds one SQLite file per published language, `corpus-<lang>.sqlite`, and `corpus-manifest.json`. Each file holds the dhikr and hadith corpora and every Collection, Program and Practice in Arabic, and that language's strings, so an app needs only its reader's language's file.
+
+`corpus-ar.sqlite` holds the Arabic only. Every other language's file has the same Arabic tables, byte for byte, plus its translation tables, keyed by the same ids. JOIN them in the one file:
+
+```sql
+SELECT p.name, t.name AS name_en
+FROM program p LEFT JOIN program_translation t ON t.program_id = p.id;
+```
+
+Ids are numbers. They never change, and an id is never reused for something else. An empty Arabic field is stored as NULL.
+
+Every file has a `meta` table (`key`, `value`) with `format_version`, `language` (the file's language), `release` and `released` (the date of the commit the release was built from, `YYYY-MM-DD`; from release 5). `PRAGMA user_version` is the format version too.
+
+## The Arabic tables: the corpora
+
+| Table | Columns |
+| --- | --- |
+| `corpus` | `source` (`Dhikr` or `Hadith`), `name`, `description` |
+| `dhikr` | `id`, `text`, `text_search` (no tashkīl), `from_ayah_id`, `to_ayah_id` (surah × 1000 + āyah, when the dhikr is Qurʾān) |
+| `dhikr_note` | `dhikr_id`, `text`: the Arabic note of a note-backed dhikr |
+| `dhikr_citation` | `dhikr_id`, `position`, `citation` |
+| `hadith` | `id`, `matn`, `matn_search` (no tashkīl), `reference` |
+| `dhikr_hadith` | `dhikr_id`, `hadith_id`: the hadith a dhikr rests on |
+
+A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arabic or in a translation).
+
+## The Arabic tables: the Collections
+
+| Table | Columns |
+| --- | --- |
+| `collection` | `id`, `position` (order among Collections), `colour`, `name`, `name_meaning`, `author`, `description` |
+| `program` | `id`, `collection_id`, `position` (order in its Collection), `book_item` (the item's number in the book), `name`, `schedule` |
+| `practice` | `id`, `program_id`, `position` (order in its Program), `selection`, `goal`, `proof` |
+
+`schedule`, `selection`, `goal` and `proof` are JSON:
+
+- `schedule`: `{ resets, daily?: { from, to }, weekly?: { days }, monthly?: { hijri_days }, yearly?: { hijri_months } }`, where `from` and `to` are `{ anchor, offset_minutes }`. NULL means the Program is occasional.
+- `selection`: `{ kind, … }`, one of `dhikr` (`dhikr_id`), `quran_ayah` (`ayah_id`), `quran_ayah_range` (`from_ayah_id`, `to_ayah_id`), `quran_surah` (`surah_id`), `quran_juz` (`juz_id`), `quran_surah_range` (`start_surah_id`, `count`), `quran_juz_range` (`start_juz_id`, `count`).
+- `goal`: `{ count, open }`, or NULL.
+- `proof`: an array of hadith ids.
+
+`dhikr_id` and the hadith ids point into the `dhikr` and `hadith` tables of the same file.
+
+## The translation tables, for a language other than Arabic
+
+| Table | Key | Columns |
+| --- | --- | --- |
+| `corpus_translation` | `source` | `name`, `description` |
+| `dhikr_translation` | `dhikr_id` | `text`, `transliteration` (at least one is set) |
+| `dhikr_note_translation` | `dhikr_id` | `text` |
+| `dhikr_citation_translation` | `dhikr_id`, `position` | `citation` |
+| `hadith_translation` | `hadith_id` | `reference` |
+| `collection_translation` | `collection_id` | `name`, `name_meaning`, `author`, `description` |
+| `program_translation` | `program_id` | `name` |
+
+## `corpus-manifest.json`
+
+```json
+{
+  "format_version": 1,
+  "release": 4,
+  "files": [{ "name": "corpus-ar.sqlite", "lang": "ar", "sha256": "…", "bytes": 1142784 }],
+  "max_ids": { "dhikr": 292, "hadith": 352, "collection": 1, "program": 13001, "practice": 1300111 },
+  "languages": { "ar": { "state": "published" }, "en": { "state": "published" }, "fr": { "state": "draft" } }
+}
+```
+
+`files` lists every file of the release: one per published language. `languages` lists every language in `languages.yaml` with its state, drafts included; a draft has no file yet. `max_ids` is the highest id of each kind in this release or any before it. `format_version` changes only when the app has to change to read the files.
+
+Releases 1–4 name the manifest `manifest.json` and have no `languages`, and their files have no `released`. Releases 2 and 3 split the tables between `adhkar-<lang>.sqlite` (the corpora) and `collections-<lang>.sqlite` (the Collections); release 2 names its Arabic files `adhkar.sqlite` and `collections.sqlite`, and its other languages' files hold the translation tables only. Their manifests and `meta` tables also give each file a `kind`, `adhkar` or `collections`.

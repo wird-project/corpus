@@ -1,0 +1,20 @@
+id: 5101
+book_item: 51
+name: "دعاء المريض الذي يئس من حياته"
+translations:
+  en:
+    name: "When the sick have renounced all hope of life"
+    checked: { name: "4c99f16d" }
+practices:
+  - id: 510101
+    selection: { kind: dhikr, dhikr_id: 129 }
+    goal: null
+    proof: [122]
+  - id: 510102
+    selection: { kind: dhikr, dhikr_id: 130 }
+    goal: null
+    proof: [123]
+  - id: 510103
+    selection: { kind: dhikr, dhikr_id: 131 }
+    goal: null
+    proof: [124, 125]

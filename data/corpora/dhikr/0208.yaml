@@ -1,0 +1,14 @@
+id: 208
+text: "خير الدعاء دعاء يوم عرفة ، وخيرُ ما قلت أنا والنبيُّون من قبلي :\nلا إله إلا الله وحدهُ لا شريك لهُ ، لهُ الملكُ ولهُ الحمدُ وهو على كل شيء قدير."
+hadith: [207]
+citations:
+  - "حسنه الألباني في صحيح الترمذي، ٣/ ١٨٤"
+  - "في سلسلة الأحاديث الصحيحة، ٤/ ٦"
+translations:
+  en:
+    text: "None has the right to be worshipped but Allah Alone, Who has no partner. His is the dominion and His is the praise, and He is Able to do all things."
+    transliteration: "The Prophet (ﷺ) said: The best invocation is that of the Day of Arafat, and the best that anyone can say is what I and the Prophets before me have said: Lā 'ilāha 'illallāhu waḥdahu lā sharīka lahu, lahul-mulku wa lahul-ḥamdu wa huwa `alā kulli shay'in qadīr."
+    citations:
+      - "Al-Albani graded it good in Sahih At-Tirmidhi 3/184,"
+      - "and also Silsilatul-'Ahadith As-Sahihah 4/6"
+    checked: { text: "62984a37", transliteration: "62984a37", citation.0: "0b4a367a", citation.1: "b9503d0a" }

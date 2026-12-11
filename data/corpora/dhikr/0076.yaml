@@ -1,0 +1,13 @@
+id: 76
+text: "يا حَـيُّ يا قَيّـومُ بِـرَحْمَـتِكِ أَسْتَـغـيث ، أَصْلِـحْ لي شَـأْنـي كُلَّـه ، وَلا تَكِلـني إِلى نَفْـسي طَـرْفَةَ عَـين"
+note: "أذكار الصباح والمساء"
+citations:
+  - "الحاكم وصححه، ووافقه الذهبي، ١/ ٥٤٥، وانظر: صحيح الترغيب والترهيب، ١/ ٢٧٣"
+translations:
+  en:
+    text: "O Ever-Living One, O Eternal One, by Your mercy I call on You to set right all my affairs. Do not place me in charge of my soul even for the blinking of an eye (i.e. a moment)."
+    transliteration: "Yā Ḥayyu yā Qayyūmu biraḥmatika astaghīth aṣlih lī sha'nī kullah wa lā takilnī ilā nafsī ṭarfata `ayn."
+    note: "In the morning and evening"
+    citations:
+      - "Al-Hakim 1/545, see Albani, Sahihut-Targhib wat-Tarhib, 1/273"
+    checked: { text: "5f06e34d", transliteration: "5f06e34d", note: "cc817823", citation.0: "5219340c" }

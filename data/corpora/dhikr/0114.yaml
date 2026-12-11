@@ -1,0 +1,13 @@
+id: 114
+text: "يقول\" آمنت بالله ورسله\""
+note: "دعاء من أصابه شك في الإيمان"
+citations:
+  - "مسلم، ١/ ١١٩ - ١٢٠، برقم ١٣٤"
+translations:
+  en:
+    text: "(Say:) I believe in Allah and His Messengers."
+    transliteration: "Āmantu billāhi wa Rusulih."
+    note: "For one afflicted with doubt in his faith"
+    citations:
+      - "Muslim, 1/119-20"
+    checked: { text: "04532194", transliteration: "04532194", note: "82efe661", citation.0: "25210d11" }

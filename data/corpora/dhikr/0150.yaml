@@ -1,0 +1,8 @@
+id: 150
+text: "اللّهُمَّ صَيِّـباً نافِـعاً"
+hadith: [142]
+translations:
+  en:
+    text: "O Allah, (bring) beneficial rain clouds."
+    transliteration: "Allāhumma ṣayyiban nāfi`a."
+    checked: { text: "ec3b051f", transliteration: "ec3b051f" }

@@ -1,0 +1,16 @@
+id: 242
+text: "وَقَالَ صلى الله عليه وسلم: مَنْ قَالَ (أَسْتَغْفِرُ اللَّهَ الْعَظيمَ الَّذِي لاَ إِلَهَ إِلاَّ هُوَ الْحَيُّ القَيّوُمُ وَأَتُوبُ إِلَيهِ)، غَفَرَ اللَّهُ لَهُ وَإِنْ كَانَ فَرَّ مِنَ الزَّحْفِ."
+hadith: [237, 238]
+citations:
+  - "الحاكم وصححه"
+  - "وافقه الذهبي، ١/ ٥١١"
+  - "صححه الألباني، انظر: صحيح الترمذي، ٣/ ١٨٢، وجامع الأصول لأحاديث الرسول ﷺ، ٤/ ٣٨٩ - ٣٩٠ بتحقيق الأرناؤوط"
+translations:
+  en:
+    text: "Allah's Messenger (ﷺ) said: Whoever says: I seek the forgiveness of Allah the Mighty, Whom there is none worthy of worship except Him, the Living, the Eternal, and I repent to Him, Allah will forgive him even if he has deserted the army's ranks."
+    transliteration: "Allah's Messenger (ﷺ) said: Whoever says: Astaghfirullāha ‘l-'Aẓīm alladhi lā ilāha illā huwa ‘l-ḥayyul-Qayyūm wa atūbu ilayh."
+    citations:
+      - "Al-Hakim who declared it authentic"
+      - "Ath-Thahabi agreed with him 1/511."
+      - "Al-Albani graded it authentic in Sahih At-Tirmidhi 3/182. See also Jami'ul-'Usool li-'Ahdaith Ar-Rasool 4/ 389-90 checked by Al-Arna'ut"
+    checked: { text: "8df91ebf", transliteration: "8df91ebf", citation.0: "071c2a37", citation.1: "eb6d376a", citation.2: "7d5a1c7c" }

@@ -1,0 +1,12 @@
+id: 129
+text: "أللّهُـمَّ اغْفِـرْ لي وَارْحَمْـني وَأَلْحِقْـني بِالرَّفـيقِ الأّعْلـى"
+hadith: [122]
+citations:
+  - "البخاري، ٧/ ١٠"
+translations:
+  en:
+    text: "O Allah, forgive me and have mercy upon me, and join me with the highest companions (in Paradise)."
+    transliteration: "Allāhumma’ghfir lī warḥamnī wa alḥiqnī bir-rafīqi ‘l-'A`alā."
+    citations:
+      - "Al-Bukhari7/10"
+    checked: { text: "c87bd760", transliteration: "c87bd760", citation.0: "c917e6bb" }

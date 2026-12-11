@@ -1,0 +1,12 @@
+id: 167
+text: "يَهْـديكُـمُ اللهُ وَيُصْـلِحُ بالَـكُم"
+hadith: [163, 302, 164]
+citations:
+  - "انظر: صحيح الترمذي، ٢/ ٣٥٤"
+translations:
+  en:
+    text: "May Allah guide you and set your affairs in order"
+    transliteration: "Yahdīkumullāhu wa yuṣliḥu bālakum."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 2/354"
+    checked: { text: "1e747340", transliteration: "1e747340", citation.0: "f011754c" }

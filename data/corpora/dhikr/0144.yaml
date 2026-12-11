@@ -1,0 +1,12 @@
+id: 144
+text: "اللّهُـمَّ إِنَّـي أَسْـأَلُـكَ خَيْـرَها، وَأَعـوذُ بِكَ مِنْ شَـرِّها"
+hadith: [352, 262]
+citations:
+  - "انظر: صحيح ابن ماجه، ٢/ ٣٠٥"
+translations:
+  en:
+    text: "O Allah, I ask You for the good of it, and seek refuge in You against its evil."
+    transliteration: "Allāhumma innī as'aluka khayrahā, wa a`ūdhu bika min sharrihā."
+    citations:
+      - "See also Al-Albani, Sahih Ibn Majah 2/305"
+    checked: { text: "8d15c4ef", transliteration: "8d15c4ef", citation.0: "dd797dbb" }

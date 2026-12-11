@@ -1,0 +1,12 @@
+id: 7401
+book_item: 74
+name: "دعاء الصائم إذا حضر الطعام ولم يفطر"
+translations:
+  en:
+    name: "By one fasting when presented with food and does not break his fast"
+    checked: { name: "f9080cd0" }
+practices:
+  - id: 740101
+    selection: { kind: dhikr, dhikr_id: 163 }
+    goal: null
+    proof: [158]

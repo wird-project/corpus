@@ -1,0 +1,20 @@
+id: 3601
+book_item: 36
+name: "دعاء لقاء العدو وذي السلطان"
+translations:
+  en:
+    name: "Upon encountering an enemy or those of authority"
+    checked: { name: "72b7d558" }
+practices:
+  - id: 360101
+    selection: { kind: dhikr, dhikr_id: 107 }
+    goal: null
+    proof: [108]
+  - id: 360102
+    selection: { kind: dhikr, dhikr_id: 108 }
+    goal: null
+    proof: [109, 322]
+  - id: 360103
+    selection: { kind: dhikr, dhikr_id: 290 }
+    goal: null
+    proof: [110]

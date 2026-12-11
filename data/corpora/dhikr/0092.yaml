@@ -1,0 +1,15 @@
+id: 92
+text: "اللّهُـمَّ عالِـمَ الغَـيْبِ وَالشّـهادَةِ فاطِـرَ السّماواتِ وَالأرْضِ رَبَّ كـلِّ شَـيءٍ وَمَليـكَه أَشْهَـدُ أَنْ لا إِلـهَ إِلاّ أَنْت أَعـوذُ بِكَ مِن شَـرِّ نَفْسـي وَمِن شَـرِّ الشَّيْـطانِ وَشِـرْكِه وَأَنْ أَقْتَـرِفَ عَلـى نَفْسـي سوءاً أَوْ أَجُـرَّهُ إِلـى مُسْـلِم"
+note: "أذكار النوم"
+citations:
+  - "أبو داود، ٤/ ٣١٧"
+  - "انظر: صحيح الترمذي ٣/ ١٤٢"
+translations:
+  en:
+    text: "O Allah, Knower of the unseen and the evident, Maker of the heavens and the earth, Lord of everything and its Master, I bear witness that there is none worthy of worship but You. I seek refuge in You from the evil of my soul, and from the evil of Satan and his helpers. (I seek refuge in You) from bringing evil upon my soul and from harming any Muslim."
+    transliteration: "Allāhumma `ālima ‘l-ghaybi wash-shahādah, fātiras-samāwāti wa ‘l-ardh, Rabba kulli shay'in wa malīkah, ash-hadu an lā ilāha illā ant, a`ūdhu bika min sharri nafsī, wa min sharrish-shayṭāni wa shirkih, wa an aqtarifa `alā nafsī sū'an, aw ajurrahu ilā Muslim."
+    note: "Before sleeping"
+    citations:
+      - "Abu Dawud 4/317."
+      - "See also Al-Albani, SahihAt-Tirmidhi 3/142"
+    checked: { text: "502f804c", transliteration: "502f804c", note: "44c461fe", citation.0: "dde8c9a7", citation.1: "7669721b" }

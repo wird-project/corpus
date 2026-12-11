@@ -1,0 +1,24 @@
+id: 98
+text: "اللّهُـمَّ اهْـدِنـي فـيمَنْ هَـدَيْـت، وَعـافِنـي فـيمَنْ عافَـيْت، وَتَوَلَّـني فـيمَنْ تَوَلَّـيْت، وَبارِكْ لـي فـيما أَعْطَـيْت، وَقِـني شَرَّ ما قَضَـيْت، فَإِنَّـكَ تَقْـضي وَلا يُقْـضى عَلَـيْك ، إِنَّـهُ لا يَـذِلُّ مَنْ والَـيْت، [ وَلا يَعِـزُّ مَن عـادَيْت ]، تَبـارَكْـتَ رَبَّـنا وَتَعـالَـيْت"
+hadith: [97, 98, 99, 100]
+citations:
+  - "أحمد، برقم ١٧١٨"
+  - "الدارمي، برقم ١٥٩٢"
+  - "الحاكم، ٣/ ١٧٢"
+  - "البيهقي، ٢/ ٢٠٩"
+  - "صحيح الترمذي، ١/ ١٤٤"
+  - "صحيح ابن ماجه، ١/ ١٩٤"
+  - "إرواء الغليل للألباني، ٢/ ١٧٢"
+translations:
+  en:
+    text: "O Allah, guide me with those whom You have guided, and strengthen me with those whom You have given strength. Take me to Your care with those whom You have taken to Your care. Bless me in what You have given me. Protect me from the evil You have ordained. Surely, You command and are not commanded, and none whom You have committed to Your care shall be humiliated [and none whom You have taken as an enemy shall taste glory]. You are Blessed, Our Lord, and Exalted."
+    transliteration: "Allāhumma’hdinī fī man hadayt, wa `āfinī fī man `āfayt, wa tawallanī fī man tawallayt, wa bārik lī fī mā a`atayt, wa qinī sharra mā qaḍayt, fa innaka taqḍī wa lā yuqḍā `alayk, innahu lā yadhillu man wālayt, [wa lā ya`izzu man `ādayt] , tabārakta Rabbanā wa ta`ālayt."
+    citations:
+      - "Ahmad"
+      - "Ad-Darimi"
+      - "Al-Hakim"
+      - "Al-Bayhaqi."
+      - "See also Al-Albani, Sahih At-Tirmidhi 1/144"
+      - "Sahih Ibn Majah 1/194,"
+      - "and 'Irwa'ul-GhaW. 2/ 172"
+    checked: { text: "cf0f3558", transliteration: "cf0f3558", citation.0: "f7347ba1", citation.1: "2290ec52", citation.2: "7f983175", citation.3: "6502a837", citation.4: "b511dd4c", citation.5: "ed21993e", citation.6: "009f4a2c" }

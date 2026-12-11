@@ -1,0 +1,7 @@
+name: "الأَحاديث"
+description: "أَحاديثُ مُكْتَمِلَةٌ، يَحمِلُ كُلٌّ مِنها مَتْنَهُ كامِلًا وَتَخْريجَهُ."
+translations:
+  en:
+    name: "Hadith"
+    description: "Self-contained hadiths, each with its full matn and takhrij."
+    checked: { name: "37fc18c4", description: "cfbdb369" }

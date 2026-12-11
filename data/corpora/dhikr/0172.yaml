@@ -1,0 +1,12 @@
+id: 172
+text: "الْحَمْـدُ للهِ الّذي عافاني مِمّا ابْتَـلاكَ بِهِ، وَفَضَّلَـني عَلى كَثيـرٍ مِمَّنْ خَلَـقَ تَفْضـيلا"
+hadith: [170]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٥٣"
+translations:
+  en:
+    text: "Praise is to Allah Who has spared me what He has afflicted you with, and preferred me greatly above much of what He has created."
+    transliteration: "Alhamdu lillāhi ‘l-ladhī `āfānī mimmab-talāka bihi wa faḍḍalanī `alā kathīrin mimman khalaqa tafḍīlā."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/153"
+    checked: { text: "94b2e058", transliteration: "94b2e058", citation.0: "1225b687" }

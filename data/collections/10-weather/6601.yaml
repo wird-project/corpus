@@ -1,0 +1,12 @@
+id: 6601
+book_item: 66
+name: "من أدعية الاستصحاء"
+translations:
+  en:
+    name: "Asking for clear skies"
+    checked: { name: "433b029d" }
+practices:
+  - id: 660101
+    selection: { kind: dhikr, dhikr_id: 152 }
+    goal: null
+    proof: [139, 140]

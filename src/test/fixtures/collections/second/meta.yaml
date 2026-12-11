@@ -1,0 +1,10 @@
+id: 99
+colour: olive
+name: "مجموعة الاختبار"
+author: ""
+translations:
+  en:
+    name: "Test collection"
+programs:
+  - 20002
+  - 20001

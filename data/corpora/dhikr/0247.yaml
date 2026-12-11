@@ -1,0 +1,12 @@
+id: 247
+text: "اللّهُـمَّ لا مانِعَ لِما أَعْطَـيْت وَلا مُعْطِـيَ لِما مَنَـعْت وَلا يَنْفَـعُ ذا الجَـدِّ مِنْـكَ الجَـد"
+hadith: [64]
+citations:
+  - "البخاري، ١/ ٢٥٥"
+translations:
+  en:
+    text: "O Allah, there is none who can withhold what You give, and none may give what You have withheld, and the might of the mighty person cannot benefit him against You."
+    transliteration: "Allāhumma lā māni`a limā 'a`tayt, wa lā mu`tiya limā mana`t, wa lā yanfa`u dhal-jaddi minkal-jadd."
+    citations:
+      - "Al-Bukhari 1/255"
+    checked: { text: "153566a7", transliteration: "153566a7", citation.0: "302e80e7" }

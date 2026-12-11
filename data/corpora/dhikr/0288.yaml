@@ -1,0 +1,13 @@
+id: 288
+text: "حَسۡبِيَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۖ عَلَيۡهِ تَوَكَّلۡتُۖ وَهُوَ رَبُّ ٱلۡعَرۡشِ ٱلۡعَظِيمِ ١٢٩"
+verse: "9:129"
+hadith: [290, 78]
+citations:
+  - "ابن السني، برقم ٧١"
+translations:
+  en:
+    text: "Allah is sufficient for me. There is none worthy of worship but Him. I have placed my trust in Him, He is Lord of the Majestic Throne."
+    transliteration: "Ḥasbiyallāhu lā ilāha illā huwa `alayhi tawakkalt, wa huwa Rabbu ‘l-`Arshi ‘l-'Aẓīm."
+    citations:
+      - "Ibn As-Sunni"
+    checked: { text: "b445c0aa", transliteration: "b445c0aa", citation.0: "c8ce1e97" }

@@ -1,0 +1,7 @@
+name: "الأَذْكَارْ"
+description: "مَأْثوراتٌ نَبَوِيَّةٌ مُنْتَقاةٌ؛ تَمْلِكُ كُلُّ وَحْدَةِ ذِكْرٍ نَصَّها العَرَبِيَّ مَنْقولًا حَرْفًا بِحَرْفٍ وَتَرْجَمَتَها المُخْتارَةَ، وَتُحيلُ إِلى الحَديثِ الَّذي أُخِذَتْ مِنْهُ."
+translations:
+  en:
+    name: "Adhkar"
+    description: "Curated prophetic recitables; each Dhikr Unit owns its byte-faithful Arabic text and curated translation, and references the hadith it is drawn from."
+    checked: { name: "4de26c96", description: "325ec126" }

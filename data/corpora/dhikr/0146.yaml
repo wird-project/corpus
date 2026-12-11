@@ -1,0 +1,13 @@
+id: 146
+text: "سُبْـحانَ الّذي يُسَبِّـحُ الـرَّعْدُ بِحَمْـدِهِ، وَالملائِكـةُ مِنْ خيـفَته"
+note: "دعاء الرعد"
+citations:
+  - "الموطأ، ٢/ ٩٩٢"
+translations:
+  en:
+    text: "Glory is to Him Whom thunder and angels glorify due to fear of Him."
+    transliteration: "Subḥāna ‘l-ladhī yusabbiḥur-ra`du bi ḥamdihi wa ‘l-malā'ikatu min khīfatih."
+    note: "Upon hearing thunder"
+    citations:
+      - "Al-Muwatta' 2/992. It was graded authentic by Al-Albani as a statement of Abdullah bin Zubayr only"
+    checked: { text: "c3e09ac0", transliteration: "c3e09ac0", note: "d98422cc", citation.0: "f1b843b5" }

@@ -1,0 +1,8 @@
+id: 161
+text: "اللّهُـمَّ أَطْعِمْ مَن أَطْعَمَني، وَاسْقِ مَن سقاني"
+hadith: [155]
+translations:
+  en:
+    text: "O Allah, feed the one who has fed me, and give drink to the one who has given me drink."
+    transliteration: "Allāhumma aṭ`im man aṭ`amanī wasqi man saqānī."
+    checked: { text: "48bcd022", transliteration: "48bcd022" }

@@ -1,0 +1,12 @@
+id: 237
+text: "سُبْحـانَكَ اللّهُـمَّ وَبِحَمدِك أَشْهَـدُ أَنْ لا إِلهَ إِلاّ أَنْتَ أَسْتَغْفِرُكَ وَأَتوبُ إِلَـيْك"
+hadith: [280]
+citations:
+  - "إرواء الغليل ١/ ١٣٥، و٣/ ٩٤"
+translations:
+  en:
+    text: "Glory is to You, O Allah, and praise; I bear witness that there is none worthy of worship but You. I seek Your forgiveness and turn to You in repentance."
+    transliteration: "Subḥānaka Allāhumma wa biḥamdika, 'ash-hadu 'an lā 'ilāha 'illā 'Anta, 'astaghfiruka wa 'atūbu 'ilayk."
+    citations:
+      - "See also Al-Albani, 'Irwa'ul-Ghalil 1/135 and 2/94"
+    checked: { text: "8f63ca98", transliteration: "8f63ca98", citation.0: "32971558" }

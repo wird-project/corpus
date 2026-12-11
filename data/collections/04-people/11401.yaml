@@ -1,0 +1,12 @@
+id: 11401
+book_item: 114
+name: "ما يقول المسلم إذا زكي"
+translations:
+  en:
+    name: "For the one that have been praised"
+    checked: { name: "5e460b38" }
+practices:
+  - id: 1140101
+    selection: { kind: dhikr, dhikr_id: 205 }
+    goal: null
+    proof: [202]

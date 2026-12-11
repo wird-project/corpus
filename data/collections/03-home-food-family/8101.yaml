@@ -1,0 +1,12 @@
+id: 8101
+book_item: 81
+name: "الدعاء قبل إتيان الزوجة"
+translations:
+  en:
+    name: "Before sexual intercourse with the wife"
+    checked: { name: "4b2d64b9" }
+practices:
+  - id: 810101
+    selection: { kind: dhikr, dhikr_id: 170 }
+    goal: null
+    proof: [168]

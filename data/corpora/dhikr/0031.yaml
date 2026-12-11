@@ -1,0 +1,8 @@
+id: 31
+text: "سُبـّوحٌ قُـدّْوس ، رَبُّ الملائِكَـةِ وَالـرُّوح"
+hadith: [35, 36]
+translations:
+  en:
+    text: "Glory (to You) , Most Holy (are You) , Lord of the angels and the Spirit."
+    transliteration: "Subbūḥun, Quddūsun, Rabbul-malā'ikati warrūḥ."
+    checked: { text: "3074a3b5", transliteration: "3074a3b5" }

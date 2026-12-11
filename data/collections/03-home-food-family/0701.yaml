@@ -1,0 +1,12 @@
+id: 701
+book_item: 7
+name: "دعاء الخروج من الخلاء"
+translations:
+  en:
+    name: "After leaving the bathroom"
+    checked: { name: "8ad2b432" }
+practices:
+  - id: 70101
+    selection: { kind: dhikr, dhikr_id: 10 }
+    goal: null
+    proof: [12, 330, 13, 279]

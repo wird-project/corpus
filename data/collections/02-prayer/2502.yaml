@@ -1,0 +1,64 @@
+id: 2502
+name: "أذكار بعد صلاة الظهر"
+translations:
+  en:
+    name: "After Dhuhr Prayer"
+    checked: { name: "74d5bdef" }
+schedule:
+  resets: daily
+  daily:
+    from: dhuhr
+    to: asr
+practices:
+  - id: 250201
+    selection: { kind: dhikr, dhikr_id: 244 }
+    goal: { count: 3, open: false }
+    proof: [63]
+  - id: 250202
+    selection: { kind: dhikr, dhikr_id: 245 }
+    goal: { count: 1, open: false }
+    proof: [63]
+  - id: 250203
+    selection: { kind: dhikr, dhikr_id: 246 }
+    goal: { count: 3, open: false }
+    proof: [64]
+  - id: 250204
+    selection: { kind: dhikr, dhikr_id: 247 }
+    goal: { count: 1, open: false }
+    proof: [64]
+  - id: 250205
+    selection: { kind: dhikr, dhikr_id: 62 }
+    goal: null
+    proof: [65]
+  - id: 250206
+    selection: { kind: dhikr, dhikr_id: 248 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250207
+    selection: { kind: dhikr, dhikr_id: 249 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250208
+    selection: { kind: dhikr, dhikr_id: 250 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250209
+    selection: { kind: dhikr, dhikr_id: 251 }
+    goal: { count: 1, open: false }
+    proof: [251]
+  - id: 250212
+    selection: { kind: quran_surah, surah_id: 112 }
+    goal: null
+    proof: [239]
+  - id: 250213
+    selection: { kind: quran_surah, surah_id: 113 }
+    goal: null
+    proof: [239]
+  - id: 250214
+    selection: { kind: quran_surah, surah_id: 114 }
+    goal: null
+    proof: [239]
+  - id: 250211
+    selection: { kind: quran_ayah, ref: "2:255" }
+    goal: null
+    proof: [315]

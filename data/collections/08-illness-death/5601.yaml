@@ -1,0 +1,16 @@
+id: 5601
+book_item: 56
+name: "الدعاء للفرط في الصلاة عليه"
+translations:
+  en:
+    name: "When the deceased is a child, during the funeral prayer"
+    checked: { name: "2eaccd10" }
+practices:
+  - id: 560101
+    selection: { kind: dhikr, dhikr_id: 138 }
+    goal: null
+    proof: []
+  - id: 560102
+    selection: { kind: dhikr, dhikr_id: 139 }
+    goal: null
+    proof: []

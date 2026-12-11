@@ -1,0 +1,14 @@
+id: 153
+text: "اللهُ أَكْـبَر، اللّهُمَّ أَهِلَّـهُ عَلَيْـنا بِالأمْـنِ وَالإيمـان، والسَّلامَـةِ والإسْلام، وَالتَّـوْفيـقِ لِما تُحِـبُّ رَبَّنـا وَتَـرْضـى، رَبُّنـا وَرَبُّكَ الله"
+hadith: [323]
+citations:
+  - "الدارمي بلفظه، ١/ ٣٣٦"
+  - "انظر: صحيح الترمذي، ٣/ ١٥٧"
+translations:
+  en:
+    text: "Allah is the Most Great. O Allah, bring us the new moon with security and Faith, with peace and in Islam, and in harmony with what our Lord loves and what pleases Him. Our Lord and your Lord is Allah."
+    transliteration: "Allāhu Akbar, Allāhumma ahillahu `alayna bi ‘l-amni wa ‘l-īmān, was-salāmati wa ‘l-'Islām, wat-tawfīqi limā tuḥibbu Rabbanā wa tarḍā, Rabbunā wa Rabbukallāh."
+    citations:
+      - "Ad-Darimi 1/336."
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/157"
+    checked: { text: "47769ad6", transliteration: "47769ad6", citation.0: "c4d916c7", citation.1: "132aaa6c" }

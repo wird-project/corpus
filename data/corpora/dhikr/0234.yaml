@@ -1,0 +1,18 @@
+id: 234
+text: "الباقيات الصالحات : (سبحان الله) و(الحمد لله )، و(لا إله إلا الله)، و(الله أكبر) ،و (لا حول ولا قوة إلا بالله)."
+hadith: [230]
+citations:
+  - "انظر: مجمع الزوائد، ١/ ٢٩٧"
+  - "عزاه ابن حجر في بلوغ المرام"
+  - "صححه ابن حبان، [برقم ٨٤٠]"
+  - "الحاكم [١/ ٥٤١]"
+translations:
+  en:
+    text: "The good deeds which endure are: Glorified is Allah, and The praise is for Allah, and There is none worthy of worship but Allah, and Allah is the Most Great, and There is no power and no might except by Allah."
+    transliteration: "The good deeds which endure are: Subḥānallāh. Walḥamdu lillāh. Wa lā ilāha illallāh Wallāhu Akbar Wa lā ḥawla wa lā quwwata illā billāh."
+    citations:
+      - "See Majma'uz-Zawa'id 1/297"
+      - "Ibn Hajar mentions it in Bulughul-Maram saying that"
+      - "Ibn Hibban"
+      - "Al-Hakim considered it authentic"
+    checked: { text: "6bb43777", transliteration: "6bb43777", citation.0: "8b4f1113", citation.1: "bb353f36", citation.2: "6fa44b52", citation.3: "f00a2bcd" }

@@ -1,0 +1,12 @@
+id: 88
+text: "بِاسْـمِكَ اللّهُـمَّ أَمـوتُ وَأَحْـيا"
+hadith: [2]
+citations:
+  - "البخاري مع الفتح، ١١/ ١١٣"
+translations:
+  en:
+    text: "In Your Name, O Allah, I die and I live."
+    transliteration: "Bismika Allāhumma amūtu wa aḥyā."
+    citations:
+      - "Fathul-Bari 11/113"
+    checked: { text: "1cb32ed1", transliteration: "1cb32ed1", citation.0: "e844b2b8" }

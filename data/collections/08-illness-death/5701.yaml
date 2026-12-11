@@ -1,0 +1,12 @@
+id: 5701
+book_item: 57
+name: "دعاء التعزية"
+translations:
+  en:
+    name: "Condolence"
+    checked: { name: "6015f828" }
+practices:
+  - id: 570101
+    selection: { kind: dhikr, dhikr_id: 140 }
+    goal: null
+    proof: [133, 260]

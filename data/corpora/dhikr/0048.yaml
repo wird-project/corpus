@@ -1,0 +1,8 @@
+id: 48
+text: "اللّهُـمَّ صَلِّ عَلـى مُحمَّـدٍ وَعَلـى أَزْواجِـهِ وَذُرِّيَّـتِه، كَمـا صَلَّيْـتَ عَلـى آلِ إبْراهـيم . وَبارِكْ عَلـى مُحمَّـدٍ وَعَلـى أَزْواجِـهِ وَذُرِّيَّـتِه، كَمـا بارِكْتَ عَلـى آلِ إبْراهـيم . إِنَّكَ حَمـيدٌ مَجـيد"
+hadith: [49, 50]
+translations:
+  en:
+    text: "O Allah, bestow Your favor on Muhammad and upon his wives and progeny as You have bestowed Your favor upon the family of Ibrahim. And bless Muhammad and his wives and progeny as You have blessed the family of Ibrahim, You are full of praise, Most Glorious."
+    transliteration: "Allāhumma ṣalli `alā Muḥammadin wa `alā 'azwājihi wa dhurriyyatihi, kamā ṣallayta `alā 'āli 'Ibrāhīma. Wa bārik `alā Muḥammadin wa `alā 'azwājihi wa dhurriyyatihi, kamā bārakta `alā 'āli 'Ibrāhīma. 'Innaka ḥamīdum-majīd."
+    checked: { text: "1b4c6c5d", transliteration: "1b4c6c5d" }

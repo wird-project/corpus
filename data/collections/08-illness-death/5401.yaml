@@ -1,0 +1,12 @@
+id: 5401
+book_item: 54
+name: "الدعاء عند إغماض الميت"
+translations:
+  en:
+    name: "When closing the eyes of the deceased"
+    checked: { name: "51d23ed9" }
+practices:
+  - id: 540101
+    selection: { kind: dhikr, dhikr_id: 133 }
+    goal: null
+    proof: [128]

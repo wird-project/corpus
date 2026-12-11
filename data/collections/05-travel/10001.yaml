@@ -1,0 +1,12 @@
+id: 10001
+book_item: 100
+name: "دعاء المسافر للمقيم"
+translations:
+  en:
+    name: "Supplication of the traveller for the resident"
+    checked: { name: "b2c7a376" }
+practices:
+  - id: 1000101
+    selection: { kind: dhikr, dhikr_id: 186 }
+    goal: null
+    proof: [327, 180]

@@ -1,0 +1,14 @@
+id: 190
+text: "سَمِـعَ سـامِعٌ بِحَمْـدِ اللهِ وَحُسْـنِ بَلائِـهِ عَلَيْـنا. رَبَّنـا صـاحِبْـنا وَأَفْـضِل عَلَيْـنا عائِذاً باللهِ مِنَ النّـار"
+hadith: [184]
+citations:
+  - "شرح النووي على صحيح"
+  - "مسلم، ١٧/ ٣٩"
+translations:
+  en:
+    text: "He Who listens has heard that we praise Allah for the good things He gives us. Our Lord, be with us and bestow Your favor upon us. I seek the protection of Allah from the Fire."
+    transliteration: "Sami`a sāmi`un biḥamdillāhi wa ḥusni balā'ihi `alaynā. Rabbanā ṣāḥibnā, wa afḍil `alaynā, `ā'idhan billāhi minan-nār."
+    citations:
+      - "See An-Nawawi, Sharh Sahih"
+      - "Muslim 17/39"
+    checked: { text: "4a9585ed", transliteration: "4a9585ed", citation.0: "0bedb1b6", citation.1: "547247e2" }

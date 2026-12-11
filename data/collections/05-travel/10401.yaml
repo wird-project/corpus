@@ -1,0 +1,12 @@
+id: 10401
+book_item: 104
+name: "الدعاء إذا نزل منزلا في سفر أو غيره"
+translations:
+  en:
+    name: "Stopping or lodging somewhere in travel and otherwise"
+    checked: { name: "ad375df6" }
+practices:
+  - id: 1040101
+    selection: { kind: dhikr, dhikr_id: 191 }
+    goal: null
+    proof: [185, 349]

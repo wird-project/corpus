@@ -1,0 +1,12 @@
+id: 149
+text: "اللّهُمَّ اسْقِ عِبادَكَ وَبَهـائِمَك، وَانْشُـرْ رَحْمَـتَكَ وَأَحْيِي بَلَـدَكَ المَيِّـت"
+hadith: [141]
+citations:
+  - "حسنه الألباني في صحيح أبي داود، ١/ ٢١٨"
+translations:
+  en:
+    text: "O Allah, give water to Your slaves, and Your livestock, and spread Your mercy, and revive Your dead land."
+    transliteration: "Allāhumma’sqi `ibādaka wa bahā'imak, wanshur raḥmatak, wa aḥyi baladaka ‘l-mayyit"
+    citations:
+      - "Al-Albani graded it good in Sahih Abu Dawud 1/218"
+    checked: { text: "a185cc95", transliteration: "a185cc95", citation.0: "d470b5dc" }

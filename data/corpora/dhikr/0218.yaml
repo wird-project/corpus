@@ -1,0 +1,8 @@
+id: 218
+text: "قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم: \"وَاللَّهِ إِنِّي لأَسْتَغفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ فِي الْيَوْمِ أَكْثَرَ مِنْ سَبْعِينَ مَرَّةٍ\""
+hadith: [213]
+translations:
+  en:
+    text: "Allah's Messenger (ﷺ) said: \"By Allah, I seek the forgiveness of Allah, and repent to Him more than seventy times in a day."
+    transliteration: "--"
+    checked: { text: "8b063f15", transliteration: "8b063f15" }

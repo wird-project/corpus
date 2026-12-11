@@ -1,0 +1,12 @@
+id: 154
+text: "ذَهَـبَ الظَّمَـأُ، وَابْتَلَّـتِ العُـروق، وَثَبَـتَ الأجْـرُ إِنْ شـاءَ الله"
+hadith: [145]
+citations:
+  - "انظر: صحيح الجامع، ٤/ ٢٠٩"
+translations:
+  en:
+    text: "The thirst is gone, the veins are moistened, and the reward is confirmed, if Allah wills."
+    transliteration: "Dhahabaẓ-ẓama', wabtallati ‘l-`urūq, wa thabata ‘l-'ajru in shā Allāh."
+    citations:
+      - "See also Al- Albani, Sahihul-Jami' As-Saghir 4/209"
+    checked: { text: "28c44105", transliteration: "28c44105", citation.0: "6c4b3882" }

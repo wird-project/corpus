@@ -1,0 +1,8 @@
+id: 251
+text: "لا إلهَ إلاّ اللّهُ وَحْـدَهُ لا شريكَ لهُ لهُ الملكُ ولهُ الحَمْد وهُوَ على كُلّ شَيءٍ قَـدير"
+hadith: [251]
+translations:
+  en:
+    text: "None has the right to be worshiped but Allah alone, He has no partner, His is the dominion and His is the praise and He is Able to do all things."
+    transliteration: "Lā 'ilāha 'illallāh waḥdahu lā sharīka lahu, lahul-mulku wa lahul-ḥamd wa huwā`lā kulli shay'in qadīr."
+    checked: { text: "7316ec31", transliteration: "7316ec31" }

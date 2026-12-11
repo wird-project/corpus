@@ -1,0 +1,16 @@
+id: 4101
+book_item: 41
+name: "الدعاء قضاء الدين"
+translations:
+  en:
+    name: "Settling a debt"
+    checked: { name: "1a1db625" }
+practices:
+  - id: 410101
+    selection: { kind: dhikr, dhikr_id: 115 }
+    goal: null
+    proof: [115]
+  - id: 410102
+    selection: { kind: dhikr, dhikr_id: 116 }
+    goal: null
+    proof: [103]

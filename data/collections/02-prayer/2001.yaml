@@ -1,0 +1,16 @@
+id: 2001
+book_item: 20
+name: "دعاء الجلسة بين السجدتين"
+translations:
+  en:
+    name: "Between the two prostrations"
+    checked: { name: "c379f6cc" }
+practices:
+  - id: 200101
+    selection: { kind: dhikr, dhikr_id: 43 }
+    goal: null
+    proof: [44]
+  - id: 200102
+    selection: { kind: dhikr, dhikr_id: 44 }
+    goal: null
+    proof: [320, 336, 321]

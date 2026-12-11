@@ -1,0 +1,12 @@
+id: 69
+text: "اللّهُـمَّ إِنِّـي أَصْبَـحْتُ أَُشْـهِدُك ، وَأُشْـهِدُ حَمَلَـةَ عَـرْشِـك ، وَمَلائِكَتِك ، وَجَمـيعَ خَلْـقِك ، أَنَّـكَ أَنْـتَ اللهُ لا إلهَ إلاّ أَنْـتَ وَحْـدَكَ لا شَريكَ لَـك ، وَأَنَّ ُ مُحَمّـداً عَبْـدُكَ وَرَسـولُـك . (أربع مرات حينَ يصْبِح أوْ يمسي)"
+hadith: [73, 74, 284]
+citations:
+  - "حسّن سماحة الشيخ ابن باز ﵀ إسناد النسائي، وأبي داود، في تحفة الأخيار، ص٢٣"
+translations:
+  en:
+    text: "O Allah, I have entered a new morning and call upon You and upon the bearers of Your Throne, upon Your angels and all creation to bear witness that surely You are Allah, there is none worthy of worship but You alone, You have no partners, and that Muhammad is Your slave and Your Messenger. (Recite four times in Arabic.)"
+    transliteration: "Allāhumma innī aṣbaḥtu ush-hiduka wa ush-hidu ḥamalata `arshik, wa malā'ikataka wajamī`a khalqik, annaka antallāhu lā ilāha illā ant, waḥdaka lā sharīka lak, wa anna Muḥammadan `abduka wa rasūluk."
+    citations:
+      - "Ibn Baz, p. 23"
+    checked: { text: "f7af0daa", transliteration: "f7af0daa", citation.0: "4ff488c7" }

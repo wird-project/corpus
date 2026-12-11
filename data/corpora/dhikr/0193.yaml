@@ -1,0 +1,17 @@
+id: 193
+text: "كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَتَاهُ الْأَمْرُ يَسُرُّهُ قَالَ: (الْحَمْدُ لِلَّهِ الَّذِي بِنِعْمَتِهِ تَتِمُّ الصَّالِحَاتُ) وَإِذَا أَتَاهُ الْأَمْرُ يَكْرَهُهُ قَالَ: (الْحَمْدُ لِلَّهِ عَلَى كُلِّ حَالٍ)"
+note: "ما يقول من أتاه أمر يسره أو يكرهه"
+citations:
+  - "أخرجه ابن السني في عمل اليوم والليلة، برقم ٣٧٧"
+  - "الحاكم وصححه، ١/ ٤٩٩"
+  - "صححه الألباني في صحيح الجامع، ٤/ ٢٠١"
+translations:
+  en:
+    text: "When something happened that pleased him, the Prophet (ﷺ) used to say: Praise is to Allah Who by His blessings all good things are perfected. And if something happened that displeased him, he used to say: Praise is to Allah in all circumstances."
+    transliteration: "When something happened that pleased him, the Prophet (ﷺ) used to say: Alḥamdu lillāhi ‘lladhi bi ni`matihi tatimmuṣ-ṣāliḥāt. And if something happened that displeased him, he used to say: Alḥamdu lillāhi `alā kulli ḥāl."
+    note: "What to say upon receiving pleasing or displeasing news"
+    citations:
+      - "Ibn As-Sunni, 'Amalul-Yawm wal-Laylah"
+      - "Al-Hakim who graded it authentic 1/499."
+      - "See also Al-Albani, Sahihul-Jami' As-Saghir 4/201"
+    checked: { text: "e2950e94", transliteration: "e2950e94", note: "90f3b049", citation.0: "afd829a7", citation.1: "87fed8c5", citation.2: "20fb92f8" }

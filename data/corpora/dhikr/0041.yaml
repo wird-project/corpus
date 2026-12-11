@@ -1,0 +1,8 @@
+id: 41
+text: "اللّهُـمَّ اغْفِـرْ لي ذَنْـبي كُلَّـه ، دِقَّـهُ وَجِلَّـه ، وَأَوَّلَـهُ وَآخِـرَه ، وَعَلانِيَّتَـهُ وَسِـرَّه"
+hadith: [42]
+translations:
+  en:
+    text: "O Allah, forgive me all my sins, great and small, the first and the last, those that are apparent and those that are hidden."
+    transliteration: "Allāhumma’ghfir lī dhanbī kullahu, diqqahu wa jillahu, wa awwalahu wa ākhirahu wa `alāniyyatahu wa sirrahu."
+    checked: { text: "1e3aa45f", transliteration: "1e3aa45f" }

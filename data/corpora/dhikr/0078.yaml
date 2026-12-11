@@ -1,0 +1,13 @@
+id: 78
+text: "سُبْحـانَ اللهِ وَبِحَمْـدِهِ . (مائة مرة)"
+note: "أذكار الصباح والمساء"
+citations:
+  - "مسلم، ٤/ ٢٠٧١ برقم ٢٦٩٢"
+translations:
+  en:
+    text: "Glory is to Allah and praise is to Him. (Recite one hundred times in Arabic)."
+    transliteration: "Subḥānallāhi wa biḥamdih."
+    note: "In the morning and evening"
+    citations:
+      - "Al-Bukhari 4/2071"
+    checked: { text: "11c60e29", transliteration: "11c60e29", note: "cc817823", citation.0: "4059042b" }

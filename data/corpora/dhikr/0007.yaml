@@ -1,0 +1,12 @@
+id: 7
+text: "اِلبَـس جَديـداً وَعِـشْ حَمـيداً وَمُـتْ شهيداً"
+hadith: [8, 278]
+citations:
+  - "انظر: صحيح ابن ماجه، ٢/ ٢٧٥"
+translations:
+  en:
+    text: "Put on new clothes, live a praise-worthy life and die as a martyr."
+    transliteration: "Ilbas jadīdan, wa `ish ḥamīdan, wa mut shahīdan."
+    citations:
+      - "See also Al-Albani, Sahih Ibn Majah 2/275"
+    checked: { text: "3f56fd9a", transliteration: "3f56fd9a", citation.0: "604b8dae" }

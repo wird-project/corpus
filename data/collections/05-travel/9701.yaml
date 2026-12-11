@@ -1,0 +1,12 @@
+id: 9701
+book_item: 97
+name: "دعاء دخول القرية أو البلدة"
+translations:
+  en:
+    name: "Upon entering a town or village"
+    checked: { name: "3fda3da5" }
+practices:
+  - id: 970101
+    selection: { kind: dhikr, dhikr_id: 183 }
+    goal: null
+    proof: []

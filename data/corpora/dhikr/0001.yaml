@@ -1,0 +1,8 @@
+id: 1
+text: "الحَمْـدُ لِلّهِ الّذي أَحْـيانا بَعْـدَ ما أَماتَـنا وَإليه النُّـشور"
+hadith: [1, 2]
+translations:
+  en:
+    text: "Praise is to Allah Who gives us life after He has caused us to die and to Him is the return."
+    transliteration: "Alḥamdu lillāhil-ladhī 'aḥyānā ba`da mā 'amātanā wa 'ilayhin-nushūr."
+    checked: { text: "56b037a6", transliteration: "56b037a6" }

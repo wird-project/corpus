@@ -1,0 +1,24 @@
+id: 3101
+book_item: 31
+name: "ما يفعل من رأى الرؤيا أو الحلم"
+translations:
+  en:
+    name: "Upon seeing a good dream or a bad dream"
+    checked: { name: "1439e381" }
+practices:
+  - id: 310101
+    selection: { kind: dhikr, dhikr_id: 277 }
+    goal: { count: 3, open: false }
+    proof: []
+  - id: 310102
+    selection: { kind: dhikr, dhikr_id: 278 }
+    goal: { count: 3, open: false }
+    proof: []
+  - id: 310103
+    selection: { kind: dhikr, dhikr_id: 279 }
+    goal: null
+    proof: []
+  - id: 310104
+    selection: { kind: dhikr, dhikr_id: 97 }
+    goal: null
+    proof: []

@@ -1,0 +1,12 @@
+id: 2601
+book_item: 26
+name: "دعاء صلاة الاستخارة"
+translations:
+  en:
+    name: "For seeking guidance in forming a decision or choosing the proper course"
+    checked: { name: "d34940fc" }
+practices:
+  - id: 260101
+    selection: { kind: dhikr, dhikr_id: 263 }
+    goal: null
+    proof: []

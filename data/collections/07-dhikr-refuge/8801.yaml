@@ -1,0 +1,12 @@
+id: 8801
+book_item: 88
+name: "الذكر الذي يعصم الله به من الدجال"
+translations:
+  en:
+    name: "Protection from the Dajjal"
+    checked: { name: "b147738c" }
+practices:
+  - id: 880101
+    selection: { kind: quran_ayah_range, ref: "18:1-10" }
+    goal: null
+    proof: []

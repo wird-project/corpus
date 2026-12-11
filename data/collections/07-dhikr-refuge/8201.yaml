@@ -1,0 +1,12 @@
+id: 8201
+book_item: 82
+name: "دعاء الغضب"
+translations:
+  en:
+    name: "When angry"
+    checked: { name: "51af63ec" }
+practices:
+  - id: 820101
+    selection: { kind: dhikr, dhikr_id: 171 }
+    goal: null
+    proof: [169, 276]

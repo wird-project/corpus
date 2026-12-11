@@ -1,0 +1,8 @@
+id: 160
+text: "اللّهُـمَّ بارِكْ لَهُمْ فيما رَزَقْـتَهُم، وَاغْفِـرْ لَهُـمْ وَارْحَمْهُمْ"
+hadith: [154]
+translations:
+  en:
+    text: "O Allah, bless them in what You have provided for them, and forgive them and have mercy on them."
+    transliteration: "Allāhumma bārik lahum fī mā razaqtahum, wagh’fir lahum warḥamhum."
+    checked: { text: "e8a08e52", transliteration: "e8a08e52" }

@@ -1,0 +1,12 @@
+id: 156
+text: "إِذَا أَكَلَ أَحَدُكُمْ طَعَاماً فَلْيَقُلْ بِسْمِ اللَّهِ، فَإِنْ نَسِيَ فِي أَوَّلِهِ فَلْيَقُلْ بسمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ"
+hadith: [147, 148]
+citations:
+  - "انظر: صحيح الترمذي، ٢/ ١٦٧"
+translations:
+  en:
+    text: "When anyone of you begins eating, say: With the Name of Allah. And if you forget then, when you remember, say: With the Name of Allah, in the beginning, and in the end."
+    transliteration: "When anyone of you begins eating, say: Bismillāh. And if you forget then when you remember, say: Bismillāhi fī awwalihi wa ākhirih."
+    citations:
+      - "See Al- Albani's Sahih At-Tirmidhi 2/167"
+    checked: { text: "a42140d3", transliteration: "a42140d3", citation.0: "021e55e2" }

@@ -1,0 +1,21 @@
+id: 94
+text: "لا إِلـهَ إِلاّ اللهُ الـواحِدُ القَهّـار رَبُّ السَّـمواتِ وَالأرْضِ وَما بَيْـنَهـما العَزيـزُ الغَـفّار"
+note: "الدعاء إذا تقلب ليلاً"
+citations:
+  - "الحاكم، وصححه"
+  - "وافقه الذهبي، ١/ ٥٤٠"
+  - "النسائي في عمل اليوم والليلة، برقم ٢٠٢"
+  - "ابن السني، برقم ٧٥٧"
+  - "انظر: صحيح الجامع ٤/ ٢١٣"
+translations:
+  en:
+    text: "There is none worthy of worship but Allah, the One, the Victorious, Lord of the heavens and the earth and all that is between them, the All-Mighty, the All-Forgiving."
+    transliteration: "Lā ilāha illallāh al-Wāḥidul-Qahhār, Rabbus-samāwāti wa ‘l-arḍi wa mā baynahuma al-`Azīzul-Ghaffār."
+    note: "When tossing and turning during the night"
+    citations:
+      - "Al-Hakim graded it authentic"
+      - "Ath-Thahabi agreed 1/540."
+      - "Also see An-Nasa'i, 'Amalul-Yawm wal-Laylah"
+      - "Ibn As-Sunni."
+      - "See also Al-Albani, Sahihul-Jami' As-Saghir 4/ 213"
+    checked: { text: "6651d955", transliteration: "6651d955", note: "48a16e0b", citation.0: "f812a52b", citation.1: "dfbd3678", citation.2: "0223dac6", citation.3: "2c9de8f2", citation.4: "1ce9c96a" }

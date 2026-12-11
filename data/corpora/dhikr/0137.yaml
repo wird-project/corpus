@@ -1,0 +1,15 @@
+id: 137
+text: "اللهُـمِّ عَبْـدُكَ وَابْنُ أَمَـتِك، احْتـاجَ إِلى رَحْمَـتِك، وَأَنْتَ غَنِـيٌّ عَنْ عَذابِـه، إِنْ كانَ مُحْـسِناً فَزِدْ في حَسَـناتِه، وَإِنْ كانَ مُسـيئاً فَتَـجاوَزْ عَنْـه"
+note: "الدعاء للميت في الصلاة عليه"
+citations:
+  - "أخرجه الحاكم وصححه ووافقه الذهبي، ١/ ٣٥٩"
+  - "انظر: أحكام الجنائز للألباني، ص١٢٥"
+translations:
+  en:
+    text: "O Allah, Your male slave and the child of Your female slave is in need of Your mercy, and You are not in need of his torment. If he was pious then increase his rewards and if he was a transgressor then pardon him."
+    transliteration: "Allāhumma `abduka wabnu 'amatik iḥtāja ilā raḥmatik, wa anta ghaniyyun `an `adhābih, in kāna muḥsinan fazid fī ḥasanātih, wa in kāna musī'an fatajāwaz `anh."
+    note: "For the deceased at the funeral prayer"
+    citations:
+      - "Al-Hakim 1/359 who graded it authentic"
+      - "Ath-Thahabi agreed with him. See also Al-Albani, Ahkamul-Jana'iz, p. 125"
+    checked: { text: "7a6bf62c", transliteration: "7a6bf62c", note: "f1448a7c", citation.0: "103468a8", citation.1: "9f9e7fe8" }

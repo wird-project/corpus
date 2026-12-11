@@ -1,0 +1,8 @@
+id: 82
+text: "أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ (مِائَةَ مَرَّةٍ فِي الْيَوْمِ)"
+hadith: [213, 214]
+translations:
+  en:
+    text: "I seek the forgiveness of Allah and repent to Him. (Recite one hundred times in Arabic during the day.)"
+    transliteration: "Astaghfirullāha wa atūbu ilayh."
+    checked: { text: "9c9b2dcb", transliteration: "9c9b2dcb" }

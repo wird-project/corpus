@@ -1,0 +1,12 @@
+id: 8301
+book_item: 83
+name: "دعاء من رأى مبتلى"
+translations:
+  en:
+    name: "Upon seeing someone in trial or tribulation"
+    checked: { name: "bd7fa463" }
+practices:
+  - id: 830101
+    selection: { kind: dhikr, dhikr_id: 172 }
+    goal: null
+    proof: [170]

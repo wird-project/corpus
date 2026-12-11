@@ -1,0 +1,13 @@
+id: 139
+text: "اللهُـمِّ اجْعَلْـهُ لَنا فَرَطـاً، وَسَلَـفاً وَأَجْـراً"
+note: "الدعاء للفرط في الصلاة عليه"
+citations:
+  - "علقه البخاري في كتاب الجنائز، ٦٥ باب قراءة فاتحة الكتاب على الجنازة"
+translations:
+  en:
+    text: "O Allah, make him for us a precursor, a forerunner and a cause of reward."
+    transliteration: "Allāhumma’j`alhu lanā faraṭan, wa salafan, wa ajra."
+    note: "When the deceased is a child, during the funeral prayer"
+    citations:
+      - "Al-Bukhari, Kitabul-Jana'iz, p. 65"
+    checked: { text: "1db43a61", transliteration: "1db43a61", note: "2eaccd10", citation.0: "8f9e628e" }

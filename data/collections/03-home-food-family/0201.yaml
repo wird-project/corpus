@@ -1,0 +1,12 @@
+id: 201
+book_item: 2
+name: "دعاء لبس الثوب"
+translations:
+  en:
+    name: "When wearing a garment"
+    checked: { name: "508239c7" }
+practices:
+  - id: 20101
+    selection: { kind: dhikr, dhikr_id: 4 }
+    goal: null
+    proof: [5]

@@ -1,0 +1,16 @@
+id: 3701
+book_item: 37
+name: "دعاء من خاف ظلم السلطان"
+translations:
+  en:
+    name: "For one afraid of the ruler's injustice"
+    checked: { name: "acfd32e7" }
+practices:
+  - id: 370101
+    selection: { kind: dhikr, dhikr_id: 109 }
+    goal: null
+    proof: [111]
+  - id: 370102
+    selection: { kind: dhikr, dhikr_id: 110 }
+    goal: { count: 3, open: false }
+    proof: [324]

@@ -1,0 +1,20 @@
+id: 901
+book_item: 9
+name: "الذكر بعد الفراغ من الوضوء"
+translations:
+  en:
+    name: "Upon completing the ablution"
+    checked: { name: "f08717cf" }
+practices:
+  - id: 90101
+    selection: { kind: dhikr, dhikr_id: 12 }
+    goal: null
+    proof: [14]
+  - id: 90102
+    selection: { kind: dhikr, dhikr_id: 13 }
+    goal: null
+    proof: [15]
+  - id: 90103
+    selection: { kind: dhikr, dhikr_id: 237 }
+    goal: null
+    proof: [280]

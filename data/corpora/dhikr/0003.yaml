@@ -1,0 +1,12 @@
+id: 3
+text: "الحمدُ للهِ الذي عافاني في جَسَدي وَرَدّ عَليّ روحي وَأَذِنَ لي بِذِكْرِه"
+hadith: [4]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٤٤"
+translations:
+  en:
+    text: "Praise is to Allah Who gave strength to my body and returned my soul to me and permitted me to remember Him."
+    transliteration: "Al-ḥamdu lillāhil-ladhī `āfānī fī jasadī, wa radda `alayya rūḥī, wa 'adhina lī bidhikrihi."
+    citations:
+      - "See Al-Albani's Sahih Tirmidhi 3/144"
+    checked: { text: "62c810a4", transliteration: "62c810a4", citation.0: "504c2bdf" }

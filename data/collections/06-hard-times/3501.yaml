@@ -1,0 +1,24 @@
+id: 3501
+book_item: 35
+name: "دعاء الكرب"
+translations:
+  en:
+    name: "For one in distress"
+    checked: { name: "50e217ee" }
+practices:
+  - id: 350101
+    selection: { kind: dhikr, dhikr_id: 104 }
+    goal: null
+    proof: [275, 105]
+  - id: 350102
+    selection: { kind: dhikr, dhikr_id: 105 }
+    goal: null
+    proof: [76, 298]
+  - id: 350103
+    selection: { kind: dhikr, dhikr_id: 289 }
+    goal: null
+    proof: [106]
+  - id: 350104
+    selection: { kind: dhikr, dhikr_id: 106 }
+    goal: null
+    proof: [107]

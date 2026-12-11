@@ -1,0 +1,12 @@
+id: 5801
+book_item: 58
+name: "دعاء عند إدخال الميت القبر"
+translations:
+  en:
+    name: "Placing the deceased in the grave"
+    checked: { name: "fcc79cf0" }
+practices:
+  - id: 580101
+    selection: { kind: dhikr, dhikr_id: 141 }
+    goal: null
+    proof: [134]

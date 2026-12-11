@@ -1,0 +1,14 @@
+id: 40
+text: "سُبْـحانَ ذي الْجَبَـروت، والمَلَكـوت، والكِبْـرِياء، وَالعَظَمَـةِ."
+hadith: [38, 282]
+citations:
+  - "النسائي، برقم ١١٣١"
+  - "صححه الألباني في صحيح أبي داود، ١/ ١٦٦، وتقدم تخريجه برقم ٣٧"
+translations:
+  en:
+    text: "Glory is to the master of power, sovereignty, of majesty and greatness."
+    transliteration: "Subḥāna dhi ’l-jabarūti, wa ’l-malakūti, wa ‘l-kibriyā'i, wa ‘l-aẓamati."
+    citations:
+      - "An-Nasa'i"
+      - "See also Al-Albani, Sahih Abu Dawud 1/166, see invocation no. 37 above"
+    checked: { text: "28247643", transliteration: "28247643", citation.0: "80accb18", citation.1: "d0a87ef7" }

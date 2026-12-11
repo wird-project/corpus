@@ -1,0 +1,16 @@
+id: 10501
+book_item: 105
+name: "ذكر الرجوع من السفر"
+translations:
+  en:
+    name: "While returning from travel"
+    checked: { name: "a4df5b0f" }
+practices:
+  - id: 1050101
+    selection: { kind: dhikr, dhikr_id: 269 }
+    goal: { count: 3, open: false }
+    proof: [186, 187]
+  - id: 1050102
+    selection: { kind: dhikr, dhikr_id: 283 }
+    goal: null
+    proof: [186, 187]

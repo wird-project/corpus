@@ -1,0 +1,12 @@
+id: 177
+text: "أَحَبَّـكَ الّذي أَحْبَبْـتَني لَه"
+hadith: [174]
+citations:
+  - "حسّنه الألباني في صحيح سنن أبي داود، ٣/ ٩٦٥"
+translations:
+  en:
+    text: "May He for Whose sake you love me, love you."
+    transliteration: "Aḥabbaka ‘lladhī aḥbabtanī lah."
+    citations:
+      - "Al-Albani graded it good in Sahih Abu Dawud 3/965"
+    checked: { text: "dcbded4b", transliteration: "dcbded4b", citation.0: "8336e723" }

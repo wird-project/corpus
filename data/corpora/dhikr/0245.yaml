@@ -1,0 +1,8 @@
+id: 245
+text: "اللّهُـمَّ أَنْـتَ السَّلامُ وَمِـنْكَ السَّلام تَبارَكْتَ يا ذا الجَـلالِ وَالإِكْـرام"
+hadith: [63]
+translations:
+  en:
+    text: "O Allah, You are Peace and from You comes peace. Blessed are You, O Owner of majesty and honor."
+    transliteration: "Allāhumma antas-salām, wa minkas-salām, tabārakta yā dhal-Jalāli wal-'Ikrām."
+    checked: { text: "dc78704c", transliteration: "dc78704c" }

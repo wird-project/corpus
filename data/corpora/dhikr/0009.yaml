@@ -1,0 +1,12 @@
+id: 9
+text: "(بِسْمِ الله) اللّهُـمَّ إِنِّـي أَعـوذُ بِـكَ مِـنَ الْخُـبْثِ وَالْخَبائِث"
+hadith: [10, 11]
+citations:
+  - "زيادة: ((بسم الله)) في أوله أخرجها سعيد بن منصور. انظر فتح الباري ١/ ٢٤٤"
+translations:
+  en:
+    text: "[In the Name of Allah]. O Allah, I seek protection in You from evil and the evil ones (or, from the evil male and female Jinn)."
+    transliteration: "[Bismillāhi] Allāhumma 'innī 'a`ūdhu bika minal-khubthi walkhabā'ith."
+    citations:
+      - "See Fathul-Bari 1/244"
+    checked: { text: "603ccd8c", transliteration: "603ccd8c", citation.0: "a87afd33" }

@@ -1,0 +1,12 @@
+id: 301
+book_item: 3
+name: "دعاء لبس الثوب الجديد"
+translations:
+  en:
+    name: "When wearing a new garment"
+    checked: { name: "76422363" }
+practices:
+  - id: 30101
+    selection: { kind: dhikr, dhikr_id: 5 }
+    goal: null
+    proof: [6, 7]

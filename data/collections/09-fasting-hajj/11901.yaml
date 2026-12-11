@@ -1,0 +1,21 @@
+id: 11901
+book_item: 119
+name: "الدعاء يوم عرفة"
+translations:
+  en:
+    name: "The Day of 'Arafah"
+    checked: { name: "d6f36480" }
+schedule:
+  resets: yearly
+  daily:
+    from: fajr
+    to: maghrib
+  monthly:
+    hijri_days: [9]
+  yearly:
+    hijri_months: [dhu_al_hijjah]
+practices:
+  - id: 1190101
+    selection: { kind: dhikr, dhikr_id: 208 }
+    goal: null
+    proof: [207]

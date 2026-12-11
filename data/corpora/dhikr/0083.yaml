@@ -1,0 +1,18 @@
+id: 83
+text: "أَعـوذُ بِكَلِمـاتِ اللّهِ التّـامّـاتِ مِنْ شَـرِّ ما خَلَـق (ثلاث مرات إِذا أمسى)"
+hadith: [345, 316, 88]
+citations:
+  - "ابن السني، برقم ٦٨"
+  - "صحيح ابن ماجه، ٢/ ٢٦٦"
+  - "تحفة الأخيار لابن باز، ص٤٥"
+  - "انظر: صحيح الترمذي، ٣/ ١٨٧"
+translations:
+  en:
+    text: "I seek refuge in the Perfect Words of Allah from the evil of what He has created. (Recite three times in Arabic in the evening.)"
+    transliteration: "A`ūdhu bikalimāti-llāhit-tāmmāti min sharri mā khalaq."
+    citations:
+      - "Ibn As-Sunni no. 68. According to Al-Albani"
+      - "Ibn Majah's (2/266) chain of transmission is sound (Sahih),"
+      - "and following Ibn Baz 45"
+      - "At-Tirmidhi's report is good (Hasan)"
+    checked: { text: "1fb1ba1c", transliteration: "1fb1ba1c", citation.0: "a94519e3", citation.1: "c152cd8c", citation.2: "f12a4faf", citation.3: "f2754c6b" }

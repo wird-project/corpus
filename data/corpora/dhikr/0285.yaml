@@ -1,0 +1,8 @@
+id: 285
+text: "أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ"
+hadith: [211]
+translations:
+  en:
+    text: "I seek refuge in Allah and in His Power from the evil of what I find and of what I guard against."
+    transliteration: "A`ūdhu billāhi wa qudratihi min sharri mā ajidu wa uḥādhir."
+    checked: { text: "0224ec07", transliteration: "0224ec07" }

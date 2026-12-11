@@ -1,0 +1,14 @@
+id: 29
+text: "سُبْـحانَ رَبِّـيَ الْعَظـيم (ثلاث مرات)"
+hadith: [334, 32, 335, 281]
+citations:
+  - "النسائي، برقم ١٠٠٧"
+  - "انظر: صحيح الترمذي، ١/ ٨٣"
+translations:
+  en:
+    text: "[three times] Glory to my Lord the Exalted (three times in Arabic)"
+    transliteration: "Subḥāna Rabbiyal-`Aẓīm."
+    citations:
+      - "An-Nasa'i"
+      - "See Al-Albani's Sahih At-Tirmidhi 1/83"
+    checked: { text: "79b50e51", transliteration: "79b50e51", citation.0: "957897bc", citation.1: "b269fc70" }

@@ -1,0 +1,15 @@
+id: 11
+colour: parchment
+name: "المطر والريح"
+author: "القحطاني"
+translations:
+  en:
+    name: "Weather"
+    author: "al-Qaḥṭānī"
+programs:
+  - 6101
+  - 6201
+  - 6301
+  - 6401
+  - 6501
+  - 6601

@@ -1,0 +1,12 @@
+id: 501
+book_item: 5
+name: "ما يقول إذا وضع الثوب"
+translations:
+  en:
+    name: "Before undressing"
+    checked: { name: "78ee255d" }
+practices:
+  - id: 50101
+    selection: { kind: dhikr, dhikr_id: 8 }
+    goal: null
+    proof: [9]

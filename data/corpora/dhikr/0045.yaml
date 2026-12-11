@@ -1,0 +1,14 @@
+id: 45
+text: "اللّهُـمَّ اكْتُـبْ لي بِهـا عِنْـدَكَ أَجْـراً ، وَضَـعْ عَنِّـي بِهـا وِزْراً ، وَاجْعَـلها لي عِنْـدَكَ ذُخْـراً ، وَتَقَبَّـلها مِنِّي كَمَا تَقَبَّلْتَهَا مِنْ عَبْدِكَ دَاوُدَ."
+hadith: [46]
+citations:
+  - "الحاكم وصححه"
+  - "وافقه الذهبي، ١/ ٢١٩"
+translations:
+  en:
+    text: "O Allah, write it as a reward for me, and release me from a burden for it, and make it a treasure for me with You. Accept it from me as You accepted it from your servant Dawud."
+    transliteration: "Allāhummak’tub lī bihā `indaka ajra, waḍa` `annī bihā wizra, waj`alhā lī `indaka dhukhra, wa taqabbal’hā minnī kamā taqabbal’tahā min `abdika Dāwūd."
+    citations:
+      - "Al-Hakim who graded it authentic"
+      - "Ath-Thahabi agreed 1/219"
+    checked: { text: "3a11991a", transliteration: "3a11991a", citation.0: "071c2a37", citation.1: "8ac3ecea" }

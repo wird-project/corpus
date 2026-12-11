@@ -1,0 +1,12 @@
+id: 5301
+book_item: 53
+name: "دعاء من أصيب بمصيبة"
+translations:
+  en:
+    name: "For one afflicted by a calamity"
+    checked: { name: "e2134382" }
+practices:
+  - id: 530101
+    selection: { kind: dhikr, dhikr_id: 264 }
+    goal: null
+    proof: [127]

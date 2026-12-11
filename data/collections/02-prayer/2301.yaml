@@ -1,0 +1,16 @@
+id: 2301
+book_item: 23
+name: "الصلاة على النبي ﷺ بعد التشهد"
+translations:
+  en:
+    name: "Prayers upon the Prophet ﷺ after the tashahhud"
+    checked: { name: "cbee8fa5" }
+practices:
+  - id: 230101
+    selection: { kind: dhikr, dhikr_id: 47 }
+    goal: null
+    proof: [48]
+  - id: 230102
+    selection: { kind: dhikr, dhikr_id: 48 }
+    goal: null
+    proof: [49, 50]

@@ -1,0 +1,8 @@
+id: 203
+text: "قال صلى الله عليه وسلم: \"اللَّهُم فأيما مؤمن سببته فاجعل ذلك له قربة إليك يوم القيامة\""
+hadith: [199, 200]
+translations:
+  en:
+    text: "O Allah, whomever of the believers I have abused, give him the reward of a sacrificial slaughter for it on the Day of Resurrection."
+    transliteration: "Allāhumma fa'ayyumā mu'minin sababtuhu faj`al dhālika lahu qurbatan ilayka yawma ‘l-qiyāmah."
+    checked: { text: "ec3964bc", transliteration: "ec3964bc" }

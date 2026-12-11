@@ -1,0 +1,12 @@
+id: 103
+text: "اللّهُـمَّ إِنِّي أَعْوذُ بِكَ مِنَ الهَـمِّ وَ الْحُـزْنِ، والعًجْـزِ والكَسَلِ والبُخْـلِ والجُـبْنِ، وضَلْـعِ الـدَّيْنِ وغَلَبَـةِ الرِّجال"
+hadith: [103]
+citations:
+  - "انظر: البخاري مع الفتح، ١١/ ١٧٣"
+translations:
+  en:
+    text: "O Allah, I seek refuge in you from grief and sadness, from weakness and from laziness, from miserliness and from cowardice, from being overcome by debt and overpowered by men (i.e. others)."
+    transliteration: "Allāhumma 'innī 'a`ūdhu bika mina ‘l-ḥammi wa ‘l-ḥuzn, wa ‘l-`ajzi wa ‘l-kasal, wa ‘l-bukhli wa ‘l-jubn, wa ḍala`id-dayn, wa ghalabatir-rijāl."
+    citations:
+      - "See also Al-Asqalani, Fathul-Bari 11/173"
+    checked: { text: "00b25802", transliteration: "00b25802", citation.0: "b515a6bd" }

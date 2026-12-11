@@ -1,0 +1,12 @@
+id: 6701
+book_item: 67
+name: "دعاء رؤية الهلال"
+translations:
+  en:
+    name: "Upon sighting the crescent moon"
+    checked: { name: "e0e1c808" }
+practices:
+  - id: 670101
+    selection: { kind: dhikr, dhikr_id: 153 }
+    goal: null
+    proof: [323]

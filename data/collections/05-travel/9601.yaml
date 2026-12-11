@@ -1,0 +1,20 @@
+id: 9601
+book_item: 96
+name: "أذكار الخروج للسفر"
+translations:
+  en:
+    name: "Setting Out on a Journey"
+    checked: { name: "c7d15316" }
+practices:
+  - id: 960101
+    selection: { kind: dhikr, dhikr_id: 269 }
+    goal: { count: 3, open: false }
+    proof: [178]
+  - id: 960102
+    selection: { kind: dhikr, dhikr_id: 291 }
+    goal: null
+    proof: [178]
+  - id: 960103
+    selection: { kind: dhikr, dhikr_id: 270 }
+    goal: null
+    proof: [178]

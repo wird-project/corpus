@@ -1,0 +1,12 @@
+id: 7801
+book_item: 78
+name: "ما يقالُ للكافر إذا عطس فحمد الله"
+translations:
+  en:
+    name: "When a disbeliever praises Allah after sneezing"
+    checked: { name: "0ee9d104" }
+practices:
+  - id: 780101
+    selection: { kind: dhikr, dhikr_id: 167 }
+    goal: null
+    proof: [163, 302, 164]

@@ -1,0 +1,14 @@
+id: 131
+text: "لا إلهَ إلاّ اللّهُ وَاللّهُ أَكْبَـر، لا إلهَ إلاّ اللّهُ وحْـدَهُ، لا إلهَ إلاّ اللّهُ وحْـدَهُ لا شَريكَ لهُ، لا إلهَ إلاّ اللّهُ لهُ المُلكُ ولهُ الحَمْد، لا إلهَ إلاّ اللّهُ وَلا حَـوْلَ وَلا قُـوَّةَ إِلاّ بِالله"
+hadith: [124, 125]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٥٢"
+  - "صحيح ابن ماجه، ٢/ ٣١٧"
+translations:
+  en:
+    text: "There is none worthy of worship but Allah, Allah is the Most Great. None has the right to be worshipped but Allah alone. None has the right to be worshipped but Allah alone, Who has no partner. There is none worthy of worship but Allah, His is the dominion and His is the praise. There is none worthy of worship but Allah, there is no power and no might but by Allah."
+    transliteration: "Lā ilāha illallāh wallāhu Akbar, lā ilāha illallāhu waḥdah, lā ilāha illallāh waḥdahu lā sharīka lah, lā ilāha illallāh lahu ‘l-mulku wa lahu ‘l-ḥamd, lā ilāha illallāh wa lā ḥawla wa lā quwwata illā billāh."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/152"
+      - "Sahih Ibn Majah 2/317"
+    checked: { text: "c007316e", transliteration: "c007316e", citation.0: "1d0fb757", citation.1: "f736e4ae" }

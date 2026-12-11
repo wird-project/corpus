@@ -1,0 +1,12 @@
+id: 4801
+book_item: 48
+name: "ما يعوذ به الأولاد"
+translations:
+  en:
+    name: "Placing children under Allah’s protection"
+    checked: { name: "85319f4b" }
+practices:
+  - id: 480101
+    selection: { kind: dhikr, dhikr_id: 125 }
+    goal: null
+    proof: [119]

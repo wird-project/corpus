@@ -1,0 +1,8 @@
+id: 91
+text: "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنَا وَسَقَانَا، وَكَفَانَا، وَآوَانَا، فَكَمْ مِمَّنْ لاَ كَافِيَ لَهُ وَلاَ مُؤْوِيَ"
+hadith: [94]
+translations:
+  en:
+    text: "Praise is to Allah Who has provided us with food and with drink, sufficed us and gave us an abode, for how many are there with no provision and no home."
+    transliteration: "Alḥamdu lillāhil-lathī 'aṭ`amanā wa saqānā, wa kafānā, wa 'āwānā, fakam mimman lā kāfiya lahu wa lā mu'wī."
+    checked: { text: "8b7ed57a", transliteration: "8b7ed57a" }

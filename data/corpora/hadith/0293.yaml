@@ -1,0 +1,7 @@
+id: 293
+matn: "أخبرنَا يُونُس بن عبد الْأَعْلَى عَن ابْن وهب قَالَ أَخْبرنِي اللَّيْث بن سعد عَن سُلَيْمَان بن عبد الرَّحْمَن عَن الْقَاسِم مولى عبد الرَّحْمَن بن يزِيد بن مُعَاوِيَة عَن أبي ايوب أَنه قَالَ وَهُوَ فِي أَرض الرّوم إِن رَسُول الله ﷺ قَالَ من قَالَ غدْوَة لَا إِلَه إِلَّا الله وَحده لَا شريك لَهُ لَهُ الْملك وَله الْحَمد وَهُوَ على كل شَيْء قدير عشر مَرَّات كتب الله لَهُ عشر حَسَنَات ومحا عَنهُ عشر سيئات وكنّ لَهُ بِقدر عشر رِقَاب وَأَجَارَهُ الله من الشَّيْطَان وَمن قَالَهَا عَشِيَّة كَانَ لَهُ مثل ذَلِك"
+reference: "عمل اليوم والليلة للنسائي ٢٤، ص١٤٨ (النسائي في عمل اليوم والليلة، برقم ٢٤، وانظر: صحيح الترغيب والترهيب، ١/ ٢٧٢)"
+translations:
+  en:
+    reference: "An-Nasa'i, 'Amal al-Yawm wal-Laylah 24, p. 148 (An-Nasa'i, 'Amalul-Yawm wal-Laylah (no. 24). Its chain of transmission is sound (Sahih). Albani 1/272. Abu Hurayrah «fe narrated that the Prophet (ﷺ) j§ said: \"Allah will write one hundred Hasanat for whoever says There is no God but Allah alone, He has no partner. To Allah is possession of everything, and to Him all praise is. He is Capable of all things' ten times in the morning, and forgive him one hundred misdeeds. He will have the reward of freeing a slave and will be protected from Satan throughout the day unto dusk. Whoever says it in the evening will have the same reward.\")"
+    checked: { reference: "82cd5e77" }

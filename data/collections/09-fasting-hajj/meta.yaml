@@ -1,0 +1,20 @@
+id: 10
+colour: violet
+name: "الصيام والحج"
+author: "القحطاني"
+translations:
+  en:
+    name: "Fasting & Hajj"
+    author: "al-Qaḥṭānī"
+programs:
+  - 6701
+  - 6801
+  - 7301
+  - 7401
+  - 7501
+  - 11501
+  - 11601
+  - 11701
+  - 11901
+  - 12001
+  - 12701

@@ -1,0 +1,16 @@
+id: 4901
+book_item: 49
+name: "الدعاء للمريض في عيادته"
+translations:
+  en:
+    name: "When visiting the sick"
+    checked: { name: "4b47999f" }
+practices:
+  - id: 490101
+    selection: { kind: dhikr, dhikr_id: 126 }
+    goal: null
+    proof: []
+  - id: 490102
+    selection: { kind: dhikr, dhikr_id: 127 }
+    goal: { count: 7, open: false }
+    proof: [120, 121]

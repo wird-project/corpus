@@ -1,0 +1,12 @@
+id: 53
+text: "اللّهُـمَّ أَعِـنِّي عَلـى ذِكْـرِكَ وَشُكْـرِك ، وَحُسْـنِ عِبـادَتِـك"
+hadith: [55, 56]
+citations:
+  - "صححه الألباني في صحيح أبي داود، ١/ ٢٨٤"
+translations:
+  en:
+    text: "O Allah, help me to remember You, to give You thanks, and to perform Your worship in the best manner."
+    transliteration: "Allāhumma ‘a`innī `alā dhikrika, wa shukrika, wa ḥusni `ibādatik."
+    citations:
+      - "See also Al-Albani Sahih Abu Dawud 1 /284"
+    checked: { text: "9878471c", transliteration: "9878471c", citation.0: "8e2ce1da" }

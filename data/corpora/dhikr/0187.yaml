@@ -1,0 +1,12 @@
+id: 187
+text: "أَسْتَـوْدِعُ اللَّهَ ديـنَكَ وَأَمانَتَـكَ، وَخَـواتيـمَ عَمَـلِك"
+hadith: [305, 181]
+citations:
+  - "صححه الألباني في صحيح سنن الترمذي، ٣/ ٤١٩"
+translations:
+  en:
+    text: "I leave your religion in the care of Allah, as well as your safety, and the last of your deeds."
+    transliteration: "Astawdi`ullāha dīnak, wa amānatak, wa khawātīma `amalik."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 2/155"
+    checked: { text: "227c5c42", transliteration: "227c5c42", citation.0: "c5de90da" }

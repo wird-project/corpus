@@ -1,0 +1,12 @@
+id: 3801
+book_item: 38
+name: "الدعاء على العدو"
+translations:
+  en:
+    name: "Against enemies"
+    checked: { name: "df48d949" }
+practices:
+  - id: 380101
+    selection: { kind: dhikr, dhikr_id: 111 }
+    goal: null
+    proof: [112]

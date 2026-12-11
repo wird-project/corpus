@@ -1,0 +1,20 @@
+id: 18
+text: "أَعوذُ باللهِ العَظيـم وَبِوَجْهِـهِ الكَرِيـم وَسُلْطـانِه القَديـم مِنَ الشّيْـطانِ الرَّجـيم، [ بِسْـمِ الله، وَالصَّلاةُ وَالسَّلامُ عَلى رَسولِ الله]، اللّهُـمَّ افْتَـحْ لي أَبْوابَ رَحْمَتـِك"
+hadith: [312, 273, 274]
+citations:
+  - "أبو داود، برقم ٤٦٦"
+  - "صحيح الجامع، برقم ٤٥٩١"
+  - "صحيح الجامع، ١/ ٥٢٨"
+  - "في سنن ابن ماجه من حديث فاطمة ﵂: ((اللهم اغفر لي ذنوبي، وافتح لي أبواب رحمتك))، وصححه الألباني لشواهده"
+  - "انظر: صحيح ابن ماجه، ١/ ١٢٨ - ١٢٩"
+translations:
+  en:
+    text: "I seek refuge in Almighty Allah, By His Noble Face, By His primordial power, From Satan the outcast. [In the Name of Allah, and blessings and peace be upon the Messenger of Allah. O Allah, open before me the doors of Your mercy."
+    transliteration: "'A`ūdhu billāhi l-`aẓīm, wa bi-wajhihil-karīm, wa sultānihil-qadīm, min ash-shaytānir-rajīm. [Bismillāhi, wassalātu wassalāmu `alā rasūlillāhi.] Allāhummaftaḥ lī 'abwāba raḥmatik."
+    citations:
+      - "Abu Dawud and Al-Albani"
+      - "Sahihul-Jdmi' As-Saghir (Hadithno. 4591). 2"
+      - "see also Al-Albani, Sahihul-Jami'As-Saghir 1/528. 4"
+      - "Ibn Majah on the authority of Fatimah (RA), : \"O Allah, forgive me my sins and open for me the doors of Your mercy.\" It was graded authentic by Al-Albani due to supporting Ahadith"
+      - "See Sahih Ibn Majah 1/128-9"
+    checked: { text: "0672883e", transliteration: "0672883e", citation.0: "89013627", citation.1: "c6a3156c", citation.2: "dfbf007f", citation.3: "ea4ba314", citation.4: "753f194a" }

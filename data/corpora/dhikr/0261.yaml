@@ -1,0 +1,12 @@
+id: 261
+text: "وَاللَّهُ أَكْبَرُ"
+hadith: [255]
+citations:
+  - "مسلم، ٤/ ٢٠٩١"
+translations:
+  en:
+    text: "Allah is the Most Great"
+    transliteration: "Wallāhu Akbar."
+    citations:
+      - "Muslim 4/2091"
+    checked: { text: "fbc97a47", transliteration: "fbc97a47", citation.0: "1c429872" }

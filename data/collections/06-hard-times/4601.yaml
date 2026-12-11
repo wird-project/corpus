@@ -1,0 +1,12 @@
+id: 4601
+book_item: 46
+name: "الدعاء حينما يقع مالا يرضاه أو غلب على أمره"
+translations:
+  en:
+    name: "When stricken with a mishap or overtaken by an affair"
+    checked: { name: "f6b31cc6" }
+practices:
+  - id: 460101
+    selection: { kind: dhikr, dhikr_id: 123 }
+    goal: null
+    proof: [118]

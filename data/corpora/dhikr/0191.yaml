@@ -1,0 +1,8 @@
+id: 191
+text: "أَعـوذُ بِكَلِـماتِ اللّهِ التّـامّاتِ مِنْ شَـرِّ ما خَلَـق"
+hadith: [185, 349]
+translations:
+  en:
+    text: "I seek refuge in the Perfect Words of Allah from the evil of what He has created."
+    transliteration: "A`ūdhu bikalimāti ‘llāhit-tāmmāti min sharri mā khalaq."
+    checked: { text: "a79a3bd5", transliteration: "a79a3bd5" }

@@ -1,0 +1,16 @@
+id: 59
+text: "اللّهُـمَّ إِنِّـي أَسْأَلُـكَ بِأَنَّـي أَشْـهَدُ أَنَّـكَ أنْـتَ اللهُ لا إِلـهَ إِلاّ أَنْـت الأَحَـدُ الصَّـمَدُ الَّـذي لَـمْ يَلِـدْ وَلَمْ يولَـدْ وَلَمْ يَكـنْ لَهُ كُـفُواً أَحَـد"
+hadith: [60, 61, 62]
+citations:
+  - "أحمد، برقم ١٨٩٧٤"
+  - "انظر: صحيح ابن ماجه، ٢/ ٣٢٩"
+  - "صحيح الترمذي، ٣/ ١٦٣"
+translations:
+  en:
+    text: "O Allah, I ask You, by the fact that I bear witness that You are Allah. There is none worthy of worship but You, the Only God, Independent of creation, Who was not begotten and begets not, and none is equal to Him."
+    transliteration: "Allāhumma innī as'aluka bi'annī ash-hadu annaka ant-Allāh lā 'ilāha 'illā ant, Al-Aḥaduṣ-ṣamad alladhī lam yalid wa lam yūlad wa lam yakun lahu kufuwan aḥad."
+    citations:
+      - "Ahmad 5/360."
+      - "See also Al-Albani, Sahih Ibn Majah 2/329"
+      - "Sahih At-Tirmidhi 3/163"
+    checked: { text: "d0bcc3f8", transliteration: "d0bcc3f8", citation.0: "66b7eaf2", citation.1: "e5408440", citation.2: "bb4dbff1" }

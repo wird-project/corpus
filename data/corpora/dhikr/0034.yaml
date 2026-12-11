@@ -1,0 +1,8 @@
+id: 34
+text: "سَمِـعَ اللهُ لِمَـنْ حَمِـدَه"
+hadith: [39]
+translations:
+  en:
+    text: "Allah hears whoever praises Him."
+    transliteration: "Sami`allāhu liman ḥamidah."
+    checked: { text: "c7e0ff30", transliteration: "c7e0ff30" }

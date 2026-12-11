@@ -1,0 +1,12 @@
+id: 7301
+book_item: 73
+name: "الدعاء إذا أفطر عند أهل بيت"
+translations:
+  en:
+    name: "When breaking fast in someone’s home"
+    checked: { name: "5260beec" }
+practices:
+  - id: 730101
+    selection: { kind: dhikr, dhikr_id: 162 }
+    goal: null
+    proof: [156, 157]

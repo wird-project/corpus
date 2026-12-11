@@ -1,0 +1,12 @@
+id: 9201
+book_item: 92
+name: "دعاء الخوف من الشرك"
+translations:
+  en:
+    name: "For fear of shirk"
+    checked: { name: "f06dc4d2" }
+practices:
+  - id: 920101
+    selection: { kind: dhikr, dhikr_id: 180 }
+    goal: null
+    proof: [348]

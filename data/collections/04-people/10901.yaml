@@ -1,0 +1,12 @@
+id: 10901
+book_item: 109
+name: "كيف يرد السلام على الكافر إذا سلم"
+translations:
+  en:
+    name: "Returning a greeting to a disbeliever"
+    checked: { name: "3004b66e" }
+practices:
+  - id: 1090101
+    selection: { kind: dhikr, dhikr_id: 272 }
+    goal: null
+    proof: [194, 195]

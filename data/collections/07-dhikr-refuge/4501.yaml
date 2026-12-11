@@ -1,0 +1,20 @@
+id: 4501
+book_item: 45
+name: "دعاء طرد الشيطان ووساوسه"
+translations:
+  en:
+    name: "For expelling the devil and his whisperings"
+    checked: { name: "155ac018" }
+practices:
+  - id: 450101
+    selection: { kind: dhikr, dhikr_id: 120 }
+    goal: null
+    proof: []
+  - id: 450102
+    selection: { kind: dhikr, dhikr_id: 121 }
+    goal: null
+    proof: [117]
+  - id: 450103
+    selection: { kind: dhikr, dhikr_id: 122 }
+    goal: null
+    proof: [259]

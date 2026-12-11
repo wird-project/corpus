@@ -1,0 +1,12 @@
+id: 12301
+book_item: 123
+name: "ما يفعل من أتاه أمر يسره"
+translations:
+  en:
+    name: "Upon receiving pleasant news"
+    checked: { name: "b7714649" }
+practices:
+  - id: 1230101
+    selection: { kind: dhikr, dhikr_id: 213 }
+    goal: null
+    proof: [209, 210, 350]

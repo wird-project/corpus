@@ -1,0 +1,12 @@
+id: 14
+text: "بِسْمِ اللهِ ، تَوَكَّلْـتُ عَلى اللهِ وَلا حَوْلَ وَلا قُـوَّةَ إِلاّ بِالله"
+hadith: [16, 17]
+citations:
+  - "انظر: صحيح الترمذي ٣/ ١٥١"
+translations:
+  en:
+    text: "In the Name of Allah, I have placed my trust in Allah, there is no might and no power except by Allah."
+    transliteration: "Bismillāhi, tawakkaltu `alallāhi, wa lā ḥawla wa lā quwwata illā billāh."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/151"
+    checked: { text: "a2453f72", transliteration: "a2453f72", citation.0: "b6ef75ac" }

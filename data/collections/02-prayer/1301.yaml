@@ -1,0 +1,12 @@
+id: 1301
+book_item: 13
+name: "دعاء دخول المسجد"
+translations:
+  en:
+    name: "Upon entering the mosque"
+    checked: { name: "20efd053" }
+practices:
+  - id: 130101
+    selection: { kind: dhikr, dhikr_id: 18 }
+    goal: null
+    proof: [312, 273, 274]

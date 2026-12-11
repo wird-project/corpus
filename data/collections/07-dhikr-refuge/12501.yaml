@@ -1,0 +1,12 @@
+id: 12501
+book_item: 125
+name: "ما يقول من خشي أن يصيب شيئاً بعينه"
+translations:
+  en:
+    name: "When in fear of afflicting something with an (evil) eye from oneself"
+    checked: { name: "637e139d" }
+practices:
+  - id: 1250101
+    selection: { kind: dhikr, dhikr_id: 274 }
+    goal: null
+    proof: []

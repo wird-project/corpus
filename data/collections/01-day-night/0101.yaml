@@ -1,0 +1,28 @@
+id: 101
+name: "أذكار الاستيقاظ من النوم"
+translations:
+  en:
+    name: "Waking"
+    checked: { name: "3722fbda" }
+schedule:
+  resets: daily
+  daily:
+    from: fajr
+    to: sunrise
+practices:
+  - id: 10101
+    selection: { kind: dhikr, dhikr_id: 1 }
+    goal: null
+    proof: [1, 2]
+  - id: 10102
+    selection: { kind: dhikr, dhikr_id: 2 }
+    goal: null
+    proof: [3]
+  - id: 10103
+    selection: { kind: dhikr, dhikr_id: 3 }
+    goal: null
+    proof: [4]
+  - id: 10104
+    selection: { kind: quran_ayah_range, ref: "3:190-200" }
+    goal: null
+    proof: [243]

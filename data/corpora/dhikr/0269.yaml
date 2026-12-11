@@ -1,0 +1,8 @@
+id: 269
+text: "اللَّهُ أَكْبَرُ"
+hadith: [178]
+translations:
+  en:
+    text: "Allah is the Most Great."
+    transliteration: "Allāhu Akbar"
+    checked: { text: "0f55d2e0", transliteration: "0f55d2e0" }

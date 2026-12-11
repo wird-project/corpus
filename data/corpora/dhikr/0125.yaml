@@ -1,0 +1,8 @@
+id: 125
+text: "كان رسول الله صلى الله عليه وسلم يعوذ الحسن والحسين \" أعيذكما بكلمات الله التامة ، من كل شيطان وهامة ، ومن كل عينِ لامة \""
+hadith: [119]
+translations:
+  en:
+    text: "I seek protection for you in the Perfect Words of Allah from every devil and every beast, and from every envious blameworthy eye."
+    transliteration: "The Prophet (ﷺ) used to seek Allah's protection for Al-Hasan and Al-Husain by saying: U`īthukumā bikalimāti ‘llāhit-tāmmati min kulli shayṭānin wa hāmmah, wa min kulli `aynin lāmmah"
+    checked: { text: "ca403fe0", transliteration: "ca403fe0" }

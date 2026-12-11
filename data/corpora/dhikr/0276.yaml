@@ -1,0 +1,8 @@
+id: 276
+text: "أَعـوذُ بِاللهِ مِنَ الشَّـيْطانِ مِنْ نَفْخِـهِ وَنَفْـثِهِ وَهَمْـزِه"
+hadith: [30, 31, 313, 247]
+translations:
+  en:
+    text: "I seek refuge in Allah from Satan. From his breath, and from his voice, and from his whisper."
+    transliteration: "'A `ūdhu billāhi min ash-shayṭān min nafkhihi, wa nafthihi, wa hamzihi."
+    checked: { text: "f1bc7b3f", transliteration: "f1bc7b3f" }

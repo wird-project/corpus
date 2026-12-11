@@ -1,0 +1,13 @@
+id: 254
+text: "اللهم بك أمسينا وبك أصبحنا وبك نحيا وبك نموت وإليك المصير"
+note: "أذكار الصباح والمساء"
+citations:
+  - "انظر: صحيح الترمذي ٣/ ١٤٢"
+translations:
+  en:
+    text: "O Allah, You bring us the end of the day as You bring us its beginning, You bring us life and you bring us death, and to You is our fate."
+    transliteration: "Allāhumma bika amsaynā wa bika aṣbaḥnā, wa bika naḥyā, wa bika namūt, wa ilaykal-maṣīr"
+    note: "In the morning and evening"
+    citations:
+      - "Sahih At-Tirmidhi 3/142.'"
+    checked: { text: "414b11db", transliteration: "414b11db", note: "cc817823", citation.0: "7669721b" }

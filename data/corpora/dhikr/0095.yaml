@@ -1,0 +1,12 @@
+id: 95
+text: "أَعـوذُ بِكَلِمـاتِ اللّهِ التّـامّـاتِ مِن غَضَـبِهِ وَعِـقابِهِ وَشَـرِّ عِبـادِهِ وَمِنْ هَمَـزاتِ الشَّـياطينِ وَأَنْ يَحْضـرون"
+hadith: [96]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٧١"
+translations:
+  en:
+    text: "I seek refuge in the Perfect Words of Allah from His anger and His punishment, from the evil of His slaves, and from the taunts of devils and from their presence."
+    transliteration: "A`ūdhu bikalimāti ‘llāhit-tāmmāti min ghaḍabihi wa `iqābihi wa sharri `ibādih, wa min hamazātish-shayāṭīni wa an yaḥḍurūn."
+    citations:
+      - "See also Al-Albani, Sahih At- Tirmidhi 3/171"
+    checked: { text: "18229409", transliteration: "18229409", citation.0: "f32de196" }

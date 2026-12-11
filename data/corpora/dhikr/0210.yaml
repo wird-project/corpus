@@ -1,0 +1,15 @@
+id: 210
+text: "يُكَبِّرُ كُلَّمَا رَمَى بِحَصَاةٍ عِنْدَ الْجِمَارِ الثَّلاَثِ، ثُمَّ يَتَقَدَّمُ، ويَقِفُ يَدْعُو مُسْتَقْبِلَ الْقِبلَةِ، رَافِعاً يَدَيْهِ بَعْدَ الْجَمْرَةِ الْأُولَى وَالثَّانِيَةِ. أَمَّا جَمْرَةُ الْعَقَبَةِ فَيَرْمِيهَا وَيُكَبِّرُ عِنْدَ كُلِّ حَصَاةٍ وَيَنْصَرِفُ وَلاَ يَقِفُ عِنْدَهَا"
+note: "التكبير عند رمي الجمار مع كل حصاة"
+citations:
+  - "البخاري مع الفتح، ٣/ ٥٨٣، و٣/ ٥٨٤، و٣/ ٥٨١، برقم ١٧٥٣"
+  - "مسلم أيضاً، برقم ١٢١٨"
+translations:
+  en:
+    text: "The Prophet (ﷺ) said Allāhu Akbar (Allah is the Most Great) with each pebble he threw at the three pillars. Then he went forward, stood facing the Qiblah, and raised his hands and called upon Allah. That was after (stoning) the first and second pillars. As for the third, he stoned it and called out Allāhu Akbar with every pebble he threw, but when he was finished he left without standing at it (for supplications)."
+    transliteration: "--"
+    note: "Takbir when throwing each pebble at the Jamarat"
+    citations:
+      - "Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 3/581, 3, 4"
+      - "Muslim"
+    checked: { text: "93979513", transliteration: "93979513", note: "8aef07a6", citation.0: "36402963", citation.1: "60d33c66" }

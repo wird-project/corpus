@@ -1,0 +1,5 @@
+# Every language and its state. A published language gets its own file in each release (and a Qurʾān
+# file); a draft is validated but not shipped. Arabic is always published.
+languages:
+  ar: { state: published }
+  en: { state: published }

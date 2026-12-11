@@ -1,0 +1,13 @@
+id: 174
+text: "سُبْحـانَكَ اللّهُـمَّ وَبِحَمدِك، أَشْهَـدُ أَنْ لا إِلهَ إِلاّ أَنْتَ أَسْتَغْفِرُكَ وَأَتوبُ إِلَـيْك"
+hadith: [171, 172, 328, 325]
+citations: []
+translations:
+  en:
+    text: "Glory is to You, O Allah, and praise is to You. I bear witness that there is none worthy of worship but You. I seek Your forgiveness and repent to You."
+    transliteration: "Subhānaka Allāhumma wa biḥamdik, ash-hadu an lā ilāha illā ant, astaghfiruka wa atību ilayk."
+    citations:
+      - "Ibn Majah"
+      - "An-Nasa'i."
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/ 153. Aishah (RA) said: \"Allah's Messenger (ﷺ) did not sit in a gathering, and did not recite the Qur'an, and did not perform any prayer without concluding by saying ... (then she quoted the above).\""
+    checked: { text: "261002e2", transliteration: "261002e2" }

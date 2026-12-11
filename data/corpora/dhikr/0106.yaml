@@ -1,0 +1,12 @@
+id: 106
+text: "اللهُ اللهُ رَبِّي لا أُشْـرِكُ بِهِ شَيْـئاً"
+hadith: [107]
+citations:
+  - "انظر: صحيح ابن ماجه، ٢/ ٣٣٥"
+translations:
+  en:
+    text: "Allah, Allah is my Lord. I do not associate anything with Him."
+    transliteration: "Allāh, Allāhu Rabbī lā ushriku bihi shay'a."
+    citations:
+      - "See also Al-Albani, Sahih Ibn Mdjah 2/335"
+    checked: { text: "f183ab26", transliteration: "f183ab26", citation.0: "e5bcc51b" }

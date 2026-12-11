@@ -1,0 +1,12 @@
+id: 10601
+book_item: 106
+name: "ما يقول من أتاه أمر يسره أو يكرهه"
+translations:
+  en:
+    name: "What to say upon receiving pleasing or displeasing news"
+    checked: { name: "90f3b049" }
+practices:
+  - id: 1060101
+    selection: { kind: dhikr, dhikr_id: 193 }
+    goal: null
+    proof: []

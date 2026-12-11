@@ -1,0 +1,12 @@
+id: 118
+text: "اللَّهُمَّ لاَ سَهْلَ إِلاَّ مَا جَعَلْتَهُ سَهْلاً، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلاً"
+hadith: [299, 300]
+citations:
+  - "صححه عبد القادر الأرناؤوط في تخريج الأذكار للنووي، ص١٠٦"
+translations:
+  en:
+    text: "O Allah, there is no ease other than what You make easy. If You please You ease sorrow."
+    transliteration: "Allāhumma lā saḥla illā ma ja`altahu saḥla wa anta taj`alu ‘l-ḥazna idhā shi'ta saḥla."
+    citations:
+      - "It was also declared authentic by 'Abdul-Qadir Al-Arna'ut in his checking of An-Nawawi's Kitabul-Athkarp. 106"
+    checked: { text: "677864ea", transliteration: "677864ea", citation.0: "930d2011" }

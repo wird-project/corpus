@@ -1,0 +1,13 @@
+id: 126
+text: "لا بأْسَ طَهـورٌ إِنْ شـاءَ الله"
+note: "الدعاء للمريض في عيادته"
+citations:
+  - "البخاري مع الفتح، ١٠/ ١١٨"
+translations:
+  en:
+    text: "Do not worry, it will be a purification (for you), Allah willing."
+    transliteration: "Lā ba'sa ṭahūrun in shā Allāh."
+    note: "When visiting the sick"
+    citations:
+      - "Al-Bukhari, cf. Al-Asqalani Fathul-Bari 10/118"
+    checked: { text: "a8f3971d", transliteration: "a8f3971d", note: "4b47999f", citation.0: "f545ba5e" }

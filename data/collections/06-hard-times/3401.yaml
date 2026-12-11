@@ -1,0 +1,16 @@
+id: 3401
+book_item: 34
+name: "دعاء الهم والحزن"
+translations:
+  en:
+    name: "For anxiety and sorrow"
+    checked: { name: "337e8221" }
+practices:
+  - id: 340101
+    selection: { kind: dhikr, dhikr_id: 102 }
+    goal: null
+    proof: [347]
+  - id: 340102
+    selection: { kind: dhikr, dhikr_id: 103 }
+    goal: null
+    proof: [103]

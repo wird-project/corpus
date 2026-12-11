@@ -1,0 +1,8 @@
+id: 109
+text: "اللَّهُمَّ ربَّ السَّمَوَاتِ السَّبْعِ، وَرَبَّ الْعَرْشِ الْعَظِيمِ، كُنْ لِي جَاراً مِنْ فُلاَنِ بْنِ فُلاَنٍ، وَأَحْزَابِهِ مِنْ خَلاَئِقِكَ، أَنْ يَفْرُطَ عَلَيَّ أَحَدٌ مِنْهُمْ أَوْ يَطْغَى، عَزَّ جَارُكَ، وَجَلَّ ثَنَاؤُكَ، وَلاَ إِلَهَ إِلاَّ أَنْتَ"
+hadith: [111]
+translations:
+  en:
+    text: "O Allah, Lord of the seven heavens, Lord of the Magnificent Throne, be for me a support against [such and such a person] and his helpers from among your creatures, lest any of them abuse me or do me wrong. Mighty is Your patronage, and glorious are Your praises. There is none worthy of worship but You."
+    transliteration: "Allāhumma Rabbas-samāwātis-sab`, wa Rabba ‘l-`Arshi ‘l-`Aẓīm, kun lī jāran min [here you mention the person's name], wa aḥzābihi min khalā'iqik, an yafruṭa `alayya aḥadun minhum aw yaṭghā, `azza jāruk, wa jalla thanā'uk, wa lā ilāha illā ant."
+    checked: { text: "a847dce0", transliteration: "a847dce0" }

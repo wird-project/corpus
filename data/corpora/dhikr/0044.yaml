@@ -1,0 +1,14 @@
+id: 44
+text: "اللّهُـمَّ اغْفِـرْ لي ، وَارْحَمْـني ، وَاهْدِنـي ، وَاجْبُرْنـي ، وَعافِنـي وَارْزُقْنـي وَارْفَعْـني"
+hadith: [320, 336, 321]
+citations:
+  - "صحيح الترمذي، ١/ ٩٠"
+  - "صحيح ابن ماجه، ١/ ١٤٨"
+translations:
+  en:
+    text: "O Allah forgive me, have mercy on me, guide me, support me, protect me, provide for me, and elevate me."
+    transliteration: "Allāhumma’ghfir lī, war’ḥamnī, wahdinī, wajburnī, wa `āfinī, warzuqnī, warfa`nī."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 1/90"
+      - "Sahih Ibn Majah 1/148"
+    checked: { text: "0fa5fc36", transliteration: "0fa5fc36", citation.0: "5f84f9af", citation.1: "9984d491" }

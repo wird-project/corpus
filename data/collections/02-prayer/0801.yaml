@@ -1,0 +1,12 @@
+id: 801
+book_item: 8
+name: "الذكر قبل الوضوء"
+translations:
+  en:
+    name: "Before ablution"
+    checked: { name: "2991c381" }
+practices:
+  - id: 80101
+    selection: { kind: dhikr, dhikr_id: 11 }
+    goal: null
+    proof: [331, 311]

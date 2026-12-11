@@ -1,0 +1,12 @@
+id: 64
+text: "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ (عَشْرَ مَرّاتٍ بَعْدَ صَلاةِ الْمَغْرِبِ وَالصُّبْحِ)"
+hadith: [66, 341]
+citations:
+  - "انظر تخريجه في: زاد المعاد ١/ ٣٠٠"
+translations:
+  en:
+    text: "(Recite ten times in Arabic after the Maghrib and Fajr prayers.) None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise. He brings life and He causes death, and He is Able to do all things."
+    transliteration: "Lā ilāha illallāh waḥdahu lā sharīka lah, lahu‘l-mulku wa lahu‘l-ḥamd yuḥyī wa yumīt wa huwa `alā kulli shay'in qadīr."
+    citations:
+      - "See its checking in Ibn Al-Qayyim Al-Jawziyyah's Zddul-Ma'ad 1/300"
+    checked: { text: "a9e1e52b", transliteration: "a9e1e52b", citation.0: "619831f5" }

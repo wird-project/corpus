@@ -1,0 +1,12 @@
+id: 32
+text: "اللّهُـمَّ لَكَ رَكَـعْتُ وَبِكَ آمَـنْت، ولَكَ أَسْلَـمْت ، خَشَـعَ لَكَ سَمْـعي، وَبَصَـري ، وَمُخِّـي، وَعَظْمـي، وَعَصَـبي ، وَما استَقَـلَّ بِهِ قَدَمي"
+hadith: [28, 37, 249]
+citations:
+  - "النسائي، برقم ١٠٤٩"
+translations:
+  en:
+    text: "O Allah , to You I bow (in prayer) and in You I believe and to You I have submitted. Before You my hearing is humbled, and my sight, and my mind, my bones, my nerves and what my feet have mounted upon (for travel)."
+    transliteration: "Allāhumma laka raka`tu, wa bika 'āmantu, wa laka 'aslamtu khasha`a laka sam`ee wa baṣarī, wa mukhkhī, wa `aẓmī, wa `aṣabī, wa mastaqalla bihi qadamī."
+    citations:
+      - "An-Nasa'i"
+    checked: { text: "2814ead6", transliteration: "2814ead6", citation.0: "939e1fd7" }

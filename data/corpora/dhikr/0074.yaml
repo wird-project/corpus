@@ -1,0 +1,16 @@
+id: 74
+text: "بِسـمِ اللهِ الذي لا يَضُـرُّ مَعَ اسمِـهِ شَيءٌ في الأرْضِ وَلا في السّمـاءِ وَهـوَ السّمـيعُ العَلـيم .\n(ثلاث مرات)"
+hadith: [80, 81, 82]
+citations:
+  - "صحيح ابن ماجه، ٢/ ٣٣٢"
+  - "أحمد، برقم ٤٤٦"
+  - "حسّن إسناده العلامة ابن باز ﵀ في تحفة الأخيار، ص٣٩"
+translations:
+  en:
+    text: "In the Name of Allah, Who with His Name nothing can cause harm in the earth nor in the heavens, and He is the All-Hearing, the All-Knowing. (Recite three times in Arabic)."
+    transliteration: "Bismillāhi ‘l-ladhī lā yaḍurru ma`a-smihi shay'un fil-'arḍi wa lā fis-samā' wa huwas-Samī `ul-`Alīm."
+    citations:
+      - "Ibn Majah 2/332"
+      - "Ahmad"
+      - "Ibn Baz, p. 39"
+    checked: { text: "c64d5a0e", transliteration: "c64d5a0e", citation.0: "8961d630", citation.1: "cefbfda6", citation.2: "fcd9f3b7" }

@@ -1,0 +1,14 @@
+id: 120
+text: "الاستعاذة بالله منه"
+note: "دعاء طرد الشيطان ووساوسه"
+citations: []
+translations:
+  en:
+    text: "Seeking refuge with Allah against him (i.e. by saying I seek refuge in Allah from Satan the outcast)."
+    transliteration: "A`ūdhu billāhi minash-shayṭānir-rajīm."
+    note: "For expelling the devil and his whisperings"
+    citations:
+      - "Abu Dawud 1/206"
+      - "At-Tirmidhi."
+      - "See also Al-Albani, Sahih At-Tirmidhi 1/77, and Surat Al-Mu'minun, 23:98-9"
+    checked: { text: "526f5c3a", transliteration: "526f5c3a", note: "155ac018" }

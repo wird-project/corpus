@@ -1,0 +1,12 @@
+id: 43
+text: "رَبِّ اغْفِـرْ لي ، رَبِّ اغْفِـرْ لي"
+hadith: [44]
+citations:
+  - "انظر: صحيح ابن ماجه، ١/ ١٤٨"
+translations:
+  en:
+    text: "Lord, forgive me. My Lord, forgive me."
+    transliteration: "Rabbi’ghfir lī, Rabbi’ghfir lī."
+    citations:
+      - "See also Al-Albani, Sahihibn Mdjah 1/148"
+    checked: { text: "6ee13f0e", transliteration: "6ee13f0e", citation.0: "85789fa6" }

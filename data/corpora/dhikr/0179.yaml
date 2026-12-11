@@ -1,0 +1,12 @@
+id: 179
+text: "بارَكَ اللهُ لَكَ في أَهْلِكَ وَمالِك، إِنَّما جَـزاءُ السَّلَفِ الْحَمْدُ والأَداء"
+hadith: [303, 176]
+citations:
+  - "انظر: صحيح ابن ماجه، ٢/ ٥٥"
+translations:
+  en:
+    text: "May Allah bless you in your family and your wealth, surely the reward for a loan is praise and returning (what was borrowed)."
+    transliteration: "Bārakallāhu laka fī ahlika wa mālik, innamā jazā'us-salafi ‘l-ḥamdu wa‘l-adā'."
+    citations:
+      - "See also Al-Albani, Sahih Ibn Majah2/55"
+    checked: { text: "9abb7035", transliteration: "9abb7035", citation.0: "22151d43" }

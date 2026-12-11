@@ -1,0 +1,12 @@
+id: 8001
+book_item: 80
+name: "دعاء المتزوج لنفسه ودعاء شراء الدابة"
+translations:
+  en:
+    name: "On the wedding night or when buying an animal"
+    checked: { name: "110d5bfd" }
+practices:
+  - id: 800101
+    selection: { kind: dhikr, dhikr_id: 169 }
+    goal: null
+    proof: [167, 265]

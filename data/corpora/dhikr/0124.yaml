@@ -1,0 +1,15 @@
+id: 124
+text: "(بَارَكَ اللَّهُ لَكَ فِي الْمَوْهُوبِ لَكَ، وَشَكَرْتَ الْوَاهِبَ، وَبَلَغَ أَشُدَّهُ، وَرُزِقْتَ بِرَّهُ).\nوَيَرُدُّ عَلَيْهِ الْمُهَــــــنَّأُ فَيَقُولُ: (بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ، وَجَزَاكَ اللَّهُ خَيْراً، وَرَزَقَكَ اللَّهُ مِثْلَهُ، وَأَجْزَلَ ثَوَابَكَ)."
+note: "تهنئة المولود له وجوابه"
+citations:
+  - "قاله النووي في الأذكار، ص٣٤٩"
+  - "صحيح الأذكار للنووي، لسليم الهلالي، ٢/ ٧١٣"
+translations:
+  en:
+    text: "May Allah bless you with His gift to you, and may you (the new parent) give thanks, may the child reach the maturity of years, and may you be granted its righteousness. The reply of the person being congratulated is to say: May Allah bless you, and shower His blessings upon you, and may Allah reward you well and bestow upon you its like and reward you abundantly"
+    transliteration: "Bārakallāhu laka fi ‘l-mawhūbi lak, wa shakarta ‘l-wāhib, wa balagha ashuddah, wa ruziqta birrah. The reply of the person being congratulated is to say: Bārakallahu laka wa bāraka `alayk, wa jazākallāhu khayra, wa razaqakallāhu mithlah, wa ajzala thawābak."
+    note: "Congratulation on the occasion of a birth and its reply"
+    citations:
+      - "An-Nawawi, Kitdbul-'Athkarp. 349"
+      - "Sahihul-'Athkar2/7l3 by Saleem Al-Hilali"
+    checked: { text: "b5b1c117", transliteration: "b5b1c117", note: "8642ce9a", citation.0: "382a36f1", citation.1: "c8457b11" }

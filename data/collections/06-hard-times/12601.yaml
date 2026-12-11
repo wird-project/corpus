@@ -1,0 +1,12 @@
+id: 12601
+book_item: 126
+name: "ما يقال عند الفزع"
+translations:
+  en:
+    name: "When startled"
+    checked: { name: "53f7a457" }
+practices:
+  - id: 1260101
+    selection: { kind: dhikr, dhikr_id: 215 }
+    goal: null
+    proof: [351, 212]

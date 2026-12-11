@@ -1,0 +1,12 @@
+id: 257
+text: "أَصْبَـحْـنا وَأَصْبَـحْ المُـلكُ للهِ رَبِّ العـالَمـين ، اللّهُـمَّ إِنِّـي أسْـأَلُـكَ خَـيْرَ هـذا الـيَوْم ، فَـتْحَهُ ، وَنَصْـرَهُ ، وَنـورَهُ وَبَـرَكَتَـهُ ، وَهُـداهُ ، وَأَعـوذُ بِـكَ مِـنْ شَـرِّ ما فـيهِ وَشَـرِّ ما بَعْـدَه"
+hadith: [84]
+citations:
+  - "تحقيق زاد المعاد، ٢/ ٣٧٣"
+translations:
+  en:
+    text: "We have entered a new day and with it all the dominion which belongs to Allah, Lord of all that exists. O Allah, I ask You for the goodness of this day, its victory, its help, its light, its blessings, and its guidance. I seek refuge in You from the evil that is in it, and from the evil that follows it."
+    transliteration: "Aṣbaḥnā wa aṣbaḥal-mulku lillāhi Rabbi ‘l-a`lāmīn, Allāhumma innī as'aluka khayra hādha ‘l-yawm: Fat’ḥahu wa naṣrahu wa nūrahu, wa barakatahu, wa hudāh, wa a`ūdhu bika min sharri mā fīhi wa sharri mā ba`dah."
+    citations:
+      - "See also Ibn Al-Qayyim, Zadul- Ma'ad 2/273"
+    checked: { text: "e2e0c9c8", transliteration: "e2e0c9c8", citation.0: "abebb67c" }

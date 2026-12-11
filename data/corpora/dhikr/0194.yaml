@@ -1,0 +1,13 @@
+id: 194
+text: "قَالَ النَّبِيُّ صلى الله عليه وسلم: (مَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْراً)"
+note: "فضل الصلاة على النبي ﷺ"
+citations:
+  - "أخرجه مسلم، ١/ ٢٨٨"
+translations:
+  en:
+    text: "The Prophet (ﷺ) said: \"Whoever prays for Allah's blessings upon me once, will be blessed for it by Allah ten times.\""
+    transliteration: "--"
+    note: "Excellence of sending prayers upon the Prophet (ﷺ)"
+    citations:
+      - "Muslim 1/288"
+    checked: { text: "335d1f43", transliteration: "335d1f43", note: "bde8386c", citation.0: "2a25e89b" }

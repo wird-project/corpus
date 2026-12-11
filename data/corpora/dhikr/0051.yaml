@@ -1,0 +1,12 @@
+id: 51
+text: "اللّهُـمَّ إِنِّـي ظَلَـمْتُ نَفْسـي ظُلْمـاً كَثـيراً وَلا يَغْـفِرُ الذُّنـوبَ إِلاّ أَنْت، فَاغْـفِر لي مَغْـفِرَةً مِنْ عِنْـدِك وَارْحَمْـني، إِنَّكَ أَنْتَ الغَـفورُ الرَّحـيم"
+hadith: [54]
+citations:
+  - "البخاري، ٨/ ١٦٨"
+translations:
+  en:
+    text: "O Allah, I have greatly wronged myself, and no one forgives sins but You. So, grant me forgiveness and have mercy on me. Surely, you are Forgiving, Merciful."
+    transliteration: "Allāhumma ‘innī ẓalamtu nafsī ẓulman kathīran, wa lā yaghfiru-dhdhunūba illā 'anta, faghfir lī maghfiratam’min `indika warḥamnī innaka 'anta ‘l-Ghafūr ur-Rahīm."
+    citations:
+      - "Al-Bukhari 8/168"
+    checked: { text: "42282273", transliteration: "42282273", citation.0: "0dafb0c6" }

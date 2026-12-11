@@ -1,0 +1,52 @@
+id: 2401
+book_item: 24
+name: "الدعاء بعد التشهد الأخير وقبل السلام"
+translations:
+  en:
+    name: "After the last tashahhud and before salam"
+    checked: { name: "28743fcb" }
+practices:
+  - id: 240101
+    selection: { kind: dhikr, dhikr_id: 49 }
+    goal: null
+    proof: [51, 52]
+  - id: 240102
+    selection: { kind: dhikr, dhikr_id: 50 }
+    goal: null
+    proof: [250, 53]
+  - id: 240103
+    selection: { kind: dhikr, dhikr_id: 51 }
+    goal: null
+    proof: [54]
+  - id: 240104
+    selection: { kind: dhikr, dhikr_id: 52 }
+    goal: null
+    proof: [28]
+  - id: 240105
+    selection: { kind: dhikr, dhikr_id: 53 }
+    goal: null
+    proof: [55, 56]
+  - id: 240106
+    selection: { kind: dhikr, dhikr_id: 54 }
+    goal: null
+    proof: []
+  - id: 240107
+    selection: { kind: dhikr, dhikr_id: 55 }
+    goal: null
+    proof: [57]
+  - id: 240108
+    selection: { kind: dhikr, dhikr_id: 56 }
+    goal: null
+    proof: [58]
+  - id: 240109
+    selection: { kind: dhikr, dhikr_id: 57 }
+    goal: null
+    proof: [59, 283]
+  - id: 240110
+    selection: { kind: dhikr, dhikr_id: 58 }
+    goal: null
+    proof: [338, 339, 340]
+  - id: 240111
+    selection: { kind: dhikr, dhikr_id: 59 }
+    goal: null
+    proof: [60, 61, 62]

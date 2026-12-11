@@ -1,0 +1,28 @@
+id: 1701
+book_item: 17
+name: "دعاء الركوع"
+translations:
+  en:
+    name: "While bowing in prayer"
+    checked: { name: "39f54e70" }
+practices:
+  - id: 170101
+    selection: { kind: dhikr, dhikr_id: 29 }
+    goal: { count: 3, open: false }
+    proof: [334, 32, 335, 281]
+  - id: 170102
+    selection: { kind: dhikr, dhikr_id: 30 }
+    goal: null
+    proof: [33, 34]
+  - id: 170103
+    selection: { kind: dhikr, dhikr_id: 31 }
+    goal: null
+    proof: [35, 36]
+  - id: 170104
+    selection: { kind: dhikr, dhikr_id: 32 }
+    goal: null
+    proof: [28, 37, 249]
+  - id: 170105
+    selection: { kind: dhikr, dhikr_id: 33 }
+    goal: null
+    proof: [38, 282]

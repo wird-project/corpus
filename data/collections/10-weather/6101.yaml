@@ -1,0 +1,16 @@
+id: 6101
+book_item: 61
+name: "دعاء الريح"
+translations:
+  en:
+    name: "During a wind storm"
+    checked: { name: "61169742" }
+practices:
+  - id: 610101
+    selection: { kind: dhikr, dhikr_id: 144 }
+    goal: null
+    proof: [352, 262]
+  - id: 610102
+    selection: { kind: dhikr, dhikr_id: 145 }
+    goal: null
+    proof: [137, 263]

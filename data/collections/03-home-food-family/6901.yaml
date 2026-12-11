@@ -1,0 +1,16 @@
+id: 6901
+book_item: 69
+name: "الدعاء قبل الطعام"
+translations:
+  en:
+    name: "Before eating"
+    checked: { name: "4b167cb3" }
+practices:
+  - id: 690101
+    selection: { kind: dhikr, dhikr_id: 156 }
+    goal: null
+    proof: [147, 148]
+  - id: 690102
+    selection: { kind: dhikr, dhikr_id: 157 }
+    goal: null
+    proof: [149]

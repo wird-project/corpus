@@ -1,0 +1,12 @@
+id: 1201
+book_item: 12
+name: "دعاء الذهاب إلى المسجد"
+translations:
+  en:
+    name: "When going to the mosque"
+    checked: { name: "83246fa1" }
+practices:
+  - id: 120101
+    selection: { kind: dhikr, dhikr_id: 17 }
+    goal: null
+    proof: [244]

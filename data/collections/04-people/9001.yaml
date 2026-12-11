@@ -1,0 +1,12 @@
+id: 9001
+book_item: 90
+name: "الدعاء لمن عرض عليك ماله"
+translations:
+  en:
+    name: "To one who has offered you some of his wealth"
+    checked: { name: "b4d759ba" }
+practices:
+  - id: 900101
+    selection: { kind: dhikr, dhikr_id: 178 }
+    goal: null
+    proof: [175]

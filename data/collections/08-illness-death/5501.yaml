@@ -1,0 +1,24 @@
+id: 5501
+book_item: 55
+name: "الدعاء للميت في الصلاة عليه"
+translations:
+  en:
+    name: "For the deceased at the funeral prayer"
+    checked: { name: "f1448a7c" }
+practices:
+  - id: 550101
+    selection: { kind: dhikr, dhikr_id: 134 }
+    goal: null
+    proof: [129]
+  - id: 550102
+    selection: { kind: dhikr, dhikr_id: 135 }
+    goal: null
+    proof: [130, 301]
+  - id: 550103
+    selection: { kind: dhikr, dhikr_id: 136 }
+    goal: null
+    proof: [131, 132]
+  - id: 550104
+    selection: { kind: dhikr, dhikr_id: 137 }
+    goal: null
+    proof: []

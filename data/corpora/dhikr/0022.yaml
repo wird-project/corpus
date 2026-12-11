@@ -1,0 +1,12 @@
+id: 22
+text: "اللّهُـمَّ رَبَّ هَذِهِ الدّعْـوَةِ التّـامَّة وَالصّلاةِ القَـائِمَة آتِ محَـمَّداً الوَسيـلةَ وَالْفَضـيلَة وَابْعَـثْه مَقـامـاً مَحـموداً الَّذي وَعَـدْتَه [إِنَّـكَ لا تُـخْلِفُ الميـعاد]"
+hadith: [23]
+citations:
+  - "ما بين المعقوفين للبيهقي، ١/ ٤١٠، وحسَّن إسناده العلامة عبد العزيز بن باز ﵀ في تحفة الأخيار، ص٣٨"
+translations:
+  en:
+    text: "O Allah , Lord of this perfect call and established prayer. Grant Muhammad the intercession and favor, and raise him to the honored station You have promised him, [verily You do not neglect promises]."
+    transliteration: "Allāhumma rabba hādhihi 'd-da'wati 't-tāmmah waṣ-ṣalāti 'l-qā'imah, 'āti Muhammadani 'l-wasīlata walfaḍīlata, wab 'ath-hu maqāma 'm-mahmūdani 'l-ladhī wa`adtahu, ['innaka lā tukhliful-mī'ād]"
+    citations:
+      - "and the addition between brackets is from Al-Bayhaqi 1/410 with a good (Hasan) chain of narration. See 'Abdul-Azlz bin Baz's Tuhfatul-'Akhyar, pg. 38"
+    checked: { text: "94ffac90", transliteration: "94ffac90", citation.0: "6cf7a00d" }

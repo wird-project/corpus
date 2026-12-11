@@ -1,0 +1,8 @@
+id: 200
+text: "وَعَنْ عَبْدِ اللَّهِ بْنِ عُمَرَ رَضِيَ اللَّهُ عَنْهُمَا: أنَّ رَجُلاً سَأَلَ النَّبِيَّ صلى الله عليه وسلم أيُّ الْإِسْلاَمِ خَيْرٌ قَالَ: (تُطْعِمُ الطَّعَامَ، وَتَقْرأُ السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَمَنْ لَمْ تَعْرِفْ)"
+hadith: [192, 193]
+translations:
+  en:
+    text: "`Abdullah bin `Umar (RA) said: A man asked the Prophet (ﷺ), \"What is the best act of Islam?\" He said, \"To feed others and to give greetings of Salam (peace) to those whom you know and to those whom you do not know. \""
+    transliteration: "--"
+    checked: { text: "d48776ae", transliteration: "d48776ae" }

@@ -1,0 +1,12 @@
+id: 1101
+book_item: 11
+name: "الذكر عند الدخول المنزل"
+translations:
+  en:
+    name: "Remembrance upon entering the home"
+    checked: { name: "2de5ee9a" }
+practices:
+  - id: 110101
+    selection: { kind: dhikr, dhikr_id: 16 }
+    goal: null
+    proof: [20]

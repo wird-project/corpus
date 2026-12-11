@@ -1,0 +1,12 @@
+id: 7101
+book_item: 71
+name: "دعاء الضيف لصاحب الطعام"
+translations:
+  en:
+    name: "Of the guest for the host"
+    checked: { name: "525ed515" }
+practices:
+  - id: 710101
+    selection: { kind: dhikr, dhikr_id: 160 }
+    goal: null
+    proof: [154]

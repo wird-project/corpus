@@ -1,0 +1,12 @@
+id: 113
+text: "يَسْتَعِيذُ بِاللَّهِ.\nيَنْتَهِي عَمَّا شك فِيهِ."
+hadith: [257]
+citations:
+  - "مسلم، ١/ ١٢٠"
+translations:
+  en:
+    text: "(Say:) I seek refuge in Allah. (Then you should desist from doing what you are in doubt about.)"
+    transliteration: "A`ūdhu billāh"
+    citations:
+      - "Muslim 1/120"
+    checked: { text: "2e92c8a8", transliteration: "2e92c8a8", citation.0: "33db5574" }

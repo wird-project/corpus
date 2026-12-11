@@ -1,0 +1,12 @@
+id: 6401
+book_item: 64
+name: "الدعاء إذا رأى المطر"
+translations:
+  en:
+    name: "When it rains"
+    checked: { name: "2a01a947" }
+practices:
+  - id: 640101
+    selection: { kind: dhikr, dhikr_id: 150 }
+    goal: null
+    proof: [142]

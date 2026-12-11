@@ -1,0 +1,17 @@
+id: 2901
+book_item: 29
+name: "الدعاء إذا تقلب ليلاً"
+translations:
+  en:
+    name: "When tossing and turning during the night"
+    checked: { name: "48a16e0b" }
+schedule:
+  resets: daily
+  daily:
+    from: maghrib
+    to: fajr
+practices:
+  - id: 290101
+    selection: { kind: dhikr, dhikr_id: 94 }
+    goal: null
+    proof: []

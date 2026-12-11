@@ -1,0 +1,17 @@
+id: 20002
+book_item: 7
+name: "البرنامج الثاني"
+schedule:
+  resets: daily
+  daily:
+    from: fajr
+    to: sunrise
+practices:
+  - id: 2000201
+    selection: { kind: quran_surah, surah_id: 112 }
+    goal: { count: 3, open: false }
+    proof: []
+  - id: 2000202
+    selection: { kind: dhikr, dhikr_id: 2 }
+    goal: null
+    proof: []

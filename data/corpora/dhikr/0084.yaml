@@ -1,0 +1,15 @@
+id: 84
+text: "اللَّهُمَّ صَلِّ وَ سَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ (عشر مرات)"
+note: "أذكار الصباح والمساء"
+citations:
+  - "أخرجه الطبراني بإسنادين: أحدهما جيد"
+  - "انظر: مجمع الزوائد، ١٠/ ١٢٠، وصحيح الترغيب والترهيب، ١/ ٢٧٣"
+translations:
+  en:
+    text: "O Allah, we ask for your peace and blessings upon our Prophet (ﷺ) Muhammad. (Recite ten times in Arabic.)"
+    transliteration: "Allāhumma ṣalli wa sallim `alā nabiyyinā Muḥammad."
+    note: "In the morning and evening"
+    citations:
+      - "At-Tabarani reported this Hadith together with two chains of transmission. One of them is reliable (Jayyid)."
+      - "See Haythami's Majma'uz-Zawa'id 10/120, and Al-Albani's Sahihut-Targhib wat-Tarhib 1/273"
+    checked: { text: "b2d0c6f2", transliteration: "b2d0c6f2", note: "cc817823", citation.0: "5aedb283", citation.1: "d4afeb84" }

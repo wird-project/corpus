@@ -1,0 +1,19 @@
+id: 184
+text: "لا إلهَ إلاّ اللّه وحدَهُ لا شريكَ لهُ، لهُ المُلْـكُ ولهُ الحَمْـد، يُحْيـي وَيُميـتُ وَهُوَ حَيٌّ لا يَمـوت، بِيَـدِهِ الْخَـيْرُ وَهوَ على كلّ شيءٍ قدير"
+note: "دعاء دخول السوق"
+citations:
+  - "الترمذي، برقم ٣٤٢٨، وابن ماجه، ٥/ ٢٩١، برقم ٣٨٦٠"
+  - "الحاكم، ١/ ٥٣٨"
+  - "حسنه الألباني في صحيح ابن ماجه، ٢/ ٢١"
+  - "صحيح الترمذي، ٣/ ١٥٢"
+translations:
+  en:
+    text: "None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise. He brings life and He causes death, and He is living and does not die. In His Hand is all good, and He is Able to do all things."
+    transliteration: "Lā ilāha illallāh waḥdahu lā sharīka lah, Lahu ‘l-mulku wa lahu ‘l-ḥamd, Yuḥyī wa yumīt, wa huwa ḥayyun lā yamūt, Biyadihi ‘l-khayr, wa huwa `alā kulli shay'in Qadīr."
+    note: "When entering the market"
+    citations:
+      - "At-Tirmidhi 5/291"
+      - "Al-Hakim 1/538."
+      - "Al-Albani graded it good in Sahih Ibn Majah 2/21"
+      - "Sahih At-Tirmidhi 3/152"
+    checked: { text: "2c10d73a", transliteration: "2c10d73a", note: "f0c2e0cd", citation.0: "18e0bcc4", citation.1: "91fb2863", citation.2: "b0f26541", citation.3: "6e7d8f2c" }

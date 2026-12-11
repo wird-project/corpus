@@ -1,0 +1,8 @@
+id: 104
+text: "لَا إلَهَ إِلَّا اللَّهُ الْعَظـيمُ الْحَلِـيمْ، لَا إِلَهَ إِلَّا اللَّهُ رَبُّ العَـرْشِ العَظِيـمِ، لَا إِلَـهَ إِلَّا اللَّهْ رَبُّ السَّمَـوّاتِ ورّبُّ الأَرْضِ ورَبُّ العَرْشِ الكَـريم"
+hadith: [275, 105]
+translations:
+  en:
+    text: "There is none worthy of worship but Allah, the Mighty, the Forbearing. There is none worthy of worship but Allah, Lord of the Magnificent Throne. There is none worthy of worship but Allah, Lord of the heavens and Lord of the earth, and Lord of the Noble Throne."
+    transliteration: "Lā ilāha illallāh al-`Aẓīmul-Ḥalīm, lā ilāha illallāh Rabbu ‘l-`Arshi ‘l-'Aẓīm, lā ilāha illallāh Rabbus-samāwāti wa Rabbu ‘l-arḍ wa Rabbu ‘l-`Arshi ‘l-Karīm."
+    checked: { text: "e4176301", transliteration: "e4176301" }

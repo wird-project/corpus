@@ -1,0 +1,12 @@
+id: 7201
+book_item: 72
+name: "الدعاء إذا أراد الطعام أو الشراب"
+translations:
+  en:
+    name: "To one who intends to give food or drink"
+    checked: { name: "c8105976" }
+practices:
+  - id: 720101
+    selection: { kind: dhikr, dhikr_id: 161 }
+    goal: null
+    proof: [155]

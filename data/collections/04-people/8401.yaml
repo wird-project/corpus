@@ -1,0 +1,12 @@
+id: 8401
+book_item: 84
+name: "ما يقال في المجلس"
+translations:
+  en:
+    name: "At a sitting or gathering"
+    checked: { name: "a36c3502" }
+practices:
+  - id: 840101
+    selection: { kind: dhikr, dhikr_id: 282 }
+    goal: { count: 100, open: false }
+    proof: []

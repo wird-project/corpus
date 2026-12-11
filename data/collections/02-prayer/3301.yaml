@@ -1,0 +1,21 @@
+id: 3301
+book_item: 33
+name: "الذكر عقب السلام من الوتر"
+translations:
+  en:
+    name: "Immediately after salam of the witr prayer"
+    checked: { name: "feed2bf9" }
+schedule:
+  resets: daily
+  daily:
+    from: isha
+    to: fajr
+practices:
+  - id: 330101
+    selection: { kind: dhikr, dhikr_id: 280 }
+    goal: { count: 2, open: false }
+    proof: []
+  - id: 330102
+    selection: { kind: dhikr, dhikr_id: 281 }
+    goal: { count: 1, open: false }
+    proof: []

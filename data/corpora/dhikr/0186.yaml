@@ -1,0 +1,12 @@
+id: 186
+text: "أَسْتَـوْدِعُكُـمُ اللَّهَ الَّذي لا تَضـيعُ وَدائِعُـه"
+hadith: [327, 180]
+citations:
+  - "انظر: صحيح ابن ماجه، ٢/ ١٣٣"
+translations:
+  en:
+    text: "I place you in the trust of Allah, whose trust is never misplaced."
+    transliteration: "Astawdi`ukumu ‘llāha ‘l-ladhi lā taḍī`u wadā'i`uh."
+    citations:
+      - "See also Al-Albani, Sahih Ibn Majah 2/133"
+    checked: { text: "e8c3a2b7", transliteration: "e8c3a2b7", citation.0: "2df04672" }

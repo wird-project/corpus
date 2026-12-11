@@ -1,0 +1,12 @@
+id: 11301
+book_item: 113
+name: "ما يقول المسلم إذا مدح المسلم"
+translations:
+  en:
+    name: "The etiquette of praising a fellow Muslim"
+    checked: { name: "b1aca21d" }
+practices:
+  - id: 1130101
+    selection: { kind: dhikr, dhikr_id: 204 }
+    goal: null
+    proof: [201]

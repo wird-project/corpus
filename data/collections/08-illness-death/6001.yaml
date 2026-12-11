@@ -1,0 +1,12 @@
+id: 6001
+book_item: 60
+name: "دعاء زيارة القبور"
+translations:
+  en:
+    name: "Visiting the graves"
+    checked: { name: "f9a8a990" }
+practices:
+  - id: 600101
+    selection: { kind: dhikr, dhikr_id: 143 }
+    goal: null
+    proof: [135, 136]

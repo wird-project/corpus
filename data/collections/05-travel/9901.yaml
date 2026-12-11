@@ -1,0 +1,12 @@
+id: 9901
+book_item: 99
+name: "الدعاء إذا تعس المركوب"
+translations:
+  en:
+    name: "When the mounted animal (or mean of transport) stumbles"
+    checked: { name: "f6f984bb" }
+practices:
+  - id: 990101
+    selection: { kind: dhikr, dhikr_id: 185 }
+    goal: null
+    proof: [179]

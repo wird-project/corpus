@@ -1,0 +1,12 @@
+id: 11601
+book_item: 116
+name: "التكبير إذا أتي الركن الأسود"
+translations:
+  en:
+    name: "The Takbîr passing the black stone"
+    checked: { name: "d9a4ed58" }
+practices:
+  - id: 1160101
+    selection: { kind: dhikr, dhikr_id: 207 }
+    goal: null
+    proof: [204]

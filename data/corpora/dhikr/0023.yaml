@@ -1,0 +1,16 @@
+id: 23
+text: "يَدْعُو لِنَفسِهِ بَيْنَ الْأَذَانِ وَالْإِقَامَةِ فَإِنَّ الدُّعَاءَ حِينَئِذٍ لاَ يُرَدُّ"
+note: "أذكار الأذان"
+citations:
+  - "الترمذي، برقم ٣٥٩٤"
+  - "أبو داود، برقم ٥٢٥"
+  - "انظر: إرواء الغليل، ١/ ٢٦٢"
+translations:
+  en:
+    text: "Between the call to prayer and the 'Iqamah, you should supplicate Allah for yourself. Invocation during this time is not rejected."
+    note: "Concerning the athan (the call to prayer)"
+    citations:
+      - "At-Tirmidhi"
+      - "Abu Dawud, Ahmed."
+      - "See Irwaa Al-Ghalil 1/262"
+    checked: { text: "48d455a1", note: "b0a41773", citation.0: "424a9435", citation.1: "bd77d117", citation.2: "afe76d9c" }

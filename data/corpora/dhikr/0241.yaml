@@ -1,0 +1,12 @@
+id: 241
+text: "وَقَالَ صلى الله عليه وسلم: (الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ)"
+hadith: [236]
+citations:
+  - "انظر: صحيح الجامع، ٣/ ٢٥، وصحيح الترمذي، ٣/ ١٧٧"
+translations:
+  en:
+    text: "The Prophet (ﷺ) said: \"The miser is the one in whose presence I am mentioned yet does not pray for Allah's blessings upon me.\""
+    transliteration: "--"
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/177 and Sahihul-Jarai' As-Saghir 3/25"
+    checked: { text: "cb63a2a2", transliteration: "cb63a2a2", citation.0: "8d2b8c3b" }

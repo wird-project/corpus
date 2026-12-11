@@ -1,0 +1,8 @@
+id: 178
+text: "بارَكَ اللهُ لَكَ في أَهْلِكَ وَمالِك"
+hadith: [175]
+translations:
+  en:
+    text: "May Allah bless you in your family and your property."
+    transliteration: "Bārakallāhu laka fī ahlika wa mālik."
+    checked: { text: "6ac0e3cf", transliteration: "6ac0e3cf" }

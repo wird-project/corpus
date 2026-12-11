@@ -1,0 +1,8 @@
+id: 151
+text: "مُطِـرْنا بِفَضْـلِ اللهِ وَرَحْمَـتِه"
+hadith: [143, 144]
+translations:
+  en:
+    text: "We have been given rain by the grace and mercy of Allah."
+    transliteration: "Muṭirnā bifaḍlillāhi wa raḥmatih."
+    checked: { text: "06e56b4b", transliteration: "06e56b4b" }

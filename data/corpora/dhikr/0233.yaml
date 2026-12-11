@@ -1,0 +1,14 @@
+id: 233
+text: "إِنَّ أَفْضَلَ الدُّعَاءِ (الْحَمْدُ لِلَّهِ)، وَأَفْضَلَ الذِّكْرِ (لاَ إِلَهَ إِلاَّ اللَّهُ)"
+hadith: [228, 229]
+citations:
+  - "الحاكم، ١/ ٥٠٣"
+  - "انظر: صحيح الجامع، ١/ ٣٦٢"
+translations:
+  en:
+    text: "The most excellent invocation is: Praise is for Allah. and the most excellent words of remembrance are: There is none worthy of worship but Allah."
+    transliteration: "The most excellent invocation is: Alḥamdulillāh and the most excellent words of remembrance are: Lā ilāha illallāh."
+    citations:
+      - "Al-Hakim who graded it authentic and Ath-Tbahabi agreed 1/503"
+      - "See Al-Albani, Sahihul-Jami' As-Saghir 1/362"
+    checked: { text: "03d972ec", transliteration: "03d972ec", citation.0: "e8516717", citation.1: "6cce61c5" }

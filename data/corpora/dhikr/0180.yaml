@@ -1,0 +1,12 @@
+id: 180
+text: "اللّهُـمَّ إِنّـي أَعـوذُبِكَ أَنْ أُشْـرِكَ بِكَ وَأَنا أَعْـلَمْ، وَأَسْتَـغْفِرُكَ لِما لا أَعْـلَم"
+hadith: [348]
+citations:
+  - "انظر: صحيح الجامع، ٣/ ٢٣٣، وصحيح الترغيب والترهيب للألباني، ١/ ١٩"
+translations:
+  en:
+    text: "O Allah, I seek refuge in You lest I associate anything with You knowingly, and I seek Your forgiveness for what I know not."
+    transliteration: "Allāhumma innī a`ūdhu bika an ushrika bika wa anā a`lam, wa astaghfiruka limā lā a`lam."
+    citations:
+      - "See also Al-Albani, Sahihul-Jami' As-Saghir 3/233 and Sahihut-Targhib wat- Tarhib 1/19"
+    checked: { text: "034da995", transliteration: "034da995", citation.0: "3e33de67" }

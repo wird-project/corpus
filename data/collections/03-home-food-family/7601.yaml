@@ -1,0 +1,12 @@
+id: 7601
+book_item: 76
+name: "الدعاء عند رؤية باكورة الثمر"
+translations:
+  en:
+    name: "Upon seeing the early or premature fruit"
+    checked: { name: "185c106d" }
+practices:
+  - id: 760101
+    selection: { kind: dhikr, dhikr_id: 165 }
+    goal: null
+    proof: [161]

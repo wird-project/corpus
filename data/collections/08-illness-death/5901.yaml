@@ -1,0 +1,12 @@
+id: 5901
+book_item: 59
+name: "دعاء بعد دفن الميت"
+translations:
+  en:
+    name: "After burying the deceased"
+    checked: { name: "d431e981" }
+practices:
+  - id: 590101
+    selection: { kind: dhikr, dhikr_id: 142 }
+    goal: null
+    proof: [261]

@@ -1,0 +1,8 @@
+id: 264
+text: "إِنّا للهِ وَإِنَا إِلَـيْهِ راجِعـون ، اللهُـمِّ اْجُـرْني في مُصـيبَتي، وَاخْلُـفْ لي خَيْـراً مِنْـها"
+hadith: [127]
+translations:
+  en:
+    text: "We are from Allah and unto Him we return. O Allah take me out of my plight and bring to me after it something better."
+    transliteration: "Innā lillāhi wa innā ilayhi rāji`ūn, Allāhumma-jurni fī muṣībatī wa 'khluf lī khayran minhā."
+    checked: { text: "6ec95045", transliteration: "6ec95045" }

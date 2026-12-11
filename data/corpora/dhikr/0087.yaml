@@ -1,0 +1,12 @@
+id: 87
+text: "اللّهُـمَّ قِنـي عَذابَـكَ يَـوْمَ تَبْـعَثُ عِبـادَك ."
+hadith: [92]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٤٣"
+translations:
+  en:
+    text: "O Allah, save me from Your punishment on the Day that You resurrect Your slaves."
+    transliteration: "Allāhumma qinī `adhābaka yawma tab`athu `ibādak."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/143"
+    checked: { text: "b656f397", transliteration: "b656f397", citation.0: "51b76a2a" }

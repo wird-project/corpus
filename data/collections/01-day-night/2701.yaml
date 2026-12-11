@@ -1,0 +1,108 @@
+id: 2701
+name: "أذكار الصباح"
+translations:
+  en:
+    name: "Morning"
+    checked: { name: "e40f0fc8" }
+schedule:
+  resets: daily
+  daily:
+    from: fajr
+    to: dhuhr
+practices:
+  - id: 270101
+    selection: { kind: quran_ayah, ref: "2:255" }
+    goal: null
+    proof: []
+  - id: 270125
+    selection: { kind: quran_surah, surah_id: 112 }
+    goal: { count: 3, open: false }
+    proof: [240, 252]
+  - id: 270126
+    selection: { kind: quran_surah, surah_id: 113 }
+    goal: { count: 3, open: false }
+    proof: [240, 252]
+  - id: 270127
+    selection: { kind: quran_surah, surah_id: 114 }
+    goal: { count: 3, open: false }
+    proof: [240, 252]
+  - id: 270103
+    selection: { kind: dhikr, dhikr_id: 66 }
+    goal: null
+    proof: [69]
+  - id: 270104
+    selection: { kind: dhikr, dhikr_id: 253 }
+    goal: null
+    proof: []
+  - id: 270105
+    selection: { kind: dhikr, dhikr_id: 68 }
+    goal: null
+    proof: [70, 71, 72]
+  - id: 270106
+    selection: { kind: dhikr, dhikr_id: 69 }
+    goal: { count: 4, open: false }
+    proof: [73, 74, 284]
+  - id: 270107
+    selection: { kind: dhikr, dhikr_id: 70 }
+    goal: null
+    proof: [75, 285, 286, 287]
+  - id: 270108
+    selection: { kind: dhikr, dhikr_id: 71 }
+    goal: { count: 3, open: false }
+    proof: [76, 298, 288, 289, 77]
+  - id: 270109
+    selection: { kind: dhikr, dhikr_id: 288 }
+    goal: { count: 7, open: false }
+    proof: [290, 78]
+  - id: 270110
+    selection: { kind: dhikr, dhikr_id: 72 }
+    goal: null
+    proof: [79]
+  - id: 270111
+    selection: { kind: dhikr, dhikr_id: 73 }
+    goal: null
+    proof: [342]
+  - id: 270112
+    selection: { kind: dhikr, dhikr_id: 74 }
+    goal: { count: 3, open: false }
+    proof: [80, 81, 82]
+  - id: 270114
+    selection: { kind: dhikr, dhikr_id: 76 }
+    goal: null
+    proof: []
+  - id: 270115
+    selection: { kind: dhikr, dhikr_id: 257 }
+    goal: null
+    proof: [84]
+  - id: 270116
+    selection: { kind: dhikr, dhikr_id: 239 }
+    goal: null
+    proof: []
+  - id: 270117
+    selection: { kind: dhikr, dhikr_id: 78 }
+    goal: { count: 100, open: false }
+    proof: []
+  - id: 270118
+    selection: { kind: dhikr, dhikr_id: 240 }
+    goal: { count: 10, open: false }
+    proof: [293, 344, 294]
+  - id: 270119
+    selection: { kind: dhikr, dhikr_id: 79 }
+    goal: { count: 100, open: false }
+    proof: [85, 86]
+  - id: 270120
+    selection: { kind: dhikr, dhikr_id: 80 }
+    goal: { count: 3, open: false }
+    proof: [87]
+  - id: 270121
+    selection: { kind: dhikr, dhikr_id: 81 }
+    goal: null
+    proof: [295, 68]
+  - id: 270122
+    selection: { kind: dhikr, dhikr_id: 82 }
+    goal: { count: 100, open: false }
+    proof: [213, 214]
+  - id: 270124
+    selection: { kind: dhikr, dhikr_id: 84 }
+    goal: { count: 10, open: false }
+    proof: []

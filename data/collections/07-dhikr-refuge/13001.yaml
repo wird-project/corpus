@@ -1,0 +1,52 @@
+id: 13001
+book_item: 130
+name: "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+translations:
+  en:
+    name: "Excellence of Tasbih, Tahmid, Tahlil, and Takbir"
+    checked: { name: "6dd14c3d" }
+practices:
+  - id: 1300101
+    selection: { kind: dhikr, dhikr_id: 286 }
+    goal: { count: 100, open: false }
+    proof: [218, 86]
+  - id: 1300102
+    selection: { kind: dhikr, dhikr_id: 287 }
+    goal: { count: 10, open: false }
+    proof: [219]
+  - id: 1300103
+    selection: { kind: dhikr, dhikr_id: 225 }
+    goal: null
+    proof: [220, 221]
+  - id: 1300104
+    selection: { kind: dhikr, dhikr_id: 226 }
+    goal: null
+    proof: [222]
+  - id: 1300105
+    selection: { kind: dhikr, dhikr_id: 228 }
+    goal: null
+    proof: [271]
+  - id: 1300106
+    selection: { kind: dhikr, dhikr_id: 229 }
+    goal: null
+    proof: [224]
+  - id: 1300107
+    selection: { kind: dhikr, dhikr_id: 230 }
+    goal: null
+    proof: [225]
+  - id: 1300108
+    selection: { kind: dhikr, dhikr_id: 231 }
+    goal: null
+    proof: [226, 272]
+  - id: 1300109
+    selection: { kind: dhikr, dhikr_id: 232 }
+    goal: null
+    proof: [227]
+  - id: 1300110
+    selection: { kind: dhikr, dhikr_id: 233 }
+    goal: null
+    proof: [228, 229]
+  - id: 1300111
+    selection: { kind: dhikr, dhikr_id: 234 }
+    goal: null
+    proof: [230]

@@ -1,0 +1,8 @@
+id: 175
+text: "وَلَكَ"
+hadith: [326, 329]
+translations:
+  en:
+    text: "And you."
+    transliteration: "Walaka"
+    checked: { text: "fe324bcd", transliteration: "fe324bcd" }

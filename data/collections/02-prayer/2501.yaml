@@ -1,0 +1,72 @@
+id: 2501
+name: "أذكار بعد صلاة الفجر"
+translations:
+  en:
+    name: "After Fajr Prayer"
+    checked: { name: "f7ac11a9" }
+schedule:
+  resets: daily
+  daily:
+    from: fajr
+    to: dhuhr
+practices:
+  - id: 250101
+    selection: { kind: dhikr, dhikr_id: 244 }
+    goal: { count: 3, open: false }
+    proof: [63]
+  - id: 250102
+    selection: { kind: dhikr, dhikr_id: 245 }
+    goal: { count: 1, open: false }
+    proof: [63]
+  - id: 250103
+    selection: { kind: dhikr, dhikr_id: 246 }
+    goal: { count: 3, open: false }
+    proof: [64]
+  - id: 250104
+    selection: { kind: dhikr, dhikr_id: 247 }
+    goal: { count: 1, open: false }
+    proof: [64]
+  - id: 250105
+    selection: { kind: dhikr, dhikr_id: 62 }
+    goal: null
+    proof: [65]
+  - id: 250106
+    selection: { kind: dhikr, dhikr_id: 248 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250107
+    selection: { kind: dhikr, dhikr_id: 249 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250108
+    selection: { kind: dhikr, dhikr_id: 250 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250109
+    selection: { kind: dhikr, dhikr_id: 251 }
+    goal: { count: 1, open: false }
+    proof: [251]
+  - id: 250114
+    selection: { kind: quran_surah, surah_id: 112 }
+    goal: null
+    proof: [239]
+  - id: 250115
+    selection: { kind: quran_surah, surah_id: 113 }
+    goal: null
+    proof: [239]
+  - id: 250116
+    selection: { kind: quran_surah, surah_id: 114 }
+    goal: null
+    proof: [239]
+  - id: 250111
+    selection: { kind: quran_ayah, ref: "2:255" }
+    goal: null
+    proof: [315]
+  - id: 250112
+    selection: { kind: dhikr, dhikr_id: 64 }
+    goal: { count: 10, open: false }
+    proof: [66, 341]
+  - id: 250113
+    selection: { kind: dhikr, dhikr_id: 65 }
+    goal: null
+    proof: [68]

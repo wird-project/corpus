@@ -1,0 +1,12 @@
+id: 195
+text: "وَقَالَ صلى الله عليه وسلم: (لاَ تَجْعَلُوا قَبْرِي عِيداً وَصَلُّوا عَلَيَّ؛ فَإِنَّ صَلاَتَكُم تَبْلُغُنِي حَيْثُ كُنْتُمْ)"
+hadith: [188, 318]
+citations:
+  - "صححه الألباني في صحيح أبي داود، ٢/ ٣٨٣"
+translations:
+  en:
+    text: "The Prophet (ﷺ) said: \"Do not make my grave a place of ritual celebration, but pray for Allah's blessings upon me, for your blessings reach me from wherever you are."
+    transliteration: "--"
+    citations:
+      - "Al-Albani graded it authentic in Sahih Abu Dawud 2/383"
+    checked: { text: "fd892f02", transliteration: "fd892f02", citation.0: "88ffdc11" }

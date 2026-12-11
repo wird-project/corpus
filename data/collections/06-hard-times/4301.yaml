@@ -1,0 +1,12 @@
+id: 4301
+book_item: 43
+name: "دعاء من استصعب عليه أمر"
+translations:
+  en:
+    name: "For one whose affairs have become difficult"
+    checked: { name: "a983318d" }
+practices:
+  - id: 430101
+    selection: { kind: dhikr, dhikr_id: 118 }
+    goal: null
+    proof: [299, 300]

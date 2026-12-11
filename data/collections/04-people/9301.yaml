@@ -1,0 +1,12 @@
+id: 9301
+book_item: 93
+name: "الدعاء لمن قال بارك الله فيك"
+translations:
+  en:
+    name: "To someone who says \"May Allah bless you\""
+    checked: { name: "76bd7e0a" }
+practices:
+  - id: 930101
+    selection: { kind: dhikr, dhikr_id: 181 }
+    goal: null
+    proof: []

@@ -1,0 +1,12 @@
+id: 5201
+book_item: 52
+name: "تلقين المحتضر لا إله إلا الله"
+translations:
+  en:
+    name: "Instruction for the one nearing death"
+    checked: { name: "6c5d7fdf" }
+practices:
+  - id: 520101
+    selection: { kind: dhikr, dhikr_id: 132 }
+    goal: null
+    proof: [126]

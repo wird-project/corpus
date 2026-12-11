@@ -1,0 +1,17 @@
+id: 289
+text: "لَّآ إِلَٰهَ إِلَّآ أَنتَ سُبۡحَٰنَكَ إِنِّي كُنتُ مِنَ ٱلظَّٰلِمِينَ ٨٧"
+verse: "21:87"
+hadith: [106]
+citations:
+  - "الحاكم وصححه"
+  - "ووافقه الذهبي، ١/ ٥٠٥"
+  - "انظر: صحيح الترمذي، ٣/ ١٦٨"
+translations:
+  en:
+    text: "There is none worthy of worship but You, glory is to You. Surely, I was among the wrongdoers."
+    transliteration: "Lā ilāha illā anta subḥānaka innī kuntu minaẓ-ẓālimīn."
+    citations:
+      - "Al-Hakim declared it authentic"
+      - "Ath-Thahabi agreed with him 1/ 505."
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/168"
+    checked: { text: "cb4099a8", transliteration: "cb4099a8", citation.0: "071c2a37", citation.1: "8c7fbdee", citation.2: "26c7c701" }

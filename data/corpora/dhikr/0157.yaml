@@ -1,0 +1,12 @@
+id: 157
+text: "مَنْ أَطْعَمَهُ اللَّهُ الطَّعَامَ فَلْيَقُلْ: \"اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَأَطْعِمْنَا خَيْراً مِنْهُ\"،\nوَمَنْ سَقَاهُ اللَّهُ لَبَناً فَلْيَقُلْ \"اللَّهُمَّ بَارِكْ لَنَا فِيهِ وَزِدْنَا مِنْهُ\""
+hadith: [149]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٥٨"
+translations:
+  en:
+    text: "Whomever Allah has given food, should say: O Allah, bless us in it and provide us with better than it. Whomever Allah has given milk to drink, should say : O Allah, bless us in it and give us more of it."
+    transliteration: "Whomever Allah has given food, should say: Allāhumma bārik lanā fīhi, wa aṭ`imnā khayran minh. Whomever Allah has given milk to drink, should say : Allāhumma bārik lanā fīhi, wa zidnā minh."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/158"
+    checked: { text: "07c82561", transliteration: "07c82561", citation.0: "d509981c" }

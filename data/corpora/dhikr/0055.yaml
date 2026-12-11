@@ -1,0 +1,12 @@
+id: 55
+text: "اللّهُـمَّ إِنِّـي أَسْأَلُـكَ الجَـنَّةَ وأََعوذُ بِـكَ مِـنَ الـنّار"
+hadith: [57]
+citations:
+  - "انظر: صحيح ابن ماجه، ٢/ ٣٢٨"
+translations:
+  en:
+    text: "O Allah, I ask You for Paradise, and I seek Your protection from the Fire."
+    transliteration: "Allāhumma innī as'aluka ‘l-jannah wa a`ūdhu bika minan-nār."
+    citations:
+      - "See also Al-Albani, Sahih Ibn Majah 2/328"
+    checked: { text: "00b8359a", transliteration: "00b8359a", citation.0: "df52ff66" }

@@ -1,0 +1,16 @@
+id: 2
+colour: indigo
+name: "اليوم والليلة"
+author: "القحطاني"
+translations:
+  en:
+    name: "Day & Night"
+    author: "al-Qaḥṭānī"
+programs:
+  - 101
+  - 2701
+  - 2702
+  - 2801
+  - 2901
+  - 3001
+  - 3101

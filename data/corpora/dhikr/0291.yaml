@@ -1,0 +1,9 @@
+id: 291
+text: "سُبۡحَٰنَ ٱلَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُۥ مُقۡرِنِينَ ١٣ وَإِنَّآ إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ ١٤"
+verse: "43:13-14"
+hadith: [178]
+translations:
+  en:
+    text: "Glory is to Him Who has provided this for us though we could never have had it by our efforts. Surely, unto our Lord we are returning."
+    transliteration: "Subḥāna ‘l-ladhi sakhkhara lanā hādhā wa mā kunnā lahu muqrinīn. Wa innā ilā Rabbinā lamunqalibūn."
+    checked: { text: "675bc581", transliteration: "675bc581" }

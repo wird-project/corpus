@@ -1,0 +1,8 @@
+id: 284
+text: "بِسْمِ اللَّهِ"
+hadith: [211]
+translations:
+  en:
+    text: "With the Name of Allah"
+    transliteration: "Bismillāh"
+    checked: { text: "e04227e7", transliteration: "e04227e7" }

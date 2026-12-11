@@ -1,0 +1,14 @@
+id: 11
+text: "بِسْمِ الله"
+hadith: [331, 311]
+citations:
+  - "أبو داود، برقم ١٠١"
+  - "انظر إرواء الغليل ١/ ١٢٢"
+translations:
+  en:
+    text: "In the Name of Allah"
+    transliteration: "Bismillāhi"
+    citations:
+      - "Abu Dawud"
+      - "See also Al-Albani, 'Irwa'ul-Ghain 1/122"
+    checked: { text: "44667b01", transliteration: "44667b01", citation.0: "cdc479c4", citation.1: "6e9e4e2b" }

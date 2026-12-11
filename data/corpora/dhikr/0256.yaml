@@ -1,0 +1,12 @@
+id: 256
+text: "أَللَّٰهُمَّ مَا أَمۡسَىٰ بِى مِنۡ نِعۡمَةٍ أَو بِأَحَدٍ مِنۡ خَلۡقِكَ فَمِنۡكَ وَحۡدَكَ لَا شَرِيكَ لَكَ فَلَكَ ٱلۡحَمۡدُ وَلَكَ ٱلشُّكۡرُ"
+hadith: [75, 285, 286, 287]
+citations:
+  - "حسّن ابن باز ﵀ إسناده في تحفة الأخيار، ص٢٤"
+translations:
+  en:
+    text: "O Allaah, what blessing I have received in this evening or any of Your creation, is from You alone, without any partner, so for You is all praise and unto You all thanks."
+    transliteration: "Allaahumma maa 'amsaa bee min ni'matin 'aw bi'ahadin min khalqika faminka wahdaka laa shareeka laka, falakal-hamdu wa lakash-shukru."
+    citations:
+      - "Ibn Baz, p. 24"
+    checked: { text: "61857708", transliteration: "61857708", citation.0: "6a5f6158" }

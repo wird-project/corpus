@@ -1,0 +1,11 @@
+id: 119
+text: "مَا مِنْ عَبْدٍ يُذنِبُ ذَنْباً فَيُحْسِنُ الطُّهُورَ، ثُمَّ يَقُومُ فَيُصَلِّي رَكْعَتَيْنِ، ثُمَّ يَسْتَغْفِرُ اللَّهَ إِلاَّ غَفَرَ اللَّهُ لَهُ"
+hadith: [116, 258]
+citations:
+  - "صححه الألباني في صحيح أبي داود، ١/ ٢٨٣"
+translations:
+  en:
+    text: "There is not any slave of Allah who commits a sin, then he perfects his purification and stands to pray two Rak'ahs of prayer, then seeks Allah's forgiveness, except that Allah will forgive him."
+    citations:
+      - "Al-Albani graded it authentic in Sahih Abu Dawud 1/283"
+    checked: { text: "9b31e24e", citation.0: "aaf747b1" }

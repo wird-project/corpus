@@ -1,0 +1,16 @@
+id: 1001
+book_item: 10
+name: "الذكر عند الخروج من المنزل"
+translations:
+  en:
+    name: "Remembrance when leaving the home"
+    checked: { name: "c7fcc3dd" }
+practices:
+  - id: 100101
+    selection: { kind: dhikr, dhikr_id: 14 }
+    goal: null
+    proof: [16, 17]
+  - id: 100102
+    selection: { kind: dhikr, dhikr_id: 15 }
+    goal: null
+    proof: [18, 19, 332]

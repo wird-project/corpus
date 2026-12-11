@@ -1,0 +1,12 @@
+id: 211
+text: "سُـبْحانَ الله"
+hadith: [208]
+citations:
+  - "مسلم، ٤/ ١٨٥٧"
+translations:
+  en:
+    text: "(Glory is to Allah)."
+    transliteration: "Subḥānallāh!"
+    citations:
+      - "Muslim 4/1857"
+    checked: { text: "af589d79", transliteration: "af589d79", citation.0: "37c1d6b1" }

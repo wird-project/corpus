@@ -1,0 +1,17 @@
+id: 10301
+book_item: 103
+name: "دعاء المسافر إذا أسحر"
+translations:
+  en:
+    name: "Prayer of the traveller as dawn approaches"
+    checked: { name: "67970059" }
+schedule:
+  resets: daily
+  daily:
+    from: last_third_of_night
+    to: fajr
+practices:
+  - id: 1030101
+    selection: { kind: dhikr, dhikr_id: 190 }
+    goal: null
+    proof: [184]

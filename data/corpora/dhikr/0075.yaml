@@ -1,0 +1,12 @@
+id: 75
+text: "رَضيـتُ بِاللهِ رَبَّـاً وَبِالإسْلامِ ديـناً وَبِمُحَـمَّدٍ نَبِيّـاً .\n(ثلاث مرات)"
+hadith: [343, 291, 292, 83]
+citations:
+  - "حسّنه ابن باز ﵀ في تحفة الأخيار ص٣٩"
+translations:
+  en:
+    text: "I am pleased with Allah as my Lord, with Islam as my religion, and with Muhammad (peace and blessings of Allah be upon him) as my Prophet. (Recite three times in Arabic.)"
+    transliteration: "Raḍītu billāhi Rabba, wa bil-Islāmi dīna, wa bi-Muḥammadin (ṣallallāhu `alayhi wa sallama) nabiyya."
+    citations:
+      - "Ibn Baz, p. 39"
+    checked: { text: "de86cdbe", transliteration: "de86cdbe", citation.0: "fc5709da" }

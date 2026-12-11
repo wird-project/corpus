@@ -1,0 +1,12 @@
+id: 8701
+book_item: 87
+name: "الدعاء لمن صنع إليك معروفاً"
+translations:
+  en:
+    name: "To one who does you a favour"
+    checked: { name: "0f1fa089" }
+practices:
+  - id: 870101
+    selection: { kind: dhikr, dhikr_id: 176 }
+    goal: null
+    proof: [173]

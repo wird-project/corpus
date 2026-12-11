@@ -1,0 +1,8 @@
+id: 286
+text: "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ"
+hadith: [218, 86]
+translations:
+  en:
+    text: "Glorified is Allah and praised is He."
+    transliteration: "Subḥānallāhi wa biḥamdihi."
+    checked: { text: "01807d35", transliteration: "01807d35" }

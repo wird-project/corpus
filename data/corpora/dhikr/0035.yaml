@@ -1,0 +1,8 @@
+id: 35
+text: "رَبَّنـا وَلَكَ الحَمْـدُ حَمْـداً كَثـيراً طَيِّـباً مُـبارَكاً فيه"
+hadith: [40]
+translations:
+  en:
+    text: "Our Lord, praise is Yours, abundant, good and blessed praise."
+    transliteration: "Rabbanā wa lakal-ḥamd, ḥamdan kathīran ṭayyiban mubārakan fīh."
+    checked: { text: "268c6214", transliteration: "268c6214" }

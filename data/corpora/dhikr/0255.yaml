@@ -1,0 +1,12 @@
+id: 255
+text: "أَللَّٰهُمَّ إِنِّى أَمۡسَيتُ أُشۡهِدُكَ وَأُشۡهِدُ حَمَلَةَ عَرۡشِكَ وَمَلَاىِٕكَتَكَ وَجَمِيعَ خَلۡقِكَ أَنَّكَ أَنۡتَ ٱللَّهُ لَآ إِلَٰهَ إِلَّا أَنۡتَ وَحۡدَكَ لَا شَرِيكَ لَكَ وَأَنَّ مُحَمَّدًا عَبۡدُكَ وَرَسُولُكَ"
+hadith: [73, 74, 284]
+citations:
+  - "في تحفة الأخيار، ص٢٣"
+translations:
+  en:
+    text: "O Allaah, verily I have reached the evening and call on You, the bearers of Your throne, Your angels, and all of Your creation to witness that You are Allaah, none has the right to be worshipped except You, alone, without any partner and that Muhammad is Your Servant and Messenger.'"
+    transliteration: "Allaahumma 'innee 'amsaytu 'ush-hiduka wa 'ush-hidu hamalata 'arshika, wa malaa'ikataka wajamee'a khalqika, 'annaka 'Antallaahu laa 'ilaaha 'illaa 'Anta wahdaka laa shareeka laka, wa 'anna Muhammadan 'abduka wa Rasooluka."
+    citations:
+      - "Ibn Baz, p. 23"
+    checked: { text: "500a102a", transliteration: "500a102a", citation.0: "f0d5538d" }

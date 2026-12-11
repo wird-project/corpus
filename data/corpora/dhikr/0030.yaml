@@ -1,0 +1,8 @@
+id: 30
+text: "سُبْـحانَكَ اللّهُـمَّ رَبَّـنا وَبِحَـمْدِك ، اللّهُـمَّ اغْفِـرْ لي"
+hadith: [33, 34]
+translations:
+  en:
+    text: "Glory is to You , O Allah , our Lord , and praise is Yours . O Allah , forgive me."
+    transliteration: "Subḥānaka Allāhumma Rabbanā wa biḥamdika Allāhum-maghfir lī."
+    checked: { text: "b38d4bb5", transliteration: "b38d4bb5" }

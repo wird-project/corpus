@@ -1,0 +1,14 @@
+id: 127
+text: "أَسْـأَلُ اللهَ العَـظيـم، رَبَّ العَـرْشِ العَـظيـم أَنْ يَشْفـيك . (سبع مرات)"
+hadith: [120, 121]
+citations:
+  - "انظر: صحيح الترمذي، ٢/ ٢١٠"
+  - "صحيح الجامع، ٥/ ١٨٠"
+translations:
+  en:
+    text: "I ask Almighty Allah, Lord of the Magnificent Throne, to make you well. (Recite seven times in Arabic .)"
+    transliteration: "As'alullāha ‘l-`Aẓīma Rabba ‘l-`Arshil-`Aẓīmi an yashfiyak."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 2/210"
+      - "Sahihul-Jami' As-Saghir 5/180"
+    checked: { text: "89442336", transliteration: "89442336", citation.0: "6ea5a085", citation.1: "95bc74b1" }

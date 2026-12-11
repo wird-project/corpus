@@ -1,0 +1,10 @@
+id: 20001
+name: "البرنامج الأول"
+translations:
+  en:
+    name: "First program"
+practices:
+  - id: 2000101
+    selection: { kind: dhikr, dhikr_id: 1 }
+    goal: null
+    proof: [1]

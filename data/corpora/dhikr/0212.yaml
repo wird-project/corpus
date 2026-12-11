@@ -1,0 +1,12 @@
+id: 212
+text: "اللهُ أَكْـبَر"
+hadith: [268, 308]
+citations:
+  - "انظر: صحيح الترمذي، ٢/ ١٠٣، و٢/ ٢٣٥"
+translations:
+  en:
+    text: "(Allah is the Most Great)"
+    transliteration: "Allāhu Akbar!"
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 2/103, 235"
+    checked: { text: "21775fd1", transliteration: "21775fd1", citation.0: "24c3ba9e" }

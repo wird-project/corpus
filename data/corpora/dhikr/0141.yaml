@@ -1,0 +1,12 @@
+id: 141
+text: "بِسْـمِ اللهِ وَعَلـى سُـنَّةِ رَسـولِ الله"
+hadith: [134]
+citations:
+  - "أحمد، برقم ٥٢٣٤، ورقم ٤٨١٢ بلفظ: ((بسم اللَّه، وعلى ملّة رسول اللَّه))، وسنده صحيح"
+translations:
+  en:
+    text: "With the Name of Allah, and according to the Sunnah of the Messenger of Allah."
+    transliteration: "Bismillāh wa `alā sunnati Rasūlillāh."
+    citations:
+      - "Ahmad also recorded it with the wording: With the Name of Allah, and according to the religion of the Messenger of Allah. Its chain is also authentic"
+    checked: { text: "297aefe3", transliteration: "297aefe3", citation.0: "4a39ed71" }

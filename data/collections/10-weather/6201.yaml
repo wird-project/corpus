@@ -1,0 +1,12 @@
+id: 6201
+book_item: 62
+name: "دعاء الرعد"
+translations:
+  en:
+    name: "Upon hearing thunder"
+    checked: { name: "d98422cc" }
+practices:
+  - id: 620101
+    selection: { kind: dhikr, dhikr_id: 146 }
+    goal: null
+    proof: []

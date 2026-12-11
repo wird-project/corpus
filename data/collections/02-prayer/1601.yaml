@@ -1,0 +1,36 @@
+id: 1601
+book_item: 16
+name: "دعاء الاستفتاح"
+translations:
+  en:
+    name: "At the start of the prayer (after takbeer)"
+    checked: { name: "a94c292a" }
+practices:
+  - id: 160101
+    selection: { kind: dhikr, dhikr_id: 24 }
+    goal: null
+    proof: [24, 25]
+  - id: 160102
+    selection: { kind: dhikr, dhikr_id: 25 }
+    goal: null
+    proof: [333, 26, 27, 246]
+  - id: 160103
+    selection: { kind: dhikr, dhikr_id: 26 }
+    goal: null
+    proof: [28]
+  - id: 160104
+    selection: { kind: dhikr, dhikr_id: 27 }
+    goal: null
+    proof: [29]
+  - id: 160105
+    selection: { kind: dhikr, dhikr_id: 275 }
+    goal: { count: 3, open: false }
+    proof: [30, 31, 313, 247]
+  - id: 160106
+    selection: { kind: dhikr, dhikr_id: 276 }
+    goal: null
+    proof: [30, 31, 313, 247]
+  - id: 160107
+    selection: { kind: dhikr, dhikr_id: 238 }
+    goal: null
+    proof: [235, 248]

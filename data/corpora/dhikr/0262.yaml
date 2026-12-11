@@ -1,0 +1,12 @@
+id: 262
+text: "سَجَـدَ وَجْهـي للَّـذي خَلَقَـهُ وَشَقَّ سَمْـعَـهُ وَبَصَـرَهُ بِحَـوْلِـهِ وَقُـوَّتِهِ ﴿فتَبـارَكَ اللهُ أَحْسَـنُ الخـالِقيـن﴾."
+hadith: [45, 314]
+citations:
+  - "الحاكم"
+translations:
+  en:
+    text: "I have prostrated my face to the One Who created it, and gave it hearing and sight by His might and His power. Glory is to Allah, the Best of creators."
+    transliteration: "Sajada wajhiya lilladhī khalaqahu, wa shaqqa sam`ahu wa baṣarahu biḥawlihi wa quwwatihi. Fatabārakallāhu 'aḥsanul-khāliqīn."
+    citations:
+      - "Al-Hakim"
+    checked: { text: "70a82aa9", transliteration: "70a82aa9", citation.0: "936d7a70" }

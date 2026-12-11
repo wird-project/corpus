@@ -1,0 +1,14 @@
+id: 25
+text: "سُبْـحانَكَ اللّهُـمَّ وَبِحَمْـدِكَ وَتَبارَكَ اسْمُـكَ وَتَعـالى جَـدُّكَ وَلا إِلهَ غَيْرُك"
+hadith: [333, 26, 27, 246]
+citations:
+  - "انظر: صحيح الترمذي،١/ ٧٧"
+  - "صحيح ابن ماجه، ١/ ١٣٥"
+translations:
+  en:
+    text: "Glory is to You O Allah, and praise. Blessed is Your Name and Exalted is Your Majesty. There is none worthy of worship but You"
+    transliteration: "Subhānaka Allāhumma wa biḥamdika, wa tabāraka 'smuka, wa ta'ālā jadduka, wa lā 'ilāha ghayruk."
+    citations:
+      - "See Al-Albani, Sahih At-Tirmidhi 1/77"
+      - "Sahih Ibn Majah 1/135"
+    checked: { text: "72142987", transliteration: "72142987", citation.0: "177d0e43", citation.1: "265acdd2" }

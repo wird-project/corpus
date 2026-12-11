@@ -1,0 +1,8 @@
+id: 79
+text: "لا إلهَ إلاّ اللّهُ وحْـدَهُ لا شَـريكَ لهُ، لهُ المُـلْكُ ولهُ الحَمْـد، وهُوَ على كُلّ شَيءٍ قَدير . (مائة مرة إذا أصبح)"
+hadith: [85, 86]
+translations:
+  en:
+    text: "None has the right to be worshipped but Allah alone, Who has no partner. His is the dominion and His is the praise and He is Able to do all things. (Recite 100 times in Arabic upon rising in the morning)."
+    transliteration: "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahu ‘l-mulku walahu ‘l-ḥamd, wa huwa `alā kulli shay'in qadīr."
+    checked: { text: "01dec79f", transliteration: "01dec79f" }

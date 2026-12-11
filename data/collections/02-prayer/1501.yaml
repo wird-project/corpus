@@ -1,0 +1,20 @@
+id: 1501
+book_item: 15
+name: "أذكار الأذان"
+translations:
+  en:
+    name: "Concerning the athan (the call to prayer)"
+    checked: { name: "b0a41773" }
+practices:
+  - id: 150101
+    selection: { kind: dhikr, dhikr_id: 19 }
+    goal: null
+    proof: [245]
+  - id: 150102
+    selection: { kind: dhikr, dhikr_id: 20 }
+    goal: null
+    proof: [21]
+  - id: 150103
+    selection: { kind: dhikr, dhikr_id: 22 }
+    goal: null
+    proof: [23]

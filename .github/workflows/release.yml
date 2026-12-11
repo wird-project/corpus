@@ -1,0 +1,37 @@
+name: release
+
+# Run by hand: Actions → release → Run workflow. It releases main as it stands.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+      - run: bun ci
+      - run: bunx tsc --noEmit
+      - run: bun test
+      - name: Build release N, one more than the latest
+        id: build
+        run: |
+          latest=$(.github/previous-release.sh previous)
+          n=$((latest + 1))
+          bun src/cli.ts build --release "$n" $([ "$latest" -gt 0 ] && echo --previous previous)
+          echo "n=$n" >> "$GITHUB_OUTPUT"
+      - name: Publish the release
+        run: |
+          gh release create "${{ steps.build.outputs.n }}" dist/*.sqlite dist/corpus-manifest.json \
+            --target "$GITHUB_SHA" --title "${{ steps.build.outputs.n }}" \
+            --notes "Release ${{ steps.build.outputs.n }}, built from $GITHUB_SHA."

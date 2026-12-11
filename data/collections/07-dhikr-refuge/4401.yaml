@@ -1,0 +1,12 @@
+id: 4401
+book_item: 44
+name: "ما يقول ويفعل من أذنب ذنباً"
+translations:
+  en:
+    name: "Upon committing a sin"
+    checked: { name: "1c822bc2" }
+practices:
+  - id: 440101
+    selection: { kind: dhikr, dhikr_id: 119 }
+    goal: null
+    proof: [116, 258]

@@ -1,0 +1,14 @@
+id: 155
+text: "اللّهُـمَّ إِنَّـي أَسْـأَلُـكَ بِرَحْمَـتِكَ الّتي وَسِـعَت كُلَّ شيء، أَنْ تَغْـفِرَ لي"
+hadith: [146]
+citations:
+  - "حسنه الحافظ في تخريج الأذكار"
+  - "انظر: شرح الأذكار، ٤/ ٣٤٢"
+translations:
+  en:
+    text: "O Allah, I ask You by Your mercy, which encompasses all things, that You forgive me."
+    transliteration: "Allāhumma innī as'aluka bi raḥmatika ‘l-latī wasi`at kulla shay' an taghfira lī."
+    citations:
+      - "Al-Hafidh graded it as good in his checking of An-Nawawi's Kitabul-'Athkdr."
+      - "See Sharhul- Athkar 4/342"
+    checked: { text: "2dd24df3", transliteration: "2dd24df3", citation.0: "6d3d75cd", citation.1: "966dfa4a" }

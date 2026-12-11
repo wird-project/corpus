@@ -1,0 +1,12 @@
+id: 205
+text: "اللَّهُمَّ لاَ تُؤَاخِذْنِي بِمَا يَقُولُونَ وَاغْفِرْ لِي مَا لاَ يَعْلَمُونَ [وَاجْعَلْنِي خَيْرًا مِمَّا يَظُّنُّونَ]"
+hadith: [202]
+citations:
+  - "ما بين المعقوفين زيادة للبيهقي في شعب الإيمان، ٤/ ٢٢٨ من طريق آخر"
+translations:
+  en:
+    text: "O Allah, do not call me to account for what they say and forgive me for what they have no knowledge of [and make me better than they imagine]."
+    transliteration: "Allāhumma lā tu'ākhidhnī bimā yaqūlūn, waghfir lī mā lā ya`lamūn [waj`alnī khayran mimmā yaẓunnūn]."
+    citations:
+      - "The portion between brackets if from Al-Bayhaqi, Shu'ab Al-Iman 4/228, and comes another account"
+    checked: { text: "09a310f7", transliteration: "09a310f7", citation.0: "aa3e61d4" }

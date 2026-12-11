@@ -1,0 +1,12 @@
+id: 7901
+book_item: 79
+name: "الدعاء للمتزوج"
+translations:
+  en:
+    name: "To the newlywed"
+    checked: { name: "1afe85ae" }
+practices:
+  - id: 790101
+    selection: { kind: dhikr, dhikr_id: 168 }
+    goal: null
+    proof: [165, 264, 166]

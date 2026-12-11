@@ -1,0 +1,12 @@
+id: 9801
+book_item: 98
+name: "دعاء دخول السوق"
+translations:
+  en:
+    name: "When entering the market"
+    checked: { name: "f0c2e0cd" }
+practices:
+  - id: 980101
+    selection: { kind: dhikr, dhikr_id: 184 }
+    goal: null
+    proof: []

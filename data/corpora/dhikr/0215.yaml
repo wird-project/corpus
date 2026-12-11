@@ -1,0 +1,8 @@
+id: 215
+text: "لا إلهَ إلاّ اللّهُ"
+hadith: [351, 212]
+translations:
+  en:
+    text: "There is none worthy of worship but Allah!"
+    transliteration: "Lā ilāha illallāh!"
+    checked: { text: "1f2100ba", transliteration: "1f2100ba" }

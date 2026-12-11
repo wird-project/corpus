@@ -1,0 +1,19 @@
+id: 6
+colour: leather
+name: "السفر"
+author: "القحطاني"
+translations:
+  en:
+    name: "Travel"
+    author: "al-Qaḥṭānī"
+programs:
+  - 9501
+  - 9601
+  - 9602
+  - 9701
+  - 9901
+  - 10001
+  - 10101
+  - 10301
+  - 10401
+  - 10501

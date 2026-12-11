@@ -1,0 +1,16 @@
+id: 401
+book_item: 4
+name: "الدعاء لمن لبس ثوباً جديداً"
+translations:
+  en:
+    name: "To someone wearing a new garment"
+    checked: { name: "b335cbba" }
+practices:
+  - id: 40101
+    selection: { kind: dhikr, dhikr_id: 6 }
+    goal: null
+    proof: [6]
+  - id: 40102
+    selection: { kind: dhikr, dhikr_id: 7 }
+    goal: null
+    proof: [8, 278]

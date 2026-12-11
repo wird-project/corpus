@@ -1,0 +1,14 @@
+id: 37
+text: "سُبْـحانَ رَبِّـيَ الأَعْلـى. (ثلاث مرات)"
+hadith: [334, 32, 335, 281]
+citations:
+  - "النسائي، برقم ١٠٠٧"
+  - "انظر: صحيح الترمذي، ١/ ٨٣"
+translations:
+  en:
+    text: "Glory is to my Lord, the Most High. (This is said three times in Arabic.)"
+    transliteration: "Subḥāna Rabbiya ‘l-a`lā."
+    citations:
+      - "An-Nasa'i"
+      - "See also Al-Albani, Sahih At-Tirmidhi 1/83"
+    checked: { text: "de79287f", transliteration: "de79287f", citation.0: "957897bc", citation.1: "b269fc70" }

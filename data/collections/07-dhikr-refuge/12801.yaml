@@ -1,0 +1,12 @@
+id: 12801
+book_item: 128
+name: "ما يقول لرد كيد مردة الشياطين"
+translations:
+  en:
+    name: "To ward off the plot of the rebellious devils"
+    checked: { name: "ea626283" }
+practices:
+  - id: 1280101
+    selection: { kind: dhikr, dhikr_id: 217 }
+    goal: null
+    proof: [309, 310]

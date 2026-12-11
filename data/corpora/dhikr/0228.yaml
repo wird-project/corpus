@@ -1,0 +1,18 @@
+id: 228
+text: "مَنْ قَالَ (سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ) غُرِسَتْ لَهُ نَخْلَةٌ فِي الْجَنَّةِ"
+hadith: [271]
+citations:
+  - "الحاكم، ١/ ٥٠١، وصححه"
+  - "وافقه الذهبي"
+  - "انظر: صحيح الجامع، ٥/ ٥٣١"
+  - "صحيح الترمذي، ٣/ ١٦٠"
+translations:
+  en:
+    text: "Whoever says: Glorified is Allah the Most Great and praised is He. will have a date palm planted for him in Paradise."
+    transliteration: "Whoever says: Subḥānallāhi ‘l-'Aẓīmi wa biḥamdih will have a date palm planted for him in Paradise."
+    citations:
+      - "Al-Hakim who graded it authentic"
+      - "Ath-Thahabi agreed 1/501."
+      - "See also Al-Albani, Sahihul-Jami' As-Saghir 5/531"
+      - "Sahih At-Tirmidhi3/160"
+    checked: { text: "cfda4d98", transliteration: "cfda4d98", citation.0: "232d19de", citation.1: "0d5880d1", citation.2: "2f05606a", citation.3: "6253d5b2" }

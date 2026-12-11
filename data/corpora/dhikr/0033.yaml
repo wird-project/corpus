@@ -1,0 +1,12 @@
+id: 33
+text: "سُبْـحانَ ذي الْجَبَـروت، والمَلَـكوت، وَالكِبْـرِياء، وَالْعَظَـمَةِ"
+hadith: [38, 282]
+citations:
+  - "النسائي، برقم ١١٣١"
+translations:
+  en:
+    text: "Glory is to You, Master of power, of dominion, of majesty and greatness."
+    transliteration: "Subḥāna dhil-jabarūti, walmalakūti, walkibriyā'i, wal`aẓamati."
+    citations:
+      - "An-Nasa'i"
+    checked: { text: "24f0908e", transliteration: "24f0908e", citation.0: "80accb18" }

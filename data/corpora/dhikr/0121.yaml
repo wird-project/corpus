@@ -1,0 +1,12 @@
+id: 121
+text: "الْأَذَانُ"
+hadith: [117]
+citations:
+  - "مسلم، ١/ ٢٩١"
+translations:
+  en:
+    text: "The call to prayer - 'Athan."
+    transliteration: "--"
+    citations:
+      - "Muslim 1/291"
+    checked: { text: "9a20948a", transliteration: "9a20948a", citation.0: "c02160be" }

@@ -1,0 +1,8 @@
+id: 123
+text: "قَدَّرَ اللهُ وَما شـاءَ فَعَـل"
+hadith: [118]
+translations:
+  en:
+    text: "It is the Decree of Allah and He does whatever He wills."
+    transliteration: "Qaddarallāhu wa mā shā'a fa`al."
+    checked: { text: "68932408", transliteration: "68932408" }

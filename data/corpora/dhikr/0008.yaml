@@ -1,0 +1,14 @@
+id: 8
+text: "بِسْمِ الله"
+hadith: [9]
+citations:
+  - "انظر: إرواء الغليل، برقم ٥٠"
+  - "صحيح الجامع، ٣/ ٢٠٣"
+translations:
+  en:
+    text: "In the Name of Allah."
+    transliteration: "Bismillāhi"
+    citations:
+      - "See 'Irwa'ul Ghalil no. 49"
+      - "Sahihul-Jami' 3/203"
+    checked: { text: "44667b01", transliteration: "44667b01", citation.0: "8d95d0bc", citation.1: "96c6f548" }

@@ -1,0 +1,12 @@
+id: 11701
+book_item: 117
+name: "الدعاء بين الركن اليماني والحجر الأسود"
+translations:
+  en:
+    name: "Between the Yemeni corner and the black stone"
+    checked: { name: "450e9cbb" }
+practices:
+  - id: 1170101
+    selection: { kind: dhikr, dhikr_id: 292 }
+    goal: null
+    proof: [205, 306, 307]

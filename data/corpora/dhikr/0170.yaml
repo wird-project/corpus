@@ -1,0 +1,12 @@
+id: 170
+text: "بِسْمِ الله اللّهُـمَّ جَنِّبْنا الشَّيْـطانَ، وَجَنِّبِ الشَّـيْطانَ ما رَزَقْـتَنا"
+hadith: [168]
+citations:
+  - "البخاري، ٦/ ١٤١"
+translations:
+  en:
+    text: "With the Name of Allah. O Allah, keep the Devil away from us, and keep the Devil away from that which You provide for us."
+    transliteration: "Bismillāh. Allāhumma jannibnash-Shayṭān, wa jannibish-Shayṭāna mā razaqtanā."
+    citations:
+      - "Al-Bukhari 6/141"
+    checked: { text: "bd17901c", transliteration: "bd17901c", citation.0: "818af778" }

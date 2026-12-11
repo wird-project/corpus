@@ -1,0 +1,13 @@
+id: 292
+text: "رَبَّنَآ ءَاتِنَا فِي ٱلدُّنۡيَا حَسَنَةٗ وَفِي ٱلۡأٓخِرَةِ حَسَنَةٗ وَقِنَا عَذَابَ ٱلنَّارِ ٢٠١"
+verse: "2:201"
+hadith: [205, 306, 307]
+citations:
+  - "حسنه الألباني في صحيح أبي داود، ١/ ٣٥٤، والآية من سورة البقرة: ٢٠١"
+translations:
+  en:
+    text: "Our Lord, grant us the good things in this world, and the good things in the next life, and save us from the punishment of the Fire."
+    transliteration: "Rabbanā ātinā fid-dunyā ḥasanah wa fi ‘l-ākhirati ḥasanah wa qinā `adhāban-nār."
+    citations:
+      - "Al-Albani graded it good in Sahih Abu Dawud 1/354. The Ayat is from Surat Al-Baqarah, 2:201"
+    checked: { text: "b22cbef5", transliteration: "b22cbef5", citation.0: "4ce4dbda" }

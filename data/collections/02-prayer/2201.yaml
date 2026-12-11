@@ -1,0 +1,12 @@
+id: 2201
+book_item: 22
+name: "التشهد"
+translations:
+  en:
+    name: "The Tashahhud"
+    checked: { name: "46f09cd0" }
+practices:
+  - id: 220101
+    selection: { kind: dhikr, dhikr_id: 46 }
+    goal: null
+    proof: [337, 47]

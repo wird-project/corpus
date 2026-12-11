@@ -1,0 +1,21 @@
+id: 183
+text: "أللّـهُمَّ رَبَّ السَّـمواتِ السّـبْعِ وَما أَظْلَلَـن، وَرَبَّ الأَراضيـنَ السّـبْعِ وَما أقْلَلْـن، وَرَبَّ الشَّيـاطينِ وَما أَضْلَلْـن، وَرَبَّ الرِّياحِ وَما ذَرَيْـن، أَسْـأَلُـكَ خَيْـرَ هذهِ الْقَـرْيَةِ وَخَيْـرَ أَهْلِـها، وَخَيْـرَ ما فيها، وَأَعـوذُ بِكَ مِنْ شَـرِّها وَشَـرِّ أَهْلِـها، وَشَـرِّ ما فيها"
+note: "دعاء دخول القرية أو البلدة"
+citations:
+  - "الحاكم وصححه ووافقه الذهبي، ٢/ ١٠٠"
+  - "ابن السني، برقم ٥٢٤"
+  - "حسّنه الحافظ في تخريج الأذكار، ٥/ ١٥٤"
+  - "تحفة الأخيار، ص٣٧"
+  - "قال العلامة ابن باز ﵀: ((ورواه النسائي بإسناد حسن))"
+translations:
+  en:
+    text: "O Allah, Lord of the seven heavens and all they overshadow, Lord of the seven worlds and all they uphold, Lord of the devils and all they lead astray, Lord of the winds and all they scatter. I ask You for the goodness of this town, and for the goodness of its people, and for the goodness it contains. I seek refuge in You from its evil, from the evil of its people, and from the evil it contains."
+    transliteration: "Allāhumma Rabbas-samāwātis-sab`i wa mā aẓlaln, Wa Rabba ‘l-arāḍīnas-sab`i wa mā aqlaln, wa Rabbash-shayāṭīni wa mā aḍlaln, wa Rabbar-riyāḥi wa mā dharayn. As'aluka khayra hādhihi ‘l-qaryah, wa khayra ahlihā, wa khayra māfīhā, wa a`ūdhu bika min sharrihā, wa sharri ahlihā, wa sharri mā fīhā."
+    note: "Upon entering a town or village"
+    citations:
+      - "Al-Hakim who graded it authentic and Ath-Tfaahabi agreed 2/100"
+      - "Ibn As-Sunni (no. 524)."
+      - "Al-Hafidh graded it good in his checking of Al-'Athkdr 5/154"
+      - "Ibn Baz said in Tuhfatul-'Akhydr p. 37,"
+      - "that An-Nasa'i recorded it with a good chain of narration"
+    checked: { text: "9fef0a16", transliteration: "9fef0a16", note: "3fda3da5", citation.0: "53e39d2e", citation.1: "bffcdb93", citation.2: "a7ec17b9", citation.3: "af179244", citation.4: "6d9828a3" }

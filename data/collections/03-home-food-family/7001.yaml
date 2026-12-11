@@ -1,0 +1,16 @@
+id: 7001
+book_item: 70
+name: "الدعاء عند الفراغ من الطعام"
+translations:
+  en:
+    name: "Upon completing the meal"
+    checked: { name: "6b795a30" }
+practices:
+  - id: 700101
+    selection: { kind: dhikr, dhikr_id: 158 }
+    goal: null
+    proof: [150, 5, 151]
+  - id: 700102
+    selection: { kind: dhikr, dhikr_id: 159 }
+    goal: null
+    proof: [152, 153]

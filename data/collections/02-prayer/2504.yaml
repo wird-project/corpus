@@ -1,0 +1,68 @@
+id: 2504
+name: "أذكار بعد صلاة المغرب"
+translations:
+  en:
+    name: "After Maghrib Prayer"
+    checked: { name: "e7b125aa" }
+schedule:
+  resets: daily
+  daily:
+    from: maghrib
+    to: isha
+practices:
+  - id: 250401
+    selection: { kind: dhikr, dhikr_id: 244 }
+    goal: { count: 3, open: false }
+    proof: [63]
+  - id: 250402
+    selection: { kind: dhikr, dhikr_id: 245 }
+    goal: { count: 1, open: false }
+    proof: [63]
+  - id: 250403
+    selection: { kind: dhikr, dhikr_id: 246 }
+    goal: { count: 3, open: false }
+    proof: [64]
+  - id: 250404
+    selection: { kind: dhikr, dhikr_id: 247 }
+    goal: { count: 1, open: false }
+    proof: [64]
+  - id: 250405
+    selection: { kind: dhikr, dhikr_id: 62 }
+    goal: null
+    proof: [65]
+  - id: 250406
+    selection: { kind: dhikr, dhikr_id: 248 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250407
+    selection: { kind: dhikr, dhikr_id: 249 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250408
+    selection: { kind: dhikr, dhikr_id: 250 }
+    goal: { count: 33, open: false }
+    proof: [251]
+  - id: 250409
+    selection: { kind: dhikr, dhikr_id: 251 }
+    goal: { count: 1, open: false }
+    proof: [251]
+  - id: 250413
+    selection: { kind: quran_surah, surah_id: 112 }
+    goal: null
+    proof: [239]
+  - id: 250414
+    selection: { kind: quran_surah, surah_id: 113 }
+    goal: null
+    proof: [239]
+  - id: 250415
+    selection: { kind: quran_surah, surah_id: 114 }
+    goal: null
+    proof: [239]
+  - id: 250411
+    selection: { kind: quran_ayah, ref: "2:255" }
+    goal: null
+    proof: [315]
+  - id: 250412
+    selection: { kind: dhikr, dhikr_id: 64 }
+    goal: { count: 10, open: false }
+    proof: [66, 341]

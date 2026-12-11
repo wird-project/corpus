@@ -1,0 +1,20 @@
+id: 7
+colour: rosewood
+name: "الشدائد"
+author: "القحطاني"
+translations:
+  en:
+    name: "Hard Times"
+    author: "al-Qaḥṭānī"
+programs:
+  - 3401
+  - 3501
+  - 3601
+  - 3701
+  - 3801
+  - 3901
+  - 4101
+  - 4301
+  - 4601
+  - 5301
+  - 12601

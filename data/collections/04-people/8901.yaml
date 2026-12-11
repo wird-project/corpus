@@ -1,0 +1,12 @@
+id: 8901
+book_item: 89
+name: "الدعاء لمن قال إني أحبك في الله"
+translations:
+  en:
+    name: "To one who pronounces his love for you, for Allah’s sake"
+    checked: { name: "444dbd73" }
+practices:
+  - id: 890101
+    selection: { kind: dhikr, dhikr_id: 177 }
+    goal: null
+    proof: [174]

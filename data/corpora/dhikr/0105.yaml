@@ -1,0 +1,12 @@
+id: 105
+text: "اللّهُـمَّ رَحْمَتَـكَ أَرْجـو فَلا تَكِلـني إِلى نَفْـسي طَـرْفَةَ عَـيْن، وَأَصْلِـحْ لي شَأْنـي كُلَّـه لَا إِلَهَ إِلَّا أنْـت"
+hadith: [76, 298]
+citations:
+  - "حسّنه الألباني في صحيح أبي داود، ٣/ ٩٥٩"
+translations:
+  en:
+    text: "O Allah, I hope for Your mercy. Do not leave me to myself even for the blinking of an eye (i.e. a moment). Correct all of my affairs for me. There is none worthy of worship but You."
+    transliteration: "Allāhumma raḥmataka arjū falā takilnī ilā nafsī ṭarfata `ayn, wa aṣliḥ lī sha'nī kullah, lā ilāha illā ant."
+    citations:
+      - "Al-Albani graded it as good in Sahih Abu Dawud 3/959"
+    checked: { text: "55b3860e", transliteration: "55b3860e", citation.0: "45027f65" }

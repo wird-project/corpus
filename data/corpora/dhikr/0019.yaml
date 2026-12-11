@@ -1,0 +1,12 @@
+id: 19
+text: "يقول مثل ما يقول المؤذن إلا في (حي على الصلاة ، وحي على الفلاح) فيقول\nلا حول ولا قوة إلا بالله."
+hadith: [245]
+citations:
+  - "البخاري، ١/ ١٥٢"
+translations:
+  en:
+    text: "There is no might and no power except by Allah."
+    transliteration: "Repeat what the Mu'adh-dhin says, except for when he says: Hayya 'alas-Salāh (hasten to the prayer) and Hayya 'alal-Falāh (hasten to salvation). Here you should say: Lā ḥawla wa lā quwwata 'illā billāh."
+    citations:
+      - "Al-Bukhari 1/152"
+    checked: { text: "4154b6e4", transliteration: "4154b6e4", citation.0: "2f24f37a" }

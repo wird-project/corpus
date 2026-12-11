@@ -1,0 +1,12 @@
+id: 108
+text: "اللّهُـمَّ أَنْتَ عَضُـدي، وَأَنْتَ نَصـيري، بِكَ أَجـولُ وَبِكَ أَصـولُ وَبِكَ أُقـاتِل"
+hadith: [109, 322]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٨٣"
+translations:
+  en:
+    text: "O Allah, You are my strength and You are my support. For Your sake, I go forth and for Your sake, I advance and for Your sake, I fight."
+    transliteration: "Allāhumma anta `aḍudī, wa anta naṣīrī, bika ajūlu, wa bika aṣūlu, wa bika uqātil."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/183"
+    checked: { text: "524d98a1", transliteration: "524d98a1", citation.0: "31072b16" }

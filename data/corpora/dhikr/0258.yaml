@@ -1,0 +1,12 @@
+id: 258
+text: "أَمْسَيْـنا وَأَمْسـى المُـلكُ للهِ رَبِّ العـالَمـين ، اللّهُـمَّ إِنِّـي أسْـأَلُـكَ خَـيْرَ هـذهِ اللَّـيْلَة ، فَتْحَهـا ، وَنَصْـرَهـا ، وَنـورَهـا وَبَـرَكَتَـهـا ، وَهُـداهـا ، وَأَعـوذُ بِـكَ مِـنْ شَـرِّ ما فـيهـاِ وَشَـرِّ ما بَعْـدَهـا"
+hadith: [84]
+citations:
+  - "تحقيق زاد المعاد، ٢/ ٣٧٣"
+translations:
+  en:
+    text: "We have reached the evening and at this very time all sovereignty belongs to Allaah, Lord of the worlds. O Allaah, I ask You for the good of this night, its triumphs and its victories, its light and its blessings and its guidance, and I take refuge in You from the evil of this day and the evil that follows it."
+    transliteration: "Amsaynaa wa 'amsal-mulku lillaahi Rabbil-'aalameen, Allaahumma 'innee 'as'aluka khayra haathihil-laylati, Fathaha wa nasraha wa nooraha, wa barakataha, wa hudaaha, wa'a'oothu bika min sharri maafeeha wa sharri maa ba'daha."
+    citations:
+      - "See also Ibn Al-Qayyim, Zadul- Ma'ad 2/273"
+    checked: { text: "6b7391c0", transliteration: "6b7391c0", citation.0: "abebb67c" }

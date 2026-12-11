@@ -1,0 +1,12 @@
+id: 6501
+book_item: 65
+name: "الذكر بعد نزول المطر"
+translations:
+  en:
+    name: "After rainfall"
+    checked: { name: "4f86fff0" }
+practices:
+  - id: 650101
+    selection: { kind: dhikr, dhikr_id: 151 }
+    goal: null
+    proof: [143, 144]

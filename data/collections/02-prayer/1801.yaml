@@ -1,0 +1,20 @@
+id: 1801
+book_item: 18
+name: "دعاء الرفع من الركوع"
+translations:
+  en:
+    name: "Upon rising from the bowing position"
+    checked: { name: "642b82ab" }
+practices:
+  - id: 180101
+    selection: { kind: dhikr, dhikr_id: 34 }
+    goal: null
+    proof: [39]
+  - id: 180102
+    selection: { kind: dhikr, dhikr_id: 35 }
+    goal: null
+    proof: [40]
+  - id: 180103
+    selection: { kind: dhikr, dhikr_id: 36 }
+    goal: null
+    proof: [41]

@@ -1,0 +1,8 @@
+id: 248
+text: "سُـبْحانَ اللهِ"
+hadith: [251]
+translations:
+  en:
+    text: "Glory is to Allah"
+    transliteration: "Subḥānallāh"
+    checked: { text: "cf4c2a34", transliteration: "cf4c2a34" }

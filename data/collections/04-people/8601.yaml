@@ -1,0 +1,12 @@
+id: 8601
+book_item: 86
+name: "الدعاء لمن قال غفر الله لك"
+translations:
+  en:
+    name: "Returning a supplication of forgiveness"
+    checked: { name: "df066f45" }
+practices:
+  - id: 860101
+    selection: { kind: dhikr, dhikr_id: 175 }
+    goal: null
+    proof: [326, 329]

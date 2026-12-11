@@ -1,0 +1,9 @@
+id: 290
+text: "حَسۡبُنَا ٱللَّهُ وَنِعۡمَ ٱلۡوَكِيلُ ١٧٣"
+verse: "3:173"
+hadith: [110]
+translations:
+  en:
+    text: "Allah is sufficient for us and the best of those on whom to depend."
+    transliteration: "Ḥasbunallāhu wa ni`mal-wakīl."
+    checked: { text: "2dc058c6", transliteration: "2dc058c6" }

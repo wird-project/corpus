@@ -1,0 +1,92 @@
+id: 2702
+name: "أذكار المساء"
+translations:
+  en:
+    name: "Evening"
+    checked: { name: "0e2e265a" }
+schedule:
+  resets: daily
+  daily:
+    from: asr
+    to: isha
+practices:
+  - id: 270201
+    selection: { kind: quran_ayah, ref: "2:255" }
+    goal: null
+    proof: []
+  - id: 270225
+    selection: { kind: quran_surah, surah_id: 112 }
+    goal: { count: 3, open: false }
+    proof: [240, 252]
+  - id: 270226
+    selection: { kind: quran_surah, surah_id: 113 }
+    goal: { count: 3, open: false }
+    proof: [240, 252]
+  - id: 270227
+    selection: { kind: quran_surah, surah_id: 114 }
+    goal: { count: 3, open: false }
+    proof: [240, 252]
+  - id: 270203
+    selection: { kind: dhikr, dhikr_id: 252 }
+    goal: null
+    proof: [69]
+  - id: 270204
+    selection: { kind: dhikr, dhikr_id: 254 }
+    goal: null
+    proof: []
+  - id: 270205
+    selection: { kind: dhikr, dhikr_id: 68 }
+    goal: null
+    proof: [70, 71, 72]
+  - id: 270206
+    selection: { kind: dhikr, dhikr_id: 255 }
+    goal: { count: 4, open: false }
+    proof: [73, 74, 284]
+  - id: 270207
+    selection: { kind: dhikr, dhikr_id: 256 }
+    goal: null
+    proof: [75, 285, 286, 287]
+  - id: 270208
+    selection: { kind: dhikr, dhikr_id: 71 }
+    goal: { count: 3, open: false }
+    proof: [76, 298, 288, 289, 77]
+  - id: 270209
+    selection: { kind: dhikr, dhikr_id: 288 }
+    goal: { count: 7, open: false }
+    proof: [290, 78]
+  - id: 270210
+    selection: { kind: dhikr, dhikr_id: 72 }
+    goal: null
+    proof: [79]
+  - id: 270211
+    selection: { kind: dhikr, dhikr_id: 73 }
+    goal: null
+    proof: [342]
+  - id: 270212
+    selection: { kind: dhikr, dhikr_id: 74 }
+    goal: { count: 3, open: false }
+    proof: [80, 81, 82]
+  - id: 270214
+    selection: { kind: dhikr, dhikr_id: 76 }
+    goal: null
+    proof: []
+  - id: 270215
+    selection: { kind: dhikr, dhikr_id: 258 }
+    goal: null
+    proof: [84]
+  - id: 270217
+    selection: { kind: dhikr, dhikr_id: 78 }
+    goal: { count: 100, open: false }
+    proof: []
+  - id: 270218
+    selection: { kind: dhikr, dhikr_id: 240 }
+    goal: { count: 10, open: false }
+    proof: [293, 344, 294]
+  - id: 270223
+    selection: { kind: dhikr, dhikr_id: 83 }
+    goal: { count: 3, open: false }
+    proof: [345, 316, 88]
+  - id: 270224
+    selection: { kind: dhikr, dhikr_id: 84 }
+    goal: { count: 10, open: false }
+    proof: []

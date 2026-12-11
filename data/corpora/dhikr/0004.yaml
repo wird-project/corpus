@@ -1,0 +1,15 @@
+id: 4
+text: "الحمدُ للهِ الّذي كَساني هذا (الثّوب) وَرَزَقَنيه مِنْ غَـيـْرِ حَولٍ مِنّي وَلا قـوّة"
+hadith: [5]
+citations: []
+translations:
+  en:
+    text: "Praise is to Allah Who has clothed me with this (garment) and provided it for me, though I was powerless myself and incapable"
+    transliteration: "Alḥamdu lillāhil-ladhī kasānī hādhā (aththawba) wa razaqanīhi min ghayri hawlim-minnī wa lā quwwah."
+    citations:
+      - "Al-Bukhari"
+      - "Muslim"
+      - "Ibn Majah"
+      - "At-Tirmidhi."
+      - "See also 'Irwa'ul-Ghalil 7/47"
+    checked: { text: "6b357185", transliteration: "6b357185" }

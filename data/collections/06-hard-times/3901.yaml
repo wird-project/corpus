@@ -1,0 +1,12 @@
+id: 3901
+book_item: 39
+name: "ما يقول من خاف قوماً"
+translations:
+  en:
+    name: "When being afraid of a group of people"
+    checked: { name: "a1b5fcd5" }
+practices:
+  - id: 390101
+    selection: { kind: dhikr, dhikr_id: 112 }
+    goal: null
+    proof: [113]

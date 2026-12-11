@@ -1,0 +1,13 @@
+id: 253
+text: "اللّهُـمَّ بِكَ أَصْـبَحْنا وَبِكَ أَمْسَـينا وَبِكَ نَحْـيا وَبِكَ نَمـوتُ وَإِلَـيْكَ النِّـشور"
+note: "أذكار الصباح والمساء"
+citations:
+  - "انظر: صحيح الترمذي ٣/ ١٤٢"
+translations:
+  en:
+    text: "O Allah, by You we enter the morning and by You we enter the evening, by You we live and by You we die, and to You is the Final Return."
+    transliteration: "Allāhumma bika aṣbaḥnā, wa bika amsaynā, wa bika naḥyā, wa bika namūt, wa ilaykan-nushūr"
+    note: "In the morning and evening"
+    citations:
+      - "Sahih At-Tirmidhi 3/142.'"
+    checked: { text: "0987ce49", transliteration: "0987ce49", note: "cc817823", citation.0: "7669721b" }

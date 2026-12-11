@@ -1,0 +1,14 @@
+id: 58
+text: "اللّهُـمَّ إِنِّـي أَسْأَلُـكَ بِأَنَّ لَكَ الْحَـمْدُ لا إِلـهَ إِلاّ أَنْـتَ وَحْـدَكَ لا شَـريكَ لَـكَ المَنّـانُ يا بَديـعَ السَّمواتِ وَالأَرْضِ يا ذا الجَلالِ وَالإِكْـرام يا حَـيُّ يا قَـيّومُ إِنِّـي أَسْأَلُـكَ الجَـنَّةَ وَأَعـوذُ بِـكَ مِنَ الـنّار"
+hadith: [338, 339, 340]
+citations:
+  - "النسائي، برقم ١٢٩٩"
+  - "صحيح ابن ماجه، ٢/ ٣٢٩"
+translations:
+  en:
+    text: "O Allah, I ask You, as You are the Owner of praise, there is none worthy of worship but You alone, You have no partner. You are the Giver of all good. O Creator of the heavens and the earth, Owner of majesty and honor. O Living and Everlasting One, I ask you for Paradise, and I seek refuge in You from the fire."
+    transliteration: "Allāhumma innī as'aluka bi'anna laka ‘l-ḥamd, lā ilāha illā ant, waḥdaka lā sharīka lak, al-Mannān, yā Badī`as-samāwāti wa ‘l-arḍ yā dha ‘l-Jalāli wa ‘l-'Ikrām, yā ḥayyu yā Qayyūm, innī as'aluka ‘l-jannah, wa a`ūdhu bika minan-nār."
+    citations:
+      - "An-Nasa'i"
+      - "See also Al-Albani, Sahih Ibn Majah 2/329"
+    checked: { text: "a4554d22", transliteration: "a4554d22", citation.0: "5704c6f3", citation.1: "a1940769" }

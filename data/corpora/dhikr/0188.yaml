@@ -1,0 +1,12 @@
+id: 188
+text: "زَوَّدَكَ اللَّهُ التقْوى، وَغَفَـرَذَنْـبَكَ، وَيَسَّـرَ لَكَ الخَـيْرَ حَيْـثُما كُنْـت"
+hadith: [182]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٥٥"
+translations:
+  en:
+    text: "May Allah give you piety as your provision, forgive your sins, and make goodness easy for you wherever you are."
+    transliteration: "Zawwadaka ‘llāhut-taqwā, wa ghafara dhanbak, wa yassara laka ‘l-khayra ḥaythu mā kunt."
+    citations:
+      - "See Al-Albani, Sahih At-Tirmidhi, 3/155"
+    checked: { text: "4ad7ec3e", transliteration: "4ad7ec3e", citation.0: "da3ea902" }

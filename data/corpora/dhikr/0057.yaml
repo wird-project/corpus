@@ -1,0 +1,12 @@
+id: 57
+text: "اللّهُـمَّ إِنِّـي أَسْأَلُـكَ يا اللهُ بِأَنَّـكَ الواحِـدُ الأَحَـد الصَّـمَدُ الَّـذي لَـمْ يَلِـدْ وَلَمْ يولَدْ، وَلَمْ يَكـنْ لَهُ كُـفُواً أَحَـد ، أَنْ تَغْـفِرْ لي ذُنـوبي إِنَّـكَ أَنْـتَ الغَفـورُ الرَّحِّـيم"
+hadith: [59, 283]
+citations:
+  - "الألباني في صحيح النسائي، ١/ ٢٨٠"
+translations:
+  en:
+    text: "O Allah, I ask You. O Allah, You are the One, the Only, Self-Sufficient Master, Who was not begotten and begets not, and none is equal to Him. Forgive me my sins, surely you are Forgiving, Merciful."
+    transliteration: "Allāhumma innī as'aluka yā Allāh bi'annaka ‘l-Wāḥidu ‘l-Aḥaduṣ-ṣamad, alladhī lam yalid wa lam yūlad, wa lam yakun lahu kufuwan aḥad, an taghfir lī dhunūbī, innaka anta ‘l-Ghafūrur-Raḥīm."
+    citations:
+      - "See also Al-Albani, Sahih An-Nasa'i 1/280 and Sifat Salatun-Nabi, pg. 204"
+    checked: { text: "7636e3bf", transliteration: "7636e3bf", citation.0: "738e77e2" }

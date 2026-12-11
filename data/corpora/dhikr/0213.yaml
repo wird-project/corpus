@@ -1,0 +1,13 @@
+id: 213
+text: "كَانَ النَّبيُّ صلى الله عليه وسلم إِذَا أَتَاهُ أَمْرٌ يَسُرُّهُ أَوْ يُسَرُّ بِهِ خَرَّ سَاجِداً شُكْراً لِلَّهِ تَبَارَكَ وَتَعَالَى"
+hadith: [209, 210, 350]
+citations:
+  - "انظر صحيح ابن ماجه، ١/ ٢٣٣"
+  - "إرواء الغليل، ٢/ ٢٢٦"
+translations:
+  en:
+    text: "The Prophet (ﷺ), upon receiving news which pleased him or which caused pleasure, would prostrate in gratitude to Allah blessed and exalted."
+    citations:
+      - "See also Al-Albani, Sahih Ibn Majah 1/233,"
+      - "and 'Irwa'ul-Ghalil 2/226"
+    checked: { text: "dbca2a76", citation.0: "2e05240a", citation.1: "706de07c" }

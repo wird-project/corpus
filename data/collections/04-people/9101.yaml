@@ -1,0 +1,12 @@
+id: 9101
+book_item: 91
+name: "الدعاء لمن أقرض عند القضاء"
+translations:
+  en:
+    name: "To the debtor when his debt is settled"
+    checked: { name: "e935b435" }
+practices:
+  - id: 910101
+    selection: { kind: dhikr, dhikr_id: 179 }
+    goal: null
+    proof: [303, 176]

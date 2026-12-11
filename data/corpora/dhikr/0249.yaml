@@ -1,0 +1,8 @@
+id: 249
+text: "والحَمْـدُ لله"
+hadith: [251]
+translations:
+  en:
+    text: "and praise is to Allah"
+    transliteration: "walḥamdu lillāh"
+    checked: { text: "ff625960", transliteration: "ff625960" }

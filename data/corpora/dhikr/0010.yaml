@@ -1,0 +1,11 @@
+id: 10
+text: "غُفْـرانَك"
+hadith: [12, 330, 13, 279]
+citations: []
+translations:
+  en:
+    text: "I seek Your forgiveness."
+    transliteration: "Ghufrānaka"
+    citations:
+      - "Also see the checking of Ibn Al-Qayyim's Zadul-Ma'ad, 2/387"
+    checked: { text: "eb4d67c5", transliteration: "eb4d67c5" }

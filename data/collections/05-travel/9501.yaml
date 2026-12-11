@@ -1,0 +1,28 @@
+id: 9501
+book_item: 95
+name: "دعاء ركوب الدابة أو ما يقوم مقامها"
+translations:
+  en:
+    name: "When mounting an animal or any means of transport"
+    checked: { name: "33eaf425" }
+practices:
+  - id: 950101
+    selection: { kind: dhikr, dhikr_id: 265 }
+    goal: null
+    proof: [177, 266]
+  - id: 950102
+    selection: { kind: dhikr, dhikr_id: 291 }
+    goal: null
+    proof: [177, 266]
+  - id: 950103
+    selection: { kind: dhikr, dhikr_id: 266 }
+    goal: { count: 3, open: false }
+    proof: [177, 266]
+  - id: 950104
+    selection: { kind: dhikr, dhikr_id: 267 }
+    goal: { count: 3, open: false }
+    proof: [177, 266]
+  - id: 950105
+    selection: { kind: dhikr, dhikr_id: 268 }
+    goal: null
+    proof: [177, 266]

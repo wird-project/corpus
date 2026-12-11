@@ -1,0 +1,14 @@
+id: 220
+text: "وَقَالَ صلى الله عليه وسلم: أَقْرَبُ مَا يَكُونُ الرَّبُّ مِنَ الْعَبْدِ فِي جَوْفِ اللَّيْلِ الآخِرِ فَإِنِ اسْتَطَعْتَ أَنْ تَكُونَ مِمَّنْ يَذْكُرُ اللَّهَ فِي تِلْكَ السَّاعَةِ فَكُنْ"
+hadith: [215, 270]
+citations:
+  - "الحاكم، ١/ ٣٠٩"
+  - "انظر: صحيح الترمذي، ٣/ ١٨٣، وجامع الأصول بتحقيق الأرناؤوط، ٤/ ١٤٤"
+translations:
+  en:
+    text: "Allah's Messenger (ﷺ) said: \"The closest that the Lord comes to the slave is in the last portion of the night. So, if you are able to be among those who remember Allah in this hour, then be among them.\""
+    transliteration: "--"
+    citations:
+      - "Al-Hakim."
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/183, and Jdmi'ul-'Usool with Al-Arna'ut's checking 4/144"
+    checked: { text: "fd5a87df", transliteration: "fd5a87df", citation.0: "ff6d4c84", citation.1: "bd466e90" }

@@ -1,0 +1,12 @@
+id: 8501
+book_item: 85
+name: "كفارة المجلس"
+translations:
+  en:
+    name: "For the expiation of sins, said at the conclusion of a sitting or gathering"
+    checked: { name: "554d9dd5" }
+practices:
+  - id: 850101
+    selection: { kind: dhikr, dhikr_id: 174 }
+    goal: null
+    proof: [171, 172, 328, 325]

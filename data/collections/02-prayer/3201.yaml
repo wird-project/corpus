@@ -1,0 +1,25 @@
+id: 3201
+book_item: 32
+name: "دعاء قنوت الوتر"
+translations:
+  en:
+    name: "Qunoot Al-Witr"
+    checked: { name: "e34e0be6" }
+schedule:
+  resets: daily
+  daily:
+    from: isha
+    to: fajr
+practices:
+  - id: 320101
+    selection: { kind: dhikr, dhikr_id: 98 }
+    goal: null
+    proof: [97, 98, 99, 100]
+  - id: 320102
+    selection: { kind: dhikr, dhikr_id: 99 }
+    goal: null
+    proof: [101, 102, 256]
+  - id: 320103
+    selection: { kind: dhikr, dhikr_id: 100 }
+    goal: null
+    proof: []

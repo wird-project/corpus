@@ -1,0 +1,16 @@
+id: 12401
+book_item: 124
+name: "ما يفعل ويقول من أحس وجعاً في جسده"
+translations:
+  en:
+    name: "When feeling some pain in the body"
+    checked: { name: "60323ab5" }
+practices:
+  - id: 1240101
+    selection: { kind: dhikr, dhikr_id: 284 }
+    goal: { count: 3, open: false }
+    proof: [211]
+  - id: 1240102
+    selection: { kind: dhikr, dhikr_id: 285 }
+    goal: { count: 7, open: false }
+    proof: [211]

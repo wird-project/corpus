@@ -1,0 +1,13 @@
+id: 117
+text: "أَعُوذُ بِاللَّهِ مِنَ الشَّيطَانِ الرَّجِيمِ، وَاتْفُلْ عَلَى يَسَارِكَ (ثلاثاً)"
+note: "دعاء الوسوسة في الصلاة والقراءة"
+citations:
+  - "مسلم، ٤/ ١٧٢٩"
+translations:
+  en:
+    text: "(Say:) I seek refuge in Allah from Satan the outcast (then blow with a little spittle to your left). (Do this three times reciting in Arabic.)"
+    transliteration: "A`ūdhu billāhi minash-shayṭānir-rajīm."
+    note: "For one afflicted by whisperings in prayer or recitation"
+    citations:
+      - "Muslim 4/1729"
+    checked: { text: "8f801ac6", transliteration: "8f801ac6", note: "c54e1882", citation.0: "fabbea33" }

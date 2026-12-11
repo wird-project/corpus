@@ -1,0 +1,20 @@
+id: 6301
+book_item: 63
+name: "من أدعية الاستسقاء"
+translations:
+  en:
+    name: "For rain"
+    checked: { name: "362aeba0" }
+practices:
+  - id: 630101
+    selection: { kind: dhikr, dhikr_id: 147 }
+    goal: null
+    proof: [138]
+  - id: 630102
+    selection: { kind: dhikr, dhikr_id: 148 }
+    goal: null
+    proof: [139, 140]
+  - id: 630103
+    selection: { kind: dhikr, dhikr_id: 149 }
+    goal: null
+    proof: [141]

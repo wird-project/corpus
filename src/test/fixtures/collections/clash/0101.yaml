@@ -1,0 +1,7 @@
+id: 101
+name: "برنامج متصادم"
+practices:
+  - id: 10101
+    selection: { kind: dhikr, dhikr_id: 1 }
+    goal: null
+    proof: []

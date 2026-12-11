@@ -1,0 +1,19 @@
+id: 280
+text: "سبحان الملك القدوس"
+note: "الذكر عقب السلام من الوتر"
+citations:
+  - "رواه النسائي، ٣/ ٢٤٤، برقم ١٧٣٤"
+  - "الدارقطني، ٢/ ٣١، وغيرهما"
+  - "ما بين المعقوفين زيادة للدارقطني ٢/ ٣١، برقم ٢، وإسناده صحيح"
+  - "انظر: زاد المعاد بتحقيق شعيب الأرناؤوط وعبد القادر الأرناؤوط، ١/ ٣٣٧"
+translations:
+  en:
+    text: "Glory is to the King, the Holy."
+    transliteration: "Subḥāna ‘l-Maliki ‘l-Quddūs."
+    note: "Immediately after salam of the witr prayer"
+    citations:
+      - "An-Nasa'i 3/244"
+      - "Ad-Daraqutni and others."
+      - "The final addition is from Ad-Daraqutni's version 2/ 31 and its chain of narration is authentic."
+      - "See the checking of Zadul-Ma'ad by Shu'aib Al-Arna'ut and 'Abdul-Qadir Al-Arna'ut 1/337"
+    checked: { text: "de403794", transliteration: "de403794", note: "feed2bf9", citation.0: "2d9613c1", citation.1: "9e57dc92", citation.2: "e8e4a693", citation.3: "d813b2f2" }

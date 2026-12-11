@@ -1,0 +1,20 @@
+id: 9
+colour: ink
+name: "المرض والجنائز"
+author: "القحطاني"
+translations:
+  en:
+    name: "Illness & Death"
+    author: "al-Qaḥṭānī"
+programs:
+  - 4901
+  - 5101
+  - 5201
+  - 5401
+  - 5501
+  - 5601
+  - 5701
+  - 5801
+  - 5901
+  - 6001
+  - 12401

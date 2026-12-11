@@ -1,0 +1,12 @@
+id: 20
+text: "وَأَنا أَشْـهَدُ أَنْ لا إِلـهَ إِلاّ اللهُ وَحْـدَهُ لا شَـريكَ لَـه ، وَأَنَّ محَمّـداً عَبْـدُهُ وَرَسـولُه، رَضيـتُ بِاللهِ رَبَّاً ، وَبِمُحَمَّـدٍ رَسـولاً وَبِالإِسْلامِ دينَـاً"
+hadith: [21]
+citations:
+  - "ابن خزيمة، ١/ ٢٢٠"
+translations:
+  en:
+    text: "I bear witness that none has the right to be worshipped but Allah alone, Who has no partner, and that Muhammad is His slave and His Messenger. I am pleased with Allah as my Lord, with Muhammad as my Messenger and with Islam as my religion. [To be recited in Arabic after the mu'adh-dhin's tashahhud or the words of affirmation of Faith]"
+    transliteration: "Wa 'anā 'ash-hadu 'an lā 'ilāha 'illallāhu waḥdahu lā sharīka lahu wa 'anna Muḥammadan 'abduhu wa rasūluhu, raḍītu billāhi rabban, wa bi Muḥammadin rasūlan wa bi 'l-islāmi dīnan."
+    citations:
+      - "Ibn Khuzaymah 1/220"
+    checked: { text: "405c7edd", transliteration: "405c7edd", citation.0: "7f2a3a98" }

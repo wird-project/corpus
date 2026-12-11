@@ -1,0 +1,12 @@
+id: 12001
+book_item: 120
+name: "الذكر عند المشعر الحرام"
+translations:
+  en:
+    name: "Remembrance at Muzdalifa"
+    checked: { name: "7a03ed4d" }
+practices:
+  - id: 1200101
+    selection: { kind: dhikr, dhikr_id: 209 }
+    goal: null
+    proof: [206]

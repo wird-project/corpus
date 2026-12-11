@@ -1,0 +1,12 @@
+id: 115
+text: "اللّهُـمَّ اكْفِـني بِحَلالِـكَ عَنْ حَـرامِـك، وَأَغْنِـني بِفَضْـلِكَ عَمَّـنْ سِـواك"
+hadith: [115]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٨٠"
+translations:
+  en:
+    text: "O Allah, suffice me with what You have allowed instead of what You have forbidden, and make me independent of all others besides You."
+    transliteration: "Allāhummak-finī biḥalālika `an ḥarāmik, wa 'aghninī bi faḍlika `amman siwāk."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 3/180"
+    checked: { text: "595dd912", transliteration: "595dd912", citation.0: "c12ba58c" }

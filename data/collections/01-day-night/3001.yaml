@@ -1,0 +1,17 @@
+id: 3001
+book_item: 30
+name: "دعاء القلق والفزع في النوم ومن بلي بالوحشة"
+translations:
+  en:
+    name: "Upon experiencing unrest, fear, apprehensiveness during sleep"
+    checked: { name: "949dd5a9" }
+schedule:
+  resets: daily
+  daily:
+    from: isha
+    to: fajr
+practices:
+  - id: 300101
+    selection: { kind: dhikr, dhikr_id: 95 }
+    goal: null
+    proof: [96]

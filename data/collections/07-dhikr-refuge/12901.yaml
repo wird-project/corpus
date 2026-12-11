@@ -1,0 +1,28 @@
+id: 12901
+book_item: 129
+name: "الاستغفار والتوبة"
+translations:
+  en:
+    name: "Seeking forgiveness and repentance"
+    checked: { name: "95316a17" }
+practices:
+  - id: 1290101
+    selection: { kind: dhikr, dhikr_id: 244 }
+    goal: null
+    proof: [213]
+  - id: 1290102
+    selection: { kind: dhikr, dhikr_id: 242 }
+    goal: null
+    proof: [237, 238]
+  - id: 1290103
+    selection: { kind: dhikr, dhikr_id: 220 }
+    goal: null
+    proof: [215, 270]
+  - id: 1290104
+    selection: { kind: dhikr, dhikr_id: 221 }
+    goal: null
+    proof: [216]
+  - id: 1290105
+    selection: { kind: dhikr, dhikr_id: 244 }
+    goal: { count: 100, open: false }
+    proof: [217]

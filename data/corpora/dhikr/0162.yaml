@@ -1,0 +1,14 @@
+id: 162
+text: "أَفْطَـرَ عِنْدَكُم الصّـائِمونَ وَأَكَلَ طَعامَـكُمُ الأبْـرار، وَصَلَّـتْ عَلَـيْكُمُ الملائِكَـة"
+hadith: [156, 157]
+citations:
+  - "النسائي في عمل اليوم والليلة، برقم ٢٩٦ - ٢٩٨"
+  - "صححه الألباني في صحيح أبي داود، ٢/ ٧٣٠"
+translations:
+  en:
+    text: "With you, those who are fasting have broken their fast, you have fed those who are righteous, and the angels recite their prayers upon you."
+    transliteration: "Afṭara `indakumuṣ-ṣā'imūn, wa akala ṭa`āmakumu ‘l-'abrār, wa ṣallat `alaykumu ‘l-malā'ikah."
+    citations:
+      - "An-Nasa'i, 'Amalul-Yawm wal-Laylah 296-8."
+      - "Al-Albani graded it authentic in Sahih Abu Dawud 2/730"
+    checked: { text: "c622d40d", transliteration: "c622d40d", citation.0: "f7504935", citation.1: "c8f11ca1" }

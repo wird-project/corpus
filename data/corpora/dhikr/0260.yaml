@@ -1,0 +1,12 @@
+id: 260
+text: "وَالْحَمْدُ لِلَّهِ"
+hadith: [255]
+citations:
+  - "مسلم، ٤/ ٢٠٩١"
+translations:
+  en:
+    text: "Praise is to Allah"
+    transliteration: "Wa ‘l-ḥamdu lillāh"
+    citations:
+      - "Muslim 4/2091"
+    checked: { text: "17f8b2a2", transliteration: "17f8b2a2", citation.0: "1c429872" }

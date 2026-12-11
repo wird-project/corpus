@@ -1,0 +1,12 @@
+id: 4201
+book_item: 42
+name: "دعاء الوسوسة في الصلاة والقراءة"
+translations:
+  en:
+    name: "For one afflicted by whisperings in prayer or recitation"
+    checked: { name: "c54e1882" }
+practices:
+  - id: 420101
+    selection: { kind: dhikr, dhikr_id: 117 }
+    goal: { count: 3, open: false }
+    proof: []

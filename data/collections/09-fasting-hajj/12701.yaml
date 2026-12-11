@@ -1,0 +1,12 @@
+id: 12701
+book_item: 127
+name: "ما يقول عند الذبح أو النحر"
+translations:
+  en:
+    name: "When slaughtering or offering a sacrifice"
+    checked: { name: "19c1fa73" }
+practices:
+  - id: 1270101
+    selection: { kind: dhikr, dhikr_id: 216 }
+    goal: null
+    proof: [269]

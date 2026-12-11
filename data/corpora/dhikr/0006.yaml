@@ -1,0 +1,12 @@
+id: 6
+text: "تُبْـلي وَيُـخْلِفُ اللهُ تَعَالى"
+hadith: [6]
+citations:
+  - "انظر: صحيح أبي داود ٢/ ٧٦٠"
+translations:
+  en:
+    text: "May Allah replace it when it is worn out."
+    transliteration: "Tublī wa yukhliful-lāhu ta`ālā."
+    citations:
+      - "See also Al-Albani Sahih Abu Dawud 2/760"
+    checked: { text: "8f073878", transliteration: "8f073878", citation.0: "abb58d1a" }

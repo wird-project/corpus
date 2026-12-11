@@ -1,0 +1,12 @@
+id: 7701
+book_item: 77
+name: "دعاء العطاس"
+translations:
+  en:
+    name: "Upon sneezing"
+    checked: { name: "c5e9dd0c" }
+practices:
+  - id: 770101
+    selection: { kind: dhikr, dhikr_id: 166 }
+    goal: null
+    proof: [162]

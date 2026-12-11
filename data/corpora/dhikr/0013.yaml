@@ -1,0 +1,12 @@
+id: 13
+text: "اللّهُـمَّ اجْعَلنـي مِنَ التَّـوّابينَ وَاجْعَـلْني مِنَ المتَطَهّـرين."
+hadith: [15]
+citations:
+  - "انظر: صحيح الترمذي، ١/ ١٨"
+translations:
+  en:
+    text: "O Allah, make me among those who turn to You in repentance, and make me among those who are purified."
+    transliteration: "Allāhummaj`alnī minat-tawwābīna waj`alnī minal-mutaṭahhirīn."
+    citations:
+      - "See also Al-Albani, Sahih At- Tirmidhi 1/18"
+    checked: { text: "ae47a937", transliteration: "ae47a937", citation.0: "5a45d925" }

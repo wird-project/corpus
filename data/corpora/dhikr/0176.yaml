@@ -1,0 +1,14 @@
+id: 176
+text: "جَزاكَ اللهُ خَـيْراً"
+hadith: [173]
+citations:
+  - "صحيح الترمذي، ٢/ ٢٠٠"
+  - "صحيح الجامع، ٦٢٤٤"
+translations:
+  en:
+    text: "May Allah reward you with good."
+    transliteration: "Jazākallāhu khayra."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi 2/200"
+      - "Sahihul-Jami' (no. 6244)"
+    checked: { text: "64c35438", transliteration: "64c35438", citation.0: "265d2268", citation.1: "754a97a9" }

@@ -1,0 +1,14 @@
+id: 107
+text: "اللّهُـمَّ إِنا نَجْـعَلُكَ في نُحـورِهِـم، وَنَعـوذُ بِكَ مِنْ شُرورِهـمْ"
+hadith: [108]
+citations:
+  - "صححه الحاكم"
+  - "وافقه الذهبي، ٢/ ١٤٢"
+translations:
+  en:
+    text: "O Allah, we ask You to restrain them by their necks, and we seek refuge in You from their evil."
+    transliteration: "Allāhumma innā naj`aluka fī nuḥūrihim wa na`ūdhu bika min shurūrihim."
+    citations:
+      - "Al-Hakim graded it authentic"
+      - "Ath-Thahabi agreed 2/142"
+    checked: { text: "545a9ed8", transliteration: "545a9ed8", citation.0: "1e83d528", citation.1: "046deb7e" }

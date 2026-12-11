@@ -1,0 +1,8 @@
+id: 171
+text: "أَعـوذُ بِاللهِ مِنَ الشَّيْـطانِ الرَّجيـم"
+hadith: [169, 276]
+translations:
+  en:
+    text: "I seek refuge in Allah from Satan the outcast."
+    transliteration: "A`ūdhu billāhi minash-Shayṭānir-rajīm."
+    checked: { text: "64a5b85d", transliteration: "64a5b85d" }

@@ -1,0 +1,14 @@
+id: 65
+text: "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نافِعاً وَرِزْقاً طَيِّباً وَعَمَلاً مُتَقَبَّلاً (بَعْدَ السّلامِ مِنْ صَلاَةِ الفَجْرِ)"
+hadith: [68]
+citations:
+  - "انظر: صحيح ابن ماجه، ١/ ١٥٢"
+  - "مجمع الزوائد ١٠/ ١١١"
+translations:
+  en:
+    text: "[to be said after giving salam for the Fajr prayer.] \"O Allah, I ask You for knowledge which is beneficial, and sustenance which is good, and deeds which are acceptable.\""
+    transliteration: "Allāhumma innī as'aluka `ilman nāfi`an, wa rizqan ṭayyiban, wa `amalam-mutaqabbala."
+    citations:
+      - "See Sahih Ibn Majah 1/152"
+      - "Majma' Az-Zawa'id 10/111"
+    checked: { text: "cc2274e1", transliteration: "cc2274e1", citation.0: "37fb9ec0", citation.1: "0262cf94" }

@@ -1,0 +1,20 @@
+id: 99
+text: "اللّهُـمَّ إِنِّـي أَعـوذُ بِرِضـاكَ مِنْ سَخَطِـك، وَبِمُعـافاتِـكَ مِنْ عُقوبَـتِك، وَأَعـوذُ بِكَ مِنْـك، لا أُحْصـي ثَنـاءً عَلَـيْك، أَنْـتَ كَمـا أَثْنَـيْتَ عَلـى نَفْسـِك"
+hadith: [101, 102, 256]
+citations:
+  - "النسائي، برقم ١٧٤٦"
+  - "أحمد، برقم ٧٥١"
+  - "انظر: صحيح الترمذي، ٣/ ١٨٠"
+  - "صحيح ابن ماجه، ١/ ١٩٤"
+  - "والإرواء، ٢/ ١٧٥"
+translations:
+  en:
+    text: "O Allah, I seek refuge with Your Pleasure from Your anger. I seek refuge in Your forgiveness from Your punishment. I seek refuge in You from You. I cannot count Your praises, You are as You have praised Yourself."
+    transliteration: "Allāhumma innī a`ūdhu biriḍāka min sakhaṭik, wa bimu`āfātika min `uqūbatik, wa a`ūdhu bika mink, lā uḥṣī thanā'an `alayk, Anta kamā athnayta `alā nafsik."
+    citations:
+      - "An-Nasa'i"
+      - "Ahmad"
+      - "See Al-Albani, Sahih At-Tirmidhi 3/180"
+      - "Sahih Ibn Majah 1/194,"
+      - "and 'Irwa'ul-Ghalil. 2/ 175"
+    checked: { text: "94cc2594", transliteration: "94cc2594", citation.0: "0845621f", citation.1: "13005328", citation.2: "c12ba58c", citation.3: "ed21993e", citation.4: "8745e377" }

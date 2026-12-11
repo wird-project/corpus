@@ -1,0 +1,18 @@
+id: 277
+text: "يَنْفُثُ عَنْ يَسَارِهِ"
+note: "ما يفعل من رأى الرؤيا أو الحلم"
+citations:
+  - "مسلم، ٤/ ١٧٧٢، برقم ٢٢٦١"
+  - "مسلم، ٤/ ١٧٧٢، ١٧٧٣، برقم ٢٢٦١، ورقم ٢٢٦٢"
+  - "مسلم، ٤/ ١٧٧٢، برقم ٢٢٦١، ورقم ٢٢٦٣"
+  - "مسلم، ٤/ ١٧٧٣، برقم ٢٢٦١"
+translations:
+  en:
+    text: "Spit to your left"
+    note: "Upon seeing a good dream or a bad dream"
+    citations:
+      - "Muslim 4/1 772. 2"
+      - "Muslim 4/1 772, 3. 3"
+      - "Muslim 4/1772. 4"
+      - "Muslim 4/1773"
+    checked: { text: "d9052948", note: "1439e381", citation.0: "1806f743", citation.1: "eddeab46", citation.2: "0366291b", citation.3: "7da9668d" }

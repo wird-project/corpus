@@ -1,0 +1,84 @@
+id: 2801
+name: "أذكار النوم"
+translations:
+  en:
+    name: "Before Sleep"
+    checked: { name: "7d5b6952" }
+schedule:
+  resets: daily
+  daily:
+    from: isha
+    to: fajr
+practices:
+  - id: 280117
+    selection: { kind: quran_surah, surah_id: 112 }
+    goal: { count: 3, open: false }
+    proof: [253]
+  - id: 280118
+    selection: { kind: quran_surah, surah_id: 113 }
+    goal: { count: 3, open: false }
+    proof: [253]
+  - id: 280119
+    selection: { kind: quran_surah, surah_id: 114 }
+    goal: { count: 3, open: false }
+    proof: [253]
+  - id: 280102
+    selection: { kind: quran_ayah, ref: "2:255" }
+    goal: null
+    proof: [241]
+  - id: 280103
+    selection: { kind: quran_ayah_range, ref: "2:285-286" }
+    goal: null
+    proof: [242, 254]
+  - id: 280104
+    selection: { kind: dhikr, dhikr_id: 85 }
+    goal: null
+    proof: [89, 90]
+  - id: 280105
+    selection: { kind: dhikr, dhikr_id: 86 }
+    goal: null
+    proof: [91, 296]
+  - id: 280106
+    selection: { kind: dhikr, dhikr_id: 87 }
+    goal: null
+    proof: [92]
+  - id: 280107
+    selection: { kind: dhikr, dhikr_id: 88 }
+    goal: null
+    proof: [2]
+  - id: 280108
+    selection: { kind: dhikr, dhikr_id: 259 }
+    goal: { count: 33, open: false }
+    proof: [255]
+  - id: 280109
+    selection: { kind: dhikr, dhikr_id: 260 }
+    goal: { count: 33, open: false }
+    proof: [255]
+  - id: 280110
+    selection: { kind: dhikr, dhikr_id: 261 }
+    goal: { count: 34, open: false }
+    proof: [255]
+  - id: 280111
+    selection: { kind: dhikr, dhikr_id: 90 }
+    goal: null
+    proof: [93]
+  - id: 280112
+    selection: { kind: dhikr, dhikr_id: 91 }
+    goal: null
+    proof: [94]
+  - id: 280113
+    selection: { kind: dhikr, dhikr_id: 92 }
+    goal: null
+    proof: []
+  - id: 280114
+    selection: { kind: quran_surah, surah_id: 32 }
+    goal: null
+    proof: [346, 297]
+  - id: 280115
+    selection: { kind: quran_surah, surah_id: 67 }
+    goal: null
+    proof: [346, 297]
+  - id: 280116
+    selection: { kind: dhikr, dhikr_id: 93 }
+    goal: null
+    proof: [95]

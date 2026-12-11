@@ -1,0 +1,12 @@
+id: 601
+book_item: 6
+name: "دعاء دخول الخلاء"
+translations:
+  en:
+    name: "Before entering the bathroom"
+    checked: { name: "327d0d6f" }
+practices:
+  - id: 60101
+    selection: { kind: dhikr, dhikr_id: 9 }
+    goal: null
+    proof: [10, 11]

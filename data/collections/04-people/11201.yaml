@@ -1,0 +1,12 @@
+id: 11201
+book_item: 112
+name: "الدعاء لمن سببته"
+translations:
+  en:
+    name: "For one you have insulted"
+    checked: { name: "ad890f31" }
+practices:
+  - id: 1120101
+    selection: { kind: dhikr, dhikr_id: 203 }
+    goal: null
+    proof: [199, 200]

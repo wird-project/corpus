@@ -1,0 +1,12 @@
+id: 268
+text: "سُـبْحانَكَ اللّهُـمَّ إِنّي ظَلَـمْتُ نَفْسي فَاغْـفِرْ لي، فَإِنَّهُ لا يَغْفِـرُ الذُّنوبَ إِلاّ أَنْـت"
+hadith: [177, 266]
+citations:
+  - "انظر: صحيح الترمذي، ٣/ ١٥٦"
+translations:
+  en:
+    text: "Glory is to You. O Allah, I have wronged my own soul. Forgive me, for surely none forgives sins but You."
+    transliteration: "Subḥānaka ‘llāhumma innī ẓalamtu nafsī, faghfir lī, fa innahu lā yaghfirudh-dhunūba illā ant."
+    citations:
+      - "See also Al-Albani, Sahih At-Tirmidhi3/156"
+    checked: { text: "44c23769", transliteration: "44c23769", citation.0: "ad052d52" }

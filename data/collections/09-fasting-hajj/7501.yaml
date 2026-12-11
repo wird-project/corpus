@@ -1,0 +1,12 @@
+id: 7501
+book_item: 75
+name: "ما يقول الصائم إذا سابه أحد"
+translations:
+  en:
+    name: "When insulted while fasting"
+    checked: { name: "51554576" }
+practices:
+  - id: 750101
+    selection: { kind: dhikr, dhikr_id: 164 }
+    goal: null
+    proof: [159, 160]

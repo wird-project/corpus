@@ -1,0 +1,16 @@
+id: 2101
+book_item: 21
+name: "دعاء سجود التلاوة"
+translations:
+  en:
+    name: "When prostrating due to recitation of the Quran"
+    checked: { name: "173496ab" }
+practices:
+  - id: 210101
+    selection: { kind: dhikr, dhikr_id: 262 }
+    goal: null
+    proof: [45, 314]
+  - id: 210102
+    selection: { kind: dhikr, dhikr_id: 45 }
+    goal: null
+    proof: [46]

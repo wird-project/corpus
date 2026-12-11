@@ -1,0 +1,17 @@
+id: 239
+text: "أَصْـبَحْنا[أَمْسَـينا] علـى فِطْـرَةِ الإسْلام، وَعَلـى كَلِـمَةِ الإخْـلاص، وَعلـى دينِ نَبِـيِّنا مُحَـمَّدٍ وَعَلـى مِلَّـةِ أبينـا إِبْـراهيـمَ حَنيـفاً مُسْلِـماً وَمـا كـانَ مِنَ المُشـرِكيـن"
+note: "أذكار الصباح والمساء"
+citations:
+  - "أحمد، ٣/ ٤٠٦، و٤٠٧، برقم ١٥٣٦٠، ورقم ١٥٥٦٣"
+  - "ابن السني في عمل اليوم والليلة، برقم ٣٤"
+  - "انظر: صحيح الجامع، ٤/ ٢٠٩"
+translations:
+  en:
+    text: "We have entered a new day upon the natural religion of Islam, the word of sincere devotion, the religion of our Prophet (ﷺ) Muhammad (peace and blessings of Allah be upon him), and the faith of our father Ibrahim. He was upright (in worshipping Allah), and a Muslim. He was not of those who worship others besides Allah."
+    transliteration: "Aṣbahnā `alā fiṭrati ‘l-Islām, wa `alā kalimati ‘l-ikhlās, wa `alā dīni nabiyyinā Muḥammadin (ṣallallāhu `alayhi wa sallam), wa `alā millati abīnā Ibrāhīm, ḥanīfan Musliman wa mā kāna mina ‘l-mushrikīn."
+    note: "In the morning and evening"
+    citations:
+      - "Ahmad 3/406-7, 5/123"
+      - "An-Nasa'i, 'Amalul- Yawm wal-Laylah (no. 34)"
+      - "At-Tirmidhi 4/209"
+    checked: { text: "127ad0d1", transliteration: "127ad0d1", note: "cc817823", citation.0: "54d8ee8d", citation.1: "68281c6a", citation.2: "6c4b3882" }

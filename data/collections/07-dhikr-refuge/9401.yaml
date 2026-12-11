@@ -1,0 +1,12 @@
+id: 9401
+book_item: 94
+name: "دعاء كراهية الطيرة"
+translations:
+  en:
+    name: "The scorn of ascribing things to evil omens"
+    checked: { name: "9624d8e8" }
+practices:
+  - id: 940101
+    selection: { kind: dhikr, dhikr_id: 182 }
+    goal: null
+    proof: [317, 304]

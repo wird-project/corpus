@@ -1,0 +1,8 @@
+id: 250
+text: "واللهُ أكْـبَر"
+hadith: [251]
+translations:
+  en:
+    text: "and Allah is the Most Great."
+    transliteration: "wallāhu 'akbar"
+    checked: { text: "cc4ac948", transliteration: "cc4ac948" }
