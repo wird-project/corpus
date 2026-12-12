@@ -59,7 +59,14 @@ When a run fails, the bucket stays as it was, unless its copy is more than 4 day
 
 The layout is the 15-line Madinah muṣḥaf (QCF V2, 604 pages). Pages 1 and 2 use fewer lines: a line with no row there is blank. Centre every line. Full lines fill the page width by the font's design.
 
-`text_qpc_hafs` is composed from the KFGQPC word rows by fixed rules, and each build checks it against the whole āyah from Quran Foundation's regular API. `sajdah` comes from the ۩ signs in `text_uthmani`.
+`text_qpc_hafs` is composed from the KFGQPC word rows by fixed rules, and each build checks it against the whole āyah from Quran Foundation's regular API. The reference text is compared in memory and never stored, and any difference stops the build. `sajdah` comes from the ۩ signs in `text_uthmani`.
+
+The composing rules, written as data in `src/quran/build.ts` (owner, 2026-12-11):
+
+- A space between words, and a no-break space before the āyah-end number.
+- In 15:7, 27:20 and 36:22 two words are joined, as the muṣḥaf prints them.
+- 2:72 has a plain space before its number.
+- A ۞ that opens a word is followed by a no-break space. A ۩ joins the word before it.
 
 ## A language's tables (`quran-<lang>.sqlite`, not Arabic)
 
