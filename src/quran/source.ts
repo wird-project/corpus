@@ -106,16 +106,22 @@ export class Withdrawn extends Error {
 
 /** A Source over the real API, signed in with the client-credentials grant. */
 export async function quranFoundation(clientId: string, clientSecret: string): Promise<Source> {
-  const res = await withRetry(() =>
-    fetch(OAUTH, {
-      method: "POST",
-      headers: {
-        Authorization: `Basic ${btoa(`${clientId}:${clientSecret}`)}`,
-        "Content-Type": "application/x-www-form-urlencoded",
-      },
-      body: "grant_type=client_credentials&scope=content",
-    }),
-  );
+  const signIn = (scope: string, allow?: number) =>
+    withRetry(
+      () =>
+        fetch(OAUTH, {
+          method: "POST",
+          headers: {
+            Authorization: `Basic ${btoa(`${clientId}:${clientSecret}`)}`,
+            "Content-Type": "application/x-www-form-urlencoded",
+          },
+          body: new URLSearchParams({ grant_type: "client_credentials", scope }),
+        }),
+      allow,
+    );
+  // Older keys hold `content`, newer ones only granular scopes. Asking for one the keys lack is a 400 (invalid_scope).
+  let res = await signIn("content", 400);
+  if (res.status === 400) res = await signIn("content.sync.read content.quran.read"); // the snapshots, wholeAyahs
   const token = z.object({ access_token: z.string() }).parse(await res.json()).access_token;
   const headers = { "x-auth-token": token, "x-client-id": clientId };
 
@@ -123,7 +129,7 @@ export async function quranFoundation(clientId: string, clientSecret: string): P
     async snapshot(path, etag) {
       const r = await withRetry(
         () => fetch(`${API}/resources/snapshots/${path}`, { headers: etag ? { ...headers, "If-None-Match": etag } : headers }),
-        true,
+        404,
       );
       if (r.status === 404) throw new Withdrawn(path);
       if (r.status === 304) return { status: 304 };
@@ -141,9 +147,9 @@ export async function quranFoundation(clientId: string, clientSecret: string): P
   };
 }
 
-/** Run a request, retrying network errors, 429 and 5xx with backoff. A 404 is returned when `allow404`;
+/** Run a request, retrying network errors, 429 and 5xx with backoff. The status `allow` is returned;
  *  any other failure throws with the status only, never the body. */
-async function withRetry(request: () => Promise<Response>, allow404 = false): Promise<Response> {
+async function withRetry(request: () => Promise<Response>, allow?: number): Promise<Response> {
   let last = "";
   for (let attempt = 0; attempt < 4; attempt++) {
     if (attempt > 0) await Bun.sleep(2000 * 3 ** (attempt - 1));
@@ -154,7 +160,7 @@ async function withRetry(request: () => Promise<Response>, allow404 = false): Pr
       last = (err as Error).message;
       continue;
     }
-    if (r.status === 404 && allow404) return r;
+    if (r.status === allow) return r;
     if (r.status === 429 || r.status >= 500) {
       last = `HTTP ${r.status}`;
       continue;
