@@ -40,7 +40,9 @@ export function logicalRows(dir: string, lang = "en"): Map<string, unknown[]> {
   for (const r of all(db, "SELECT * FROM program")) {
     rows.set(`program/${r.id}`, [r.collection_id, r.position, r.book_item, r.schedule]);
     rows.set(`program/${r.id}/ar`, [r.name]);
+    rows.set(`program/${r.id}/picture`, [r.picture]);
   }
+  for (const r of all(db, "SELECT * FROM picture")) rows.set(`picture/${r.name}`, [r.position]);
   for (const r of all(db, "SELECT * FROM practice")) {
     rows.set(`practice/${r.id}`, [r.program_id, r.position, r.selection, r.goal, r.proof]);
   }

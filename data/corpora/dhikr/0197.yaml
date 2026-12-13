@@ -6,7 +6,6 @@ citations:
 translations:
   en:
     text: "The Prophet (ﷺ) said: \"No one sends greetings (or prayers of peace) upon me but Allah returns my soul to me so that I may return his greetings.\""
-    transliteration: "--"
     citations:
       - "Al-Albani graded it good in Sahih Abu Dawud 1/383"
-    checked: { text: "392b02e2", transliteration: "392b02e2", citation.0: "d10e9ab8" }
+    checked: { text: "392b02e2", citation.0: "d10e9ab8" }

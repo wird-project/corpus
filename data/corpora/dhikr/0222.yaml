@@ -6,7 +6,6 @@ citations:
 translations:
   en:
     text: "Allah's Messenger (ﷺ) said: \"It is a heavy thing for my heart if I do not seek Allah's forgiveness a hundred times a day.\""
-    transliteration: "--"
     citations:
       - "Ibn 'Athir explains that the Prophet (ﷺ) was always vigilant in his remembrance and drawing near to Allah, and if he forgot to do any of what he normally did from time to time, or it slipped his mind, he felt as if he had wronged himself and so he would begin to seek the forgiveness of Allah. See Jami'ul-'Usool 4/386"
-    checked: { text: "a6fb5cb0", transliteration: "a6fb5cb0", citation.0: "651dc903" }
+    checked: { text: "a6fb5cb0", citation.0: "651dc903" }

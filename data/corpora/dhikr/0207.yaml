@@ -4,5 +4,4 @@ hadith: [204]
 translations:
   en:
     text: "The Prophet (ﷺ) performed Tawaf riding a camel. Every time he passed the corner (containing the Black Stone), he would point to it with something that he was holding and say: Allāhu Akbar (Allah is the Most Great)!"
-    transliteration: "--"
-    checked: { text: "a21f40e0", transliteration: "a21f40e0" }
+    checked: { text: "a21f40e0" }

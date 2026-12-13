@@ -1,0 +1,13 @@
+id: 13003
+book_item: 118
+picture: open-plain
+name: "دعاء الوقوف على الصفا والمروة"
+translations:
+  en:
+    name: "When at Mount Safa and Mount Marwah"
+    checked: { name: "ba656dd0" }
+practices:
+  - id: 1300301
+    selection: { kind: dhikr, dhikr_id: 273 }
+    goal: null
+    proof: [206]

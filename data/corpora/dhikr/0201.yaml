@@ -4,5 +4,4 @@ hadith: [196, 197]
 translations:
   en:
     text: "When you hear the cock's crow, ask Allah for His favor upon you for surely it has seen an angel. When you hear the bray of a donkey, seek refuge in Allah from Satan, for surely it has seen a devil."
-    transliteration: "--"
-    checked: { text: "df16d36a", transliteration: "df16d36a" }
+    checked: { text: "df16d36a" }

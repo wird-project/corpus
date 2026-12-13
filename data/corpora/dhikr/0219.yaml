@@ -4,5 +4,4 @@ hadith: [214]
 translations:
   en:
     text: "Allah's Messenger (ﷺ) said: \"O people, repent to Allah, for I verily repent to Him one hundred times a day."
-    transliteration: "--"
-    checked: { text: "115b1ae2", transliteration: "115b1ae2" }
+    checked: { text: "115b1ae2" }

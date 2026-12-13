@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
-import { HadithFile, LanguagesFile, parseDhikrFile, ProgramFile, publishedLanguages, scheduleError } from "./schema";
+import { HadithFile, LanguagesFile, parseDhikrFile, PicturesFile, ProgramFile, publishedLanguages, scheduleError } from "./schema";
 
-const program = (selection: Record<string, unknown>) => ({ id: 1, name: "n", practices: [{ id: 1, selection, goal: null, proof: [] }] });
+const program = (selection: Record<string, unknown>) => ({ id: 1, picture: "p", name: "n", practices: [{ id: 1, selection, goal: null, proof: [] }] });
 const selection = (s: Record<string, unknown>) => ProgramFile.parse(program(s)).practices[0]!.selection;
 const messages = (r: { error?: { issues: { message: string }[] } }) => r.error?.issues.map((i) => i.message) ?? [];
 
@@ -83,6 +83,7 @@ describe("dhikr variant", () => {
 describe("an occasional Program", () => {
   const scheduled = (schedule?: Record<string, unknown>) => ({
     id: 1,
+    picture: "p",
     name: "n",
     ...(schedule === undefined ? {} : { schedule }),
     practices: [{ id: 1, selection: { kind: "dhikr", dhikr_id: 1 }, goal: null, proof: [] }],
@@ -132,6 +133,22 @@ describe("a translation's checked map", () => {
     for (const key of ["transliteration", "citation.2", "citation.01", "citations", "checked", "foo"]) {
       expect(messages(dhikr({ ...en, checked: { [key]: "0123abcd" } }))).toEqual([`checked names \`${key}\`, a field this translation does not hold`]);
     }
+  });
+});
+
+describe("pictures.yaml", () => {
+  const parse = (pictures: string[]) => messages(PicturesFile.safeParse({ pictures }));
+
+  test("lists each picture once, by a name of lowercase words and hyphens", () => {
+    expect(parse(["open-plain", "s-go"])).toEqual([]);
+    expect(parse(["open-plain", "s-go", "open-plain"])).toEqual(["lists open-plain more than once"]);
+    expect(parse([])).toHaveLength(1);
+    for (const bad of ["", "Open-plain", "open plain", "open--plain", "open-plain "]) expect(parse([bad])).toEqual([expect.stringContaining("a picture's name")]);
+  });
+
+  test("a Program with no picture is an issue", () => {
+    const { picture: _, ...without } = program({ kind: "dhikr", dhikr_id: 1 });
+    expect(messages(ProgramFile.safeParse(without))).toEqual([expect.stringContaining("names its picture")]);
   });
 });
 

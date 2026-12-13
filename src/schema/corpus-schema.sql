@@ -2,7 +2,7 @@
 -- language's file has these tables; a language other than Arabic adds its translation tables
 -- (translation-schema.sql).
 
-PRAGMA user_version = 1;
+PRAGMA user_version = 2;
 
 CREATE TABLE meta (
   key   TEXT PRIMARY KEY,
@@ -65,11 +65,18 @@ CREATE TABLE collection (
   description  TEXT
 );
 
+-- The pictures a Program can wear. The images are in the app, under these names.
+CREATE TABLE picture (
+  name     TEXT PRIMARY KEY,
+  position INTEGER NOT NULL                 -- order from dawn to night
+);
+
 CREATE TABLE program (
   id            INTEGER PRIMARY KEY,
   collection_id INTEGER NOT NULL REFERENCES collection(id),
   position      INTEGER NOT NULL,           -- order within its Collection
   book_item     INTEGER,                    -- the item's number in the book, when it has one
+  picture       TEXT NOT NULL REFERENCES picture(name),
   name          TEXT,
   schedule      TEXT                        -- JSON, NULL for an occasional Program
 );

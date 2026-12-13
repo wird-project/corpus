@@ -281,10 +281,20 @@ const Practice = z.strictObject({
   goal: Goal.nullable(),
   proof: z.array(z.number().int().positive()),
 });
+/** data/pictures.yaml: the names of the pictures a Program can wear, in order from dawn to night. The images are the app's. */
+export const PicturesFile = z.strictObject({
+  pictures: z.array(z.string().regex(/^[a-z]+(-[a-z]+)*$/, "a picture's name is lowercase words joined by hyphens, such as open-plain")).min(1).superRefine((names, ctx) => {
+    names.forEach((name, i) => {
+      if (names.indexOf(name) !== i) ctx.addIssue({ code: "custom", path: [i], message: `lists ${name} more than once` });
+    });
+  }),
+});
+
 /** One occasion → one Program (data/collections/<slug>/NNNN.yaml). */
 export const ProgramFile = z.strictObject({
   id: z.number().int().positive(),
   book_item: z.number().int().positive().optional(),
+  picture: z.string({ error: "a Program names its picture, one of those in data/pictures.yaml" }),
   name: arabic,
   translations: translations(z.strictObject({ name: filled.optional() })),
   schedule: Schedule.optional(),

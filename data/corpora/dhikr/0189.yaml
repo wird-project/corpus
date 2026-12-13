@@ -4,5 +4,4 @@ hadith: [183]
 translations:
   en:
     text: "Jabir (ra), said: Whenever we went up a hill we would say Allāhu Akbar (Allah is the Most Great) and when we descended we would say Subḥānallāh (Glory is to Allah)."
-    transliteration: "--"
-    checked: { text: "b4dcb8cc", transliteration: "b4dcb8cc" }
+    checked: { text: "b4dcb8cc" }

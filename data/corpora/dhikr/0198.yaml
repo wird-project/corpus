@@ -4,5 +4,4 @@ hadith: [191]
 translations:
   en:
     text: "The Prophet (ﷺ) said: \"You shall not enter Paradise until you believe, and you have not believed until you love one another. Shall I tell you of something you can do to make you love one another? Spread the greetings of Salam (peace) amongst yourselves (i.e. between each other)."
-    transliteration: "--"
-    checked: { text: "218bd7fa", transliteration: "218bd7fa" }
+    checked: { text: "218bd7fa" }

@@ -77,6 +77,7 @@ function validateCollections(corpora: Corpora): Issue[] {
 
   const hadithIds = new Set(corpora.hadith.map((h) => h.id));
   const dhikrIds = new Set(corpora.dhikr.map((d) => d.id));
+  const pictures = new Set(corpora.pictures);
 
   const collectionIds = new Map<number, string>();
   const programIds = new Map<number, string>();
@@ -108,6 +109,8 @@ function validateCollections(corpora: Corpora): Issue[] {
       checkFilenameId(p.file, p.id, pErr);
 
       issues.push(...emptyArabic(p.file, p, ["name"]));
+      // An empty list is a pictures.yaml that did not load, which is already an error of its own.
+      if (pictures.size > 0 && !pictures.has(p.picture)) pErr(`picture ${p.picture} is not in data/pictures.yaml`);
 
       const sErr = p.schedule === undefined ? undefined : scheduleError(p.schedule);
       if (sErr) pErr(`Program ${p.id}: ${sErr}`);

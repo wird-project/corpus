@@ -6,7 +6,6 @@ citations:
 translations:
   en:
     text: "The Prophet (ﷺ) said: \"Do not make my grave a place of ritual celebration, but pray for Allah's blessings upon me, for your blessings reach me from wherever you are."
-    transliteration: "--"
     citations:
       - "Al-Albani graded it authentic in Sahih Abu Dawud 2/383"
-    checked: { text: "fd892f02", transliteration: "fd892f02", citation.0: "88ffdc11" }
+    checked: { text: "fd892f02", citation.0: "88ffdc11" }

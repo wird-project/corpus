@@ -5,12 +5,13 @@ import { ProgramFile } from "./schema";
 import { validate } from "./validate";
 
 const fixtures = resolve(import.meta.dir, "test", "fixtures", "collections");
-const empty: Corpora = { registry: [], dhikr: [], hadith: [], collections: [], issues: [] };
+const empty: Corpora = { registry: [], dhikr: [], hadith: [], pictures: ["p"], collections: [], issues: [] };
 
 describe("a Program's schedule", () => {
   const program = (id: number, schedule?: Record<string, unknown>) => ({
     ...ProgramFile.parse({
       id,
+      picture: "p",
       name: "n",
       ...(schedule === undefined ? {} : { schedule }),
       practices: [],
@@ -35,7 +36,7 @@ describe("a Practice's dhikr", () => {
     collections: [{
       slug: "test",
       meta: { id: 1, colour: "henna", programs: [1] },
-      programs: [{ id: 1, name: "n", practices: [{ id: 1, selection: { kind: "dhikr", dhikr_id }, goal: null, proof: [] }], file: "collections/test/1.yaml", slug: "test" }],
+      programs: [{ id: 1, picture: "p", name: "n", practices: [{ id: 1, selection: { kind: "dhikr", dhikr_id }, goal: null, proof: [] }], file: "collections/test/1.yaml", slug: "test" }],
     }],
   });
 
@@ -45,6 +46,14 @@ describe("a Practice's dhikr", () => {
 
   test("an unknown dhikr_id is an error", () => {
     expect(validate(corpora(2))).toEqual([{ level: "error", file: "collections/test/1.yaml", message: expect.stringContaining("dhikr_id 2") }]);
+  });
+});
+
+describe("a Program's picture", () => {
+  test("one that pictures.yaml does not list is an error naming the Program's file", () => {
+    const program = { id: 1, picture: "q", name: "n", practices: [], file: "collections/test/1.yaml", slug: "test" };
+    const collections = [{ slug: "test", meta: { id: 1, colour: "henna" as const, programs: [1] }, programs: [program] }];
+    expect(validate({ ...empty, collections })).toEqual([{ level: "error", file: "collections/test/1.yaml", message: "picture q is not in data/pictures.yaml" }]);
   });
 });
 

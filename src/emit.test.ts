@@ -54,11 +54,12 @@ describe("the round trip: YAML → build → files", () => {
       collection: count("corpus-ar.sqlite", "collection"),
       program: count("corpus-ar.sqlite", "program"),
       practice: count("corpus-ar.sqlite", "practice"),
-    }).toEqual({ collection: 10, program: 128, practice: 352 });
+      picture: count("corpus-ar.sqlite", "picture"),
+    }).toEqual({ collection: 10, program: 130, practice: 354, picture: 30 });
     expect({
       collection_translation: count("corpus-en.sqlite", "collection_translation"),
       program_translation: count("corpus-en.sqlite", "program_translation"),
-    }).toEqual({ collection_translation: 10, program_translation: 128 });
+    }).toEqual({ collection_translation: 10, program_translation: 130 });
   });
 
   test("every Arabic and English row hashes the same as the saved copy of the earlier build", () => {
@@ -85,12 +86,20 @@ describe("the round trip: YAML → build → files", () => {
   test("each file records its language and release once", () => {
     using db = new Database(resolve(dir, "corpus-en.sqlite"), { readonly: true });
     expect(db.query("SELECT key, value FROM meta ORDER BY key").all()).toEqual([
-      { key: "format_version", value: "1" },
+      { key: "format_version", value: "2" },
       { key: "language", value: "en" },
       { key: "release", value: "7" },
       { key: "released", value: "2026-12-11" },
     ]);
-    expect(db.query("PRAGMA user_version").get()).toEqual({ user_version: 1 });
+    expect(db.query("PRAGMA user_version").get()).toEqual({ user_version: 2 });
+  });
+
+  test("a Program's picture is one the file lists, and the file refuses any other", () => {
+    using db = new Database(resolve(dir, "corpus-ar.sqlite"));
+    expect(db.query("SELECT p.name FROM program JOIN picture p ON p.name = program.picture WHERE program.id = 2701").get()).toEqual({ name: "terraced-sunrise" });
+    db.exec("PRAGMA foreign_keys = ON; BEGIN;");
+    expect(() => db.exec("UPDATE program SET picture = 'none' WHERE id = 2701")).toThrow(/FOREIGN KEY/);
+    db.exec("ROLLBACK;");
   });
 
   test("a language's strings JOIN onto the Arabic in the same file", () => {
@@ -104,7 +113,7 @@ describe("the round trip: YAML → build → files", () => {
 
 describe("the manifest", () => {
   test("lists each language's file, with a hash and size that match it", async () => {
-    expect(manifest.format_version).toBe(1);
+    expect(manifest.format_version).toBe(2);
     expect(manifest.release).toBe(7);
     expect(manifest.files.map((f) => Object.keys(f))).toEqual([["name", "lang", "sha256", "bytes"], ["name", "lang", "sha256", "bytes"]]);
     expect(manifest.files.map((f) => [f.name, f.lang])).toEqual([
@@ -123,8 +132,8 @@ describe("the manifest", () => {
       dhikr: Math.max(...corpora.dhikr.map((d) => d.id)),
       hadith: Math.max(...corpora.hadith.map((h) => h.id)),
       collection: 11,
-      program: 13002,
-      practice: 1300205,
+      program: 13004,
+      practice: 1300401,
     });
   });
 

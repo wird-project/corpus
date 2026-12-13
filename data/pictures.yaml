@@ -1,0 +1,33 @@
+# The pictures a Program can wear, in order from dawn to night. A Program names one as its `picture`.
+# The images are in the app, under these names. A name never changes: the app keeps a reader's choice by it.
+pictures:
+  - dunes-before-the-sun
+  - orchard-in-dew
+  - terraced-sunrise
+  - s-gold
+  - still-water
+  - washed-land
+  - s-go
+  - hillside-in-flower
+  - herb-garden
+  - s-sky
+  - dome-midday
+  - the-spring
+  - bread-in-the-shade
+  - white-town
+  - o-jasmine
+  - w-gentle-rain
+  - open-plain
+  - o-gorge
+  - dome-afternoon
+  - w-two-cups
+  - old-olives
+  - the-walled-garden
+  - dome-sunset
+  - w-dates-on-the-sill
+  - crescent-over-palms
+  - lamps-in-the-courtyard
+  - dome-nightfall
+  - w-green-dome
+  - moon-on-still-water
+  - w-lamp-still-burning

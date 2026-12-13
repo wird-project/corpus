@@ -7,8 +7,7 @@ citations:
 translations:
   en:
     text: "The Prophet (ﷺ) said: \"Indeed Allah has angels who roam the earth and they convey to me the greetings (or prayers of peace) of my Ummah (nation).\""
-    transliteration: "--"
     citations:
       - "Al-Hakim 2/421."
       - "Al-Albani graded it authentic in Sahih An-Nasa'i 1/274"
-    checked: { text: "e9dcadeb", transliteration: "e9dcadeb", citation.0: "510ae08d", citation.1: "6c8b4380" }
+    checked: { text: "e9dcadeb", citation.0: "510ae08d", citation.1: "6c8b4380" }

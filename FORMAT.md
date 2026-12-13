@@ -31,7 +31,8 @@ A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arab
 | Table | Columns |
 | --- | --- |
 | `collection` | `id`, `position` (order among Collections), `colour`, `name`, `name_meaning`, `author`, `description` |
-| `program` | `id`, `collection_id`, `position` (order in its Collection), `book_item` (the item's number in the book), `name`, `schedule` |
+| `picture` | `name`, `position` (order from dawn to night): every picture a Program can wear. The app holds the images, under these names |
+| `program` | `id`, `collection_id`, `position` (order in its Collection), `book_item` (the item's number in the book), `picture` (a `picture.name`), `name`, `schedule` |
 | `practice` | `id`, `program_id`, `position` (order in its Program), `selection`, `goal`, `proof` |
 
 `schedule`, `selection`, `goal` and `proof` are JSON:
@@ -59,14 +60,16 @@ A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arab
 
 ```json
 {
-  "format_version": 1,
-  "release": 4,
+  "format_version": 2,
+  "release": 10,
   "files": [{ "name": "corpus-ar.sqlite", "lang": "ar", "sha256": "…", "bytes": 1142784 }],
-  "max_ids": { "dhikr": 292, "hadith": 352, "collection": 1, "program": 13001, "practice": 1300111 },
+  "max_ids": { "dhikr": 295, "hadith": 353, "collection": 11, "program": 13004, "practice": 1300401 },
   "languages": { "ar": { "state": "published" }, "en": { "state": "published" }, "fr": { "state": "draft" } }
 }
 ```
 
-`files` lists every file of the release: one per published language. `languages` lists every language in `languages.yaml` with its state, drafts included; a draft has no file yet. `max_ids` is the highest id of each kind in this release or any before it. `format_version` changes only when the app has to change to read the files.
+`files` lists every file of the release: one per published language. `languages` lists every language in `languages.yaml` with its state, drafts included; a draft has no file yet. `max_ids` is the highest id of each kind in this release or any before it. `format_version` goes up with every change to the files' tables, columns or `meta` rows, or to the manifest's shape.
+
+Format 2, from release 10, adds the `picture` table and `program.picture`. Releases 1–9 are format 1.
 
 Releases 1–4 name the manifest `manifest.json` and have no `languages`, and their files have no `released`. Releases 2 and 3 split the tables between `adhkar-<lang>.sqlite` (the corpora) and `collections-<lang>.sqlite` (the Collections); release 2 names its Arabic files `adhkar.sqlite` and `collections.sqlite`, and its other languages' files hold the translation tables only. Their manifests and `meta` tables also give each file a `kind`, `adhkar` or `collections`.
