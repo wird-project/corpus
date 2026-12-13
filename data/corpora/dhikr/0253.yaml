@@ -1,5 +1,5 @@
 id: 253
-text: "اللّهُـمَّ بِكَ أَصْـبَحْنا وَبِكَ أَمْسَـينا وَبِكَ نَحْـيا وَبِكَ نَمـوتُ وَإِلَـيْكَ النِّـشور"
+text: "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ"
 note: "أذكار الصباح والمساء"
 citations:
   - "انظر: صحيح الترمذي ٣/ ١٤٢"
@@ -10,4 +10,4 @@ translations:
     note: "In the morning and evening"
     citations:
       - "Sahih At-Tirmidhi 3/142.'"
-    checked: { text: "0987ce49", transliteration: "0987ce49", note: "cc817823", citation.0: "7669721b" }
+    checked: { text: "80011e14", transliteration: "80011e14", note: "cc817823", citation.0: "7669721b" }

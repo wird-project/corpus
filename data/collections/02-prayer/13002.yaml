@@ -1,0 +1,12 @@
+id: 13002
+book_item: 14
+name: "دعاء الخروج من المسجد"
+translations:
+  en:
+    name: "Upon leaving the mosque"
+    checked: { name: "60721513" }
+practices:
+  - id: 1300201
+    selection: { kind: dhikr, dhikr_id: 293 }
+    goal: null
+    proof: [274, 273]

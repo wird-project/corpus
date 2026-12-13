@@ -42,23 +42,23 @@ describe("the round trip: YAML → build → files", () => {
       dhikr_citation: count("corpus-ar.sqlite", "dhikr_citation"),
       hadith: count("corpus-ar.sqlite", "hadith"),
       dhikr_hadith: count("corpus-ar.sqlite", "dhikr_hadith"),
-    }).toEqual({ corpus: 2, dhikr: 278, dhikr_note: 36, dhikr_citation: 274, hadith: 350, dhikr_hadith: 393 });
+    }).toEqual({ corpus: 2, dhikr: 281, dhikr_note: 37, dhikr_citation: 277, hadith: 351, dhikr_hadith: 397 });
     expect({
       corpus_translation: count("corpus-en.sqlite", "corpus_translation"),
       dhikr_translation: count("corpus-en.sqlite", "dhikr_translation"),
       dhikr_note_translation: count("corpus-en.sqlite", "dhikr_note_translation"),
       dhikr_citation_translation: count("corpus-en.sqlite", "dhikr_citation_translation"),
       hadith_translation: count("corpus-en.sqlite", "hadith_translation"),
-    }).toEqual({ corpus_translation: 2, dhikr_translation: 278, dhikr_note_translation: 36, dhikr_citation_translation: 289, hadith_translation: 350 });
+    }).toEqual({ corpus_translation: 2, dhikr_translation: 281, dhikr_note_translation: 37, dhikr_citation_translation: 292, hadith_translation: 351 });
     expect({
       collection: count("corpus-ar.sqlite", "collection"),
       program: count("corpus-ar.sqlite", "program"),
       practice: count("corpus-ar.sqlite", "practice"),
-    }).toEqual({ collection: 10, program: 127, practice: 347 });
+    }).toEqual({ collection: 10, program: 128, practice: 352 });
     expect({
       collection_translation: count("corpus-en.sqlite", "collection_translation"),
       program_translation: count("corpus-en.sqlite", "program_translation"),
-    }).toEqual({ collection_translation: 10, program_translation: 127 });
+    }).toEqual({ collection_translation: 10, program_translation: 128 });
   });
 
   test("every Arabic and English row hashes the same as the saved copy of the earlier build", () => {
@@ -123,8 +123,8 @@ describe("the manifest", () => {
       dhikr: Math.max(...corpora.dhikr.map((d) => d.id)),
       hadith: Math.max(...corpora.hadith.map((h) => h.id)),
       collection: 11,
-      program: 13001,
-      practice: 1300111,
+      program: 13002,
+      practice: 1300205,
     });
   });
 

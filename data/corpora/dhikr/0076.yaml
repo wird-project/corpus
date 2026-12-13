@@ -1,5 +1,5 @@
 id: 76
-text: "يا حَـيُّ يا قَيّـومُ بِـرَحْمَـتِكِ أَسْتَـغـيث ، أَصْلِـحْ لي شَـأْنـي كُلَّـه ، وَلا تَكِلـني إِلى نَفْـسي طَـرْفَةَ عَـين"
+text: "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغيثُ أَصْلِحْ لِي شَأْنِيَ كُلَّهُ وَلاَ تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ"
 note: "أذكار الصباح والمساء"
 citations:
   - "الحاكم وصححه، ووافقه الذهبي، ١/ ٥٤٥، وانظر: صحيح الترغيب والترهيب، ١/ ٢٧٣"
@@ -10,4 +10,4 @@ translations:
     note: "In the morning and evening"
     citations:
       - "Al-Hakim 1/545, see Albani, Sahihut-Targhib wat-Tarhib, 1/273"
-    checked: { text: "5f06e34d", transliteration: "5f06e34d", note: "cc817823", citation.0: "5219340c" }
+    checked: { text: "d758c308", transliteration: "d758c308", note: "cc817823", citation.0: "5219340c" }

@@ -1,5 +1,5 @@
 id: 137
-text: "اللهُـمِّ عَبْـدُكَ وَابْنُ أَمَـتِك، احْتـاجَ إِلى رَحْمَـتِك، وَأَنْتَ غَنِـيٌّ عَنْ عَذابِـه، إِنْ كانَ مُحْـسِناً فَزِدْ في حَسَـناتِه، وَإِنْ كانَ مُسـيئاً فَتَـجاوَزْ عَنْـه"
+text: "اللَّهُمَّ عَبْدُكَ وَابْنُ أَمَتِكَ احْتَاجَ إِلَى رَحْمَتِكَ، وَأَنْتَ غَنِيٌّ عَنْ عَذَابِهِ، إِنْ كَانَ مُحْسِناً فَزِدْ فِي حَسَنَاتِهِ، وَإِنْ كَانَ مُسِيئاً فَتَجَاوَزْ عَنْهُ"
 note: "الدعاء للميت في الصلاة عليه"
 citations:
   - "أخرجه الحاكم وصححه ووافقه الذهبي، ١/ ٣٥٩"
@@ -12,4 +12,4 @@ translations:
     citations:
       - "Al-Hakim 1/359 who graded it authentic"
       - "Ath-Thahabi agreed with him. See also Al-Albani, Ahkamul-Jana'iz, p. 125"
-    checked: { text: "7a6bf62c", transliteration: "7a6bf62c", note: "f1448a7c", citation.0: "103468a8", citation.1: "9f9e7fe8" }
+    checked: { text: "198dd82e", transliteration: "198dd82e", note: "f1448a7c", citation.0: "103468a8", citation.1: "9f9e7fe8" }

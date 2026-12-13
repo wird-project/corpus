@@ -1,0 +1,17 @@
+id: 294
+text: "أَمۡسَينَا عَلَىٰ فِطۡرَةِ ٱلۡإِسۡلَامِ وَعَلَىٰ كَلِمَةِ ٱلۡإِخۡلَاصِ وَعَلَىٰ دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى ٱللَّهُ عَلَيهِ وَسَلَّمَ وَعَلَىٰ مِلَّةِ أَبِينَا إِبۡرَاهِيمَ حَنِيفًا مُّسۡلِمًا وَّمَا كَانَ مِنَ ٱلۡمُشۡرِكِينَ"
+note: "أذكار الصباح والمساء"
+citations:
+  - "أحمد، ٣/ ٤٠٦، و٤٠٧، برقم ١٥٣٦٠، ورقم ١٥٥٦٣"
+  - "ابن السني في عمل اليوم والليلة، برقم ٣٤"
+  - "انظر: صحيح الجامع، ٤/ ٢٠٩"
+translations:
+  en:
+    text: "We rise in the evening upon the fitrah of Islaam, and the word of pure faith, and upon the religion of our Prophet Muhammad and the religion of our forefather Ibraaheem, who was a Muslim and of true faith and was not of those who associate others with Allaah."
+    transliteration: "Amsaynaa 'alaa fitratil-'Islaami wa 'alaa kalimatil-'ikhlaasi, wa 'alaa deeni Nabiyyinaa Muhammadin, wa 'alaa millati 'abeenaa 'Ibraaheema, haneefan Musliman wa maa kaana minal-mushrikeen."
+    note: "In the morning and evening"
+    citations:
+      - "Ahmad 3/406-7, 5/123"
+      - "An-Nasa'i, 'Amalul- Yawm wal-Laylah (no. 34)"
+      - "At-Tirmidhi 4/209"
+    checked: { text: "b546a06f", transliteration: "b546a06f", note: "cc817823", citation.0: "54d8ee8d", citation.1: "68281c6a", citation.2: "6c4b3882" }

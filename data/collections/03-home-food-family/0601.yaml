@@ -6,6 +6,10 @@ translations:
     name: "Before entering the bathroom"
     checked: { name: "327d0d6f" }
 practices:
+  - id: 1300205
+    selection: { kind: dhikr, dhikr_id: 295 }
+    goal: null
+    proof: [11]
   - id: 60101
     selection: { kind: dhikr, dhikr_id: 9 }
     goal: null

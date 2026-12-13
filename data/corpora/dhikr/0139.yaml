@@ -1,5 +1,5 @@
 id: 139
-text: "اللهُـمِّ اجْعَلْـهُ لَنا فَرَطـاً، وَسَلَـفاً وَأَجْـراً"
+text: "اللَّهُمَّ اجْعَلْهُ لَنَا فَرَطاً، وَسَلَفاً، وَأَجْراً"
 note: "الدعاء للفرط في الصلاة عليه"
 citations:
   - "علقه البخاري في كتاب الجنائز، ٦٥ باب قراءة فاتحة الكتاب على الجنازة"
@@ -10,4 +10,4 @@ translations:
     note: "When the deceased is a child, during the funeral prayer"
     citations:
       - "Al-Bukhari, Kitabul-Jana'iz, p. 65"
-    checked: { text: "1db43a61", transliteration: "1db43a61", note: "2eaccd10", citation.0: "8f9e628e" }
+    checked: { text: "b23f56dd", transliteration: "b23f56dd", note: "2eaccd10", citation.0: "8f9e628e" }

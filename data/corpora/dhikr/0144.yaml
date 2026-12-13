@@ -1,5 +1,5 @@
 id: 144
-text: "اللّهُـمَّ إِنَّـي أَسْـأَلُـكَ خَيْـرَها، وَأَعـوذُ بِكَ مِنْ شَـرِّها"
+text: "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّهَا"
 hadith: [352, 262]
 citations:
   - "انظر: صحيح ابن ماجه، ٢/ ٣٠٥"
@@ -9,4 +9,4 @@ translations:
     transliteration: "Allāhumma innī as'aluka khayrahā, wa a`ūdhu bika min sharrihā."
     citations:
       - "See also Al-Albani, Sahih Ibn Majah 2/305"
-    checked: { text: "8d15c4ef", transliteration: "8d15c4ef", citation.0: "dd797dbb" }
+    checked: { text: "0600c813", transliteration: "0600c813", citation.0: "dd797dbb" }

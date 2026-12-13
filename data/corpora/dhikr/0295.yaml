@@ -1,0 +1,12 @@
+id: 295
+text: "بِسْمِ اللَّهِ"
+hadith: [11]
+citations:
+  - "زيادة: ((بسم الله)) في أوله أخرجها سعيد بن منصور. انظر فتح الباري ١/ ٢٤٤"
+translations:
+  en:
+    text: "In the Name of Allah"
+    transliteration: "Bismillāhi"
+    citations:
+      - "See Fathul-Bari 1/244"
+    checked: { text: "f94fc1e2", transliteration: "f94fc1e2", citation.0: "a87afd33" }

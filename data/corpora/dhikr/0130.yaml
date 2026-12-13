@@ -1,8 +1,8 @@
 id: 130
-text: "جعل النبي صلى الله عليه وسلم عند موته يدخل يديه في الماء فيمسح بهما وجههُ ويقول : لا إله إلا الله إن للموت لسكرات"
+text: "جَعَلَ النَّبِيُّ ﷺ عِنْدَ مَوْتِهِ يُدْخِلُ يَدَيْهِ فِي الْمَاءِ فَيَمْسَحُ بِهِمَا وَجْهَهُ، وَيَقُولُ: لاَ إِلَهَ إِلاَّ اللَّهُ إِنَّ لِلْمَوْتِ سَكَرَاتٍ"
 hadith: [123]
 translations:
   en:
     text: "There is none worthy of worship but Allah, surely death has agonies."
     transliteration: "As he was dying, the Prophet (ﷺ) dipped his hands in water and wiped his face saying: Lā ilāha illallāh inna li ‘lmawti la’sakarāt."
-    checked: { text: "d527c47d", transliteration: "d527c47d" }
+    checked: { text: "9cf5b02b", transliteration: "d527c47d" }

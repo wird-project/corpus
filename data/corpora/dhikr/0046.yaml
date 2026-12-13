@@ -1,5 +1,5 @@
 id: 46
-text: "التَّحِيّـاتُ للهِ وَالصَّلَـواتُ والطَّيِّـبات ، السَّلامُ عَلَيـكَ أَيُّهـا النَّبِـيُّ وَرَحْمَـةُ اللهِ وَبَرَكـاتُه ، السَّلامُ عَلَيْـناوَعَلـى عِبـادِ للهِ الصَّـالِحـين . أَشْـهَدُ أَنْ لا إِلـهَ إِلاّ الله ، وَأَشْـهَدُ أَنَّ مُحَمّـداً عَبْـدُهُ وَرَسـولُه"
+text: "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَواتُ، وَالطَّيِّباتُ، السَّلاَمُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلاَمُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ. أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسولُهُ"
 hadith: [337, 47]
 citations: []
 translations:
@@ -8,4 +8,4 @@ translations:
     transliteration: "Attaḥiyyātu lillāhi waṣṣalawātu, waṭṭayyibāt, assalāmu `alayka 'ayyuhan-Nabiyyu wa raḥmatullāhi wa barakātuh, assalāmu `alaynā wa `alā ‘ibādillāhiṣ-ṣāliḥīn. 'Ash-hadu 'an lā 'ilāha 'illallāh wa 'ash-hadu 'anna Muḥammadan `abduhu wa rasūluh."
     citations:
       - "See also Al-Asqalani, Fathul-Bal 1/13"
-    checked: { text: "29f87830", transliteration: "29f87830" }
+    checked: { text: "8d962c62", transliteration: "8d962c62" }

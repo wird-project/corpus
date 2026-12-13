@@ -66,6 +66,10 @@ practices:
     selection: { kind: dhikr, dhikr_id: 74 }
     goal: { count: 3, open: false }
     proof: [80, 81, 82]
+  - id: 1300203
+    selection: { kind: dhikr, dhikr_id: 75 }
+    goal: { count: 3, open: false }
+    proof: [343, 291, 292, 83]
   - id: 270214
     selection: { kind: dhikr, dhikr_id: 76 }
     goal: null
@@ -74,6 +78,10 @@ practices:
     selection: { kind: dhikr, dhikr_id: 258 }
     goal: null
     proof: [84]
+  - id: 1300204
+    selection: { kind: dhikr, dhikr_id: 294 }
+    goal: null
+    proof: []
   - id: 270217
     selection: { kind: dhikr, dhikr_id: 78 }
     goal: { count: 100, open: false }
