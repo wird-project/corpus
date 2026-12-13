@@ -6,7 +6,7 @@ citations:
 translations:
   en:
     text: "O Allah, I seek refuge in you from grief and sadness, from weakness and from laziness, from miserliness and from cowardice, from being overcome by debt and overpowered by men (i.e. others)."
-    transliteration: "Allāhumma 'innī 'a`ūdhu bika mina ‘l-ḥammi wa ‘l-ḥuzn, wa ‘l-`ajzi wa ‘l-kasal, wa ‘l-bukhli wa ‘l-jubn, wa ḍala`id-dayn, wa ghalabatir-rijāl."
+    transliteration: "Allāhumma 'innī 'a`ūdhu bika mina ‘l-hammi wa ‘l-ḥazan, wa ‘l-`ajzi wa ‘l-kasal, wa ‘l-bukhli wa ‘l-jubn, wa ḍala`id-dayn, wa ghalabatir-rijāl."
     citations:
       - "See also Al-Asqalani, Fathul-Bari 11/173"
-    checked: { text: "14266e92", transliteration: "00b25802", citation.0: "b515a6bd" }
+    checked: { text: "14266e92", transliteration: "14266e92", citation.0: "b515a6bd" }

@@ -6,7 +6,7 @@ citations:
 translations:
   en:
     text: "O Allah , to You I bow (in prayer) and in You I believe and to You I have submitted. Before You my hearing is humbled, and my sight, and my mind, my bones, my nerves and what my feet have mounted upon (for travel)."
-    transliteration: "Allāhumma laka raka`tu, wa bika 'āmantu, wa laka 'aslamtu khasha`a laka sam`ee wa baṣarī, wa mukhkhī, wa `aẓmī, wa `aṣabī, wa mastaqalla bihi qadamī."
+    transliteration: "Allāhumma laka raka`tu, wa bika 'āmantu, wa laka 'aslamtu khasha`a laka sam`ee wa baṣarī, wa mukhkhī, wa `aẓmī, wa `aṣabī, wa mastaqallat bihi qadamī."
     citations:
       - "An-Nasa'i"
-    checked: { text: "afde6c64", transliteration: "2814ead6", citation.0: "939e1fd7" }
+    checked: { text: "afde6c64", transliteration: "afde6c64", citation.0: "939e1fd7" }

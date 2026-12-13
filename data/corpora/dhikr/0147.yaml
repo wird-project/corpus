@@ -6,7 +6,7 @@ citations:
 translations:
   en:
     text: "O Allah, shower upon us abundant rain, beneficial not harmful, swiftly and not delayed."
-    transliteration: "Allāhumma ‘asqinā ghaythan mughīthan marī'an murī`a, nāfi`an ghayra ḍārr, `ājilan ghayra ājil."
+    transliteration: "Allāhumma ‘asqinā ghaythan mughīthan marī'an marī`a, nāfi`an ghayra ḍārr, `ājilan ghayra ājil."
     citations:
       - "See also Al-Albani SahihAbu Dawud 1/216"
-    checked: { text: "1870f222", transliteration: "1870f222", citation.0: "9176ad57" }
+    checked: { text: "bac7c7b7", transliteration: "bac7c7b7", citation.0: "9176ad57" }
