@@ -1,10 +1,11 @@
 id: 5701
 book_item: 57
 picture: old-olives
+symbol: heart.text.square
 name: "دعاء التعزية"
 translations:
   en:
-    name: "Condolence"
+    name: "Offering Condolences"
     checked: { name: "6015f828" }
 practices:
   - id: 570101

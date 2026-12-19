@@ -6,7 +6,7 @@ import { schemaDir, type Corpora } from "./load";
 import { MANIFEST, publishedLanguages, stripTashkil, type Languages, type LoadedCollection, type Manifest, type Program } from "./schema";
 
 /** The version of the file format: FORMAT.md says what each one added. It goes up with every change to the format. */
-const FORMAT_VERSION = 2;
+const FORMAT_VERSION = 3;
 
 export const sha256 = (bytes: Uint8Array): string => Bun.CryptoHasher.hash("sha256", bytes, "hex");
 
@@ -136,7 +136,7 @@ function writeCollectionsArabic(db: Database, pictures: string[], collections: L
     "INSERT INTO collection (id, position, colour, name, name_meaning, author, description) VALUES (?, ?, ?, ?, ?, ?, ?)",
   );
   const insProgram = db.prepare(
-    "INSERT INTO program (id, collection_id, position, book_item, picture, name, schedule) VALUES (?, ?, ?, ?, ?, ?, ?)",
+    "INSERT INTO program (id, collection_id, position, book_item, picture, symbol, name, schedule) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
   );
   const insPractice = db.prepare(
     "INSERT INTO practice (id, program_id, position, selection, goal, proof) VALUES (?, ?, ?, ?, ?, ?)",
@@ -149,7 +149,7 @@ function writeCollectionsArabic(db: Database, pictures: string[], collections: L
     );
     c.programs.forEach((p, pi) => {
       insProgram.run(
-        p.id, m.id, pi + 1, p.book_item ?? null, p.picture, arabicOrNull(p.name),
+        p.id, m.id, pi + 1, p.book_item ?? null, p.picture, p.symbol, arabicOrNull(p.name),
         p.schedule === undefined ? null : JSON.stringify(p.schedule),
       );
       p.practices.forEach((pr, pri) => {

@@ -1,11 +1,12 @@
 id: 8001
 book_item: 80
 picture: the-walled-garden
-name: "دعاء المتزوج لنفسه ودعاء شراء الدابة"
+symbol: key
+name: "دعاء الزواج وشراء الدابة"
 translations:
   en:
-    name: "On the wedding night or when buying an animal"
-    checked: { name: "110d5bfd" }
+    name: "Marrying or Buying an Animal"
+    checked: { name: "467df315" }
 practices:
   - id: 800101
     selection: { kind: dhikr, dhikr_id: 169 }

@@ -1,10 +1,11 @@
 id: 1201
 book_item: 12
 picture: w-green-dome
+symbol: figure.walk
 name: "دعاء الذهاب إلى المسجد"
 translations:
   en:
-    name: "When going to the mosque"
+    name: "Going to the Mosque"
     checked: { name: "83246fa1" }
 practices:
   - id: 120101

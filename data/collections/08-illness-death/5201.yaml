@@ -1,11 +1,12 @@
 id: 5201
 book_item: 52
 picture: s-go
-name: "تلقين المحتضر لا إله إلا الله"
+symbol: hand.point.up
+name: "تلقين المحتضر"
 translations:
   en:
-    name: "Instruction for the one nearing death"
-    checked: { name: "6c5d7fdf" }
+    name: "Beside the Dying"
+    checked: { name: "54fdd837" }
 practices:
   - id: 520101
     selection: { kind: dhikr, dhikr_id: 132 }

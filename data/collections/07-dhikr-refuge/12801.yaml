@@ -1,11 +1,12 @@
 id: 12801
 book_item: 128
 picture: s-gold
-name: "ما يقول لرد كيد مردة الشياطين"
+symbol: shield.lefthalf.filled
+name: "دعاء رد كيد الشياطين"
 translations:
   en:
-    name: "To ward off the plot of the rebellious devils"
-    checked: { name: "ea626283" }
+    name: "Against Devils’ Plots"
+    checked: { name: "b9e12129" }
 practices:
   - id: 1280101
     selection: { kind: dhikr, dhikr_id: 217 }

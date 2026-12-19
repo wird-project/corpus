@@ -1,10 +1,11 @@
 id: 9401
 book_item: 94
 picture: s-gold
+symbol: bird
 name: "دعاء كراهية الطيرة"
 translations:
   en:
-    name: "The scorn of ascribing things to evil omens"
+    name: "Bad Omens"
     checked: { name: "9624d8e8" }
 practices:
   - id: 940101

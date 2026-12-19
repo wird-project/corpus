@@ -1,11 +1,12 @@
 id: 9101
 book_item: 91
 picture: w-two-cups
-name: "الدعاء لمن أقرض عند القضاء"
+symbol: wallet.bifold
+name: "دعاء لمن أقرض عند القضاء"
 translations:
   en:
-    name: "To the debtor when his debt is settled"
-    checked: { name: "e935b435" }
+    name: "Repaying a Loan"
+    checked: { name: "d5371c03" }
 practices:
   - id: 910101
     selection: { kind: dhikr, dhikr_id: 179 }

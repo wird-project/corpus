@@ -1,11 +1,12 @@
 id: 3801
 book_item: 38
 picture: s-gold
-name: "الدعاء على العدو"
+symbol: flag.2.crossed
+name: "دعاء على العدو"
 translations:
   en:
-    name: "Against enemies"
-    checked: { name: "df48d949" }
+    name: "Praying Against Enemies"
+    checked: { name: "c1b303af" }
 practices:
   - id: 380101
     selection: { kind: dhikr, dhikr_id: 111 }

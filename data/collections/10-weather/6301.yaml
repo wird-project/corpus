@@ -1,11 +1,12 @@
 id: 6301
 book_item: 63
 picture: w-gentle-rain
-name: "من أدعية الاستسقاء"
+symbol: cloud
+name: "دعاء الاستسقاء"
 translations:
   en:
-    name: "For rain"
-    checked: { name: "362aeba0" }
+    name: "Praying for Rain"
+    checked: { name: "9f7c310b" }
 practices:
   - id: 630101
     selection: { kind: dhikr, dhikr_id: 147 }

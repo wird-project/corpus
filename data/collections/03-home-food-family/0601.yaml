@@ -1,10 +1,11 @@
 id: 601
 book_item: 6
 picture: o-jasmine
+symbol: toilet
 name: "دعاء دخول الخلاء"
 translations:
   en:
-    name: "Before entering the bathroom"
+    name: "Entering the Bathroom"
     checked: { name: "327d0d6f" }
 practices:
   - id: 1300205

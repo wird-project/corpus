@@ -1,10 +1,11 @@
 id: 701
 book_item: 7
 picture: the-spring
+symbol: sink
 name: "دعاء الخروج من الخلاء"
 translations:
   en:
-    name: "After leaving the bathroom"
+    name: "Leaving the Bathroom"
     checked: { name: "8ad2b432" }
 practices:
   - id: 70101

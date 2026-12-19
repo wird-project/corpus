@@ -1,11 +1,12 @@
 id: 5101
 book_item: 51
 picture: herb-garden
-name: "دعاء المريض الذي يئس من حياته"
+symbol: lifepreserver
+name: "دعاء من يئس من حياته"
 translations:
   en:
-    name: "When the sick have renounced all hope of life"
-    checked: { name: "4c99f16d" }
+    name: "Facing Death"
+    checked: { name: "75a4ab73" }
 practices:
   - id: 510101
     selection: { kind: dhikr, dhikr_id: 129 }

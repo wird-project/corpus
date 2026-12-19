@@ -1,11 +1,12 @@
 id: 801
 book_item: 8
 picture: the-spring
-name: "الذكر قبل الوضوء"
+symbol: hands.and.sparkles
+name: "ذكر قبل الوضوء"
 translations:
   en:
-    name: "Before ablution"
-    checked: { name: "2991c381" }
+    name: "Before Ablution"
+    checked: { name: "4df58018" }
 practices:
   - id: 80101
     selection: { kind: dhikr, dhikr_id: 11 }

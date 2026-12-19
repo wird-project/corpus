@@ -1,11 +1,12 @@
 id: 1001
 book_item: 10
 picture: dunes-before-the-sun
-name: "الذكر عند الخروج من المنزل"
+symbol: door.left.hand.open
+name: "ذكر الخروج من المنزل"
 translations:
   en:
-    name: "Remembrance when leaving the home"
-    checked: { name: "c7fcc3dd" }
+    name: "Leaving Home"
+    checked: { name: "bcd279e9" }
 practices:
   - id: 100101
     selection: { kind: dhikr, dhikr_id: 14 }

@@ -1,10 +1,11 @@
 id: 301
 book_item: 3
 picture: the-spring
+symbol: tag
 name: "دعاء لبس الثوب الجديد"
 translations:
   en:
-    name: "When wearing a new garment"
+    name: "Wearing New Clothes"
     checked: { name: "76422363" }
 practices:
   - id: 30101

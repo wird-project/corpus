@@ -1,11 +1,12 @@
 id: 12401
 book_item: 124
 picture: herb-garden
-name: "ما يفعل ويقول من أحس وجعاً في جسده"
+symbol: staroflife
+name: "دعاء من أحس وجعاً"
 translations:
   en:
-    name: "When feeling some pain in the body"
-    checked: { name: "60323ab5" }
+    name: "Feeling Pain"
+    checked: { name: "ee589a6d" }
 practices:
   - id: 1240101
     selection: { kind: dhikr, dhikr_id: 284 }

@@ -1,11 +1,12 @@
 id: 13003
 book_item: 118
 picture: open-plain
-name: "دعاء الوقوف على الصفا والمروة"
+symbol: mecca
+name: "دعاء الصفا والمروة"
 translations:
   en:
-    name: "When at Mount Safa and Mount Marwah"
-    checked: { name: "ba656dd0" }
+    name: "Safa and Marwah"
+    checked: { name: "33c3a95c" }
 practices:
   - id: 1300301
     selection: { kind: dhikr, dhikr_id: 273 }

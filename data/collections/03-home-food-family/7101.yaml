@@ -1,10 +1,11 @@
 id: 7101
 book_item: 71
 picture: bread-in-the-shade
+symbol: cup.and.heat.waves
 name: "دعاء الضيف لصاحب الطعام"
 translations:
   en:
-    name: "Of the guest for the host"
+    name: "Thanking the Host"
     checked: { name: "525ed515" }
 practices:
   - id: 710101

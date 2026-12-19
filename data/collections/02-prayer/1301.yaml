@@ -1,10 +1,11 @@
 id: 1301
 book_item: 13
 picture: dome-midday
+symbol: figure.walk.arrival
 name: "دعاء دخول المسجد"
 translations:
   en:
-    name: "Upon entering the mosque"
+    name: "Entering the Mosque"
     checked: { name: "20efd053" }
 practices:
   - id: 130101

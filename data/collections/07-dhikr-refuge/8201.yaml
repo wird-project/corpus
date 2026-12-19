@@ -1,10 +1,11 @@
 id: 8201
 book_item: 82
 picture: the-spring
+symbol: flame
 name: "دعاء الغضب"
 translations:
   en:
-    name: "When angry"
+    name: "Anger"
     checked: { name: "51af63ec" }
 practices:
   - id: 820101

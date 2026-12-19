@@ -1,10 +1,11 @@
 id: 2001
 book_item: 20
 picture: s-sky
+symbol: custom:figure.prayer.sit
 name: "دعاء الجلسة بين السجدتين"
 translations:
   en:
-    name: "Between the two prostrations"
+    name: "Between Prostrations"
     checked: { name: "c379f6cc" }
 practices:
   - id: 200101

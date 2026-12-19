@@ -1,11 +1,12 @@
 id: 9701
 book_item: 97
 picture: white-town
-name: "دعاء دخول القرية أو البلدة"
+symbol: mappin.and.ellipse
+name: "دعاء دخول البلدة"
 translations:
   en:
-    name: "Upon entering a town or village"
-    checked: { name: "3fda3da5" }
+    name: "Entering a Town"
+    checked: { name: "94c739b2" }
 practices:
   - id: 970101
     selection: { kind: dhikr, dhikr_id: 183 }

@@ -1,11 +1,19 @@
 id: 6801
 book_item: 68
 picture: w-dates-on-the-sill
-name: "الدعاء عند إفطار الصائم"
+symbol: waterbottle
+name: "دعاء الإفطار"
 translations:
   en:
-    name: "Upon breaking fast"
-    checked: { name: "5328586f" }
+    name: "Breaking the Fast"
+    checked: { name: "25773cb7" }
+schedule:
+  resets: daily
+  daily:
+    from: maghrib-5m
+    to: isha
+  yearly:
+    hijri_months: [ramadan]
 practices:
   - id: 680101
     selection: { kind: dhikr, dhikr_id: 154 }

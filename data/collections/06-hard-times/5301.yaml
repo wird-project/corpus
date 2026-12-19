@@ -1,10 +1,11 @@
 id: 5301
 book_item: 53
 picture: still-water
+symbol: burst
 name: "دعاء من أصيب بمصيبة"
 translations:
   en:
-    name: "For one afflicted by a calamity"
+    name: "Struck by Calamity"
     checked: { name: "e2134382" }
 practices:
   - id: 530101

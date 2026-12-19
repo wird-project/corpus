@@ -86,12 +86,12 @@ describe("the round trip: YAML → build → files", () => {
   test("each file records its language and release once", () => {
     using db = new Database(resolve(dir, "corpus-en.sqlite"), { readonly: true });
     expect(db.query("SELECT key, value FROM meta ORDER BY key").all()).toEqual([
-      { key: "format_version", value: "2" },
+      { key: "format_version", value: "3" },
       { key: "language", value: "en" },
       { key: "release", value: "7" },
       { key: "released", value: "2026-12-11" },
     ]);
-    expect(db.query("PRAGMA user_version").get()).toEqual({ user_version: 2 });
+    expect(db.query("PRAGMA user_version").get()).toEqual({ user_version: 3 });
   });
 
   test("a Program's picture is one the file lists, and the file refuses any other", () => {
@@ -102,18 +102,26 @@ describe("the round trip: YAML → build → files", () => {
     db.exec("ROLLBACK;");
   });
 
+  test("a Program names its symbol, an SF Symbol or one of the app's own", () => {
+    using db = new Database(resolve(dir, "corpus-ar.sqlite"), { readonly: true });
+    expect(db.query("SELECT id, symbol FROM program WHERE id IN (101, 1701) ORDER BY id").all()).toEqual([
+      { id: 101, symbol: "alarm" },
+      { id: 1701, symbol: "custom:figure.prayer.bow" },
+    ]);
+  });
+
   test("a language's strings JOIN onto the Arabic in the same file", () => {
     using db = new Database(resolve(dir, "corpus-en.sqlite"), { readonly: true });
     const row = db
       .query("SELECT p.name AS ar, t.name AS en FROM program p JOIN program_translation t ON t.program_id = p.id WHERE p.id = 101")
       .get() as { ar: string; en: string };
-    expect(row).toEqual({ ar: "أذكار الاستيقاظ من النوم", en: "Waking" });
+    expect(row).toEqual({ ar: "أذكار الاستيقاظ", en: "Waking" });
   });
 });
 
 describe("the manifest", () => {
   test("lists each language's file, with a hash and size that match it", async () => {
-    expect(manifest.format_version).toBe(2);
+    expect(manifest.format_version).toBe(3);
     expect(manifest.release).toBe(7);
     expect(manifest.files.map((f) => Object.keys(f))).toEqual([["name", "lang", "sha256", "bytes"], ["name", "lang", "sha256", "bytes"]]);
     expect(manifest.files.map((f) => [f.name, f.lang])).toEqual([

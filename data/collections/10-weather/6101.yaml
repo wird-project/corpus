@@ -1,10 +1,11 @@
 id: 6101
 book_item: 61
 picture: w-gentle-rain
+symbol: wind
 name: "دعاء الريح"
 translations:
   en:
-    name: "During a wind storm"
+    name: "Strong Wind"
     checked: { name: "61169742" }
 practices:
   - id: 610101

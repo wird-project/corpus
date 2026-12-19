@@ -1,11 +1,12 @@
 id: 7601
 book_item: 76
 picture: bread-in-the-shade
-name: "الدعاء عند رؤية باكورة الثمر"
+symbol: tree
+name: "دعاء رؤية باكورة الثمر"
 translations:
   en:
-    name: "Upon seeing the early or premature fruit"
-    checked: { name: "185c106d" }
+    name: "Seeing the First Fruits"
+    checked: { name: "38f9447d" }
 practices:
   - id: 760101
     selection: { kind: dhikr, dhikr_id: 165 }

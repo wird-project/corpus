@@ -1,10 +1,11 @@
 id: 1501
 book_item: 15
 picture: dome-sunset
+symbol: speaker.wave.2
 name: "أذكار الأذان"
 translations:
   en:
-    name: "Concerning the athan (the call to prayer)"
+    name: "Call to Prayer"
     checked: { name: "b0a41773" }
 practices:
   - id: 150101

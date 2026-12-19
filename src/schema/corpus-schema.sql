@@ -2,7 +2,7 @@
 -- language's file has these tables; a language other than Arabic adds its translation tables
 -- (translation-schema.sql).
 
-PRAGMA user_version = 2;
+PRAGMA user_version = 3;
 
 CREATE TABLE meta (
   key   TEXT PRIMARY KEY,
@@ -77,6 +77,7 @@ CREATE TABLE program (
   position      INTEGER NOT NULL,           -- order within its Collection
   book_item     INTEGER,                    -- the item's number in the book, when it has one
   picture       TEXT NOT NULL REFERENCES picture(name),
+  symbol        TEXT NOT NULL,              -- an SF Symbol's name, or custom: and the name of one the app draws
   name          TEXT,
   schedule      TEXT                        -- JSON, NULL for an occasional Program
 );

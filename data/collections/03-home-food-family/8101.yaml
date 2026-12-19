@@ -1,11 +1,12 @@
 id: 8101
 book_item: 81
 picture: the-walled-garden
-name: "الدعاء قبل إتيان الزوجة"
+symbol: curtains.closed
+name: "دعاء إتيان الزوجة"
 translations:
   en:
-    name: "Before sexual intercourse with the wife"
-    checked: { name: "4b2d64b9" }
+    name: "Before Intimacy"
+    checked: { name: "5ef64b2e" }
 practices:
   - id: 810101
     selection: { kind: dhikr, dhikr_id: 170 }

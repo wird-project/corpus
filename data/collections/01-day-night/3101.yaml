@@ -1,11 +1,12 @@
 id: 3101
 book_item: 31
 picture: w-lamp-still-burning
-name: "ما يفعل من رأى الرؤيا أو الحلم"
+symbol: moon.haze
+name: "الرؤيا والحلم"
 translations:
   en:
-    name: "Upon seeing a good dream or a bad dream"
-    checked: { name: "1439e381" }
+    name: "Good and Bad Dreams"
+    checked: { name: "40a32593" }
 practices:
   - id: 310101
     selection: { kind: dhikr, dhikr_id: 277 }

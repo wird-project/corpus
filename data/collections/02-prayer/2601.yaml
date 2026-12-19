@@ -1,11 +1,12 @@
 id: 2601
 book_item: 26
 picture: o-gorge
-name: "دعاء صلاة الاستخارة"
+symbol: signpost.right.and.left
+name: "دعاء الاستخارة"
 translations:
   en:
-    name: "For seeking guidance in forming a decision or choosing the proper course"
-    checked: { name: "d34940fc" }
+    name: "Seeking Guidance"
+    checked: { name: "7a234def" }
 practices:
   - id: 260101
     selection: { kind: dhikr, dhikr_id: 263 }

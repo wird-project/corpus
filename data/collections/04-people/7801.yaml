@@ -1,11 +1,12 @@
 id: 7801
 book_item: 78
 picture: w-two-cups
-name: "ما يقالُ للكافر إذا عطس فحمد الله"
+symbol: nose
+name: "دعاء للكافر إذا عطس"
 translations:
   en:
-    name: "When a disbeliever praises Allah after sneezing"
-    checked: { name: "0ee9d104" }
+    name: "A Non-Muslim Who Sneezes"
+    checked: { name: "ce017952" }
 practices:
   - id: 780101
     selection: { kind: dhikr, dhikr_id: 167 }

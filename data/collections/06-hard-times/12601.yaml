@@ -1,11 +1,12 @@
 id: 12601
 book_item: 126
 picture: still-water
-name: "ما يقال عند الفزع"
+symbol: exclamationmark.2
+name: "ذكر الفزع"
 translations:
   en:
-    name: "When startled"
-    checked: { name: "53f7a457" }
+    name: "Being Startled"
+    checked: { name: "8e484ee3" }
 practices:
   - id: 1260101
     selection: { kind: dhikr, dhikr_id: 215 }

@@ -1,10 +1,11 @@
 id: 4301
 book_item: 43
 picture: o-gorge
+symbol: figure.climbing
 name: "دعاء من استصعب عليه أمر"
 translations:
   en:
-    name: "For one whose affairs have become difficult"
+    name: "Facing a Difficulty"
     checked: { name: "a983318d" }
 practices:
   - id: 430101

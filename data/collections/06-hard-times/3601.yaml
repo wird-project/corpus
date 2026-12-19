@@ -1,10 +1,11 @@
 id: 3601
 book_item: 36
 picture: s-gold
+symbol: shield
 name: "دعاء لقاء العدو وذي السلطان"
 translations:
   en:
-    name: "Upon encountering an enemy or those of authority"
+    name: "Facing an Enemy or Ruler"
     checked: { name: "72b7d558" }
 practices:
   - id: 360101

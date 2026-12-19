@@ -1,11 +1,12 @@
 id: 6501
 book_item: 65
 picture: w-gentle-rain
-name: "الذكر بعد نزول المطر"
+symbol: cloud.sun.rain
+name: "ذكر بعد المطر"
 translations:
   en:
-    name: "After rainfall"
-    checked: { name: "4f86fff0" }
+    name: "After the Rain"
+    checked: { name: "1e250329" }
 practices:
   - id: 650101
     selection: { kind: dhikr, dhikr_id: 151 }

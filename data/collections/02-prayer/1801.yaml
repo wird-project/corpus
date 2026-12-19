@@ -1,10 +1,11 @@
 id: 1801
 book_item: 18
 picture: s-sky
+symbol: custom:figure.prayer.stand
 name: "دعاء الرفع من الركوع"
 translations:
   en:
-    name: "Upon rising from the bowing position"
+    name: "Rising from Bowing"
     checked: { name: "642b82ab" }
 practices:
   - id: 180101

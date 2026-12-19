@@ -1,16 +1,12 @@
 id: 2901
 book_item: 29
 picture: w-lamp-still-burning
-name: "الدعاء إذا تقلب ليلاً"
+symbol: lamp.table
+name: "دعاء التقلب ليلاً"
 translations:
   en:
-    name: "When tossing and turning during the night"
-    checked: { name: "48a16e0b" }
-schedule:
-  resets: daily
-  daily:
-    from: maghrib
-    to: fajr
+    name: "Restless at Night"
+    checked: { name: "48d40389" }
 practices:
   - id: 290101
     selection: { kind: dhikr, dhikr_id: 94 }

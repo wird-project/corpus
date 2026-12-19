@@ -1,11 +1,12 @@
 id: 4601
 book_item: 46
 picture: o-gorge
-name: "الدعاء حينما يقع مالا يرضاه أو غلب على أمره"
+symbol: hourglass
+name: "ذكر وقوع المكروه"
 translations:
   en:
-    name: "When stricken with a mishap or overtaken by an affair"
-    checked: { name: "f6b31cc6" }
+    name: "Facing a Setback"
+    checked: { name: "62a27965" }
 practices:
   - id: 460101
     selection: { kind: dhikr, dhikr_id: 123 }

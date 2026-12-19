@@ -1,11 +1,12 @@
 id: 5401
 book_item: 54
 picture: s-go
-name: "الدعاء عند إغماض الميت"
+symbol: eye.half.closed
+name: "دعاء إغماض الميت"
 translations:
   en:
-    name: "When closing the eyes of the deceased"
-    checked: { name: "51d23ed9" }
+    name: "Closing the Deceased’s Eyes"
+    checked: { name: "6fb2882f" }
 practices:
   - id: 540101
     selection: { kind: dhikr, dhikr_id: 133 }

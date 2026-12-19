@@ -1,11 +1,12 @@
 id: 7401
 book_item: 74
 picture: w-dates-on-the-sill
-name: "دعاء الصائم إذا حضر الطعام ولم يفطر"
+symbol: fork.knife
+name: "دعاء الصائم إذا حضر الطعام"
 translations:
   en:
-    name: "By one fasting when presented with food and does not break his fast"
-    checked: { name: "f9080cd0" }
+    name: "Invited While Fasting"
+    checked: { name: "790ced33" }
 practices:
   - id: 740101
     selection: { kind: dhikr, dhikr_id: 163 }

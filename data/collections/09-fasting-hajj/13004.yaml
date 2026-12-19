@@ -1,11 +1,12 @@
 id: 13004
 book_item: 121
 picture: open-plain
-name: "التكبير عند رمي الجمار مع كل حصاة"
+symbol: mecca
+name: "التكبير عند رمي الجمار"
 translations:
   en:
-    name: "Takbir when throwing each pebble at the Jamarat"
-    checked: { name: "8aef07a6" }
+    name: "Stoning the Pillars"
+    checked: { name: "cb5ddc79" }
 practices:
   - id: 1300401
     selection: { kind: dhikr, dhikr_id: 210 }

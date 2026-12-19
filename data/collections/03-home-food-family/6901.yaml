@@ -1,11 +1,12 @@
 id: 6901
 book_item: 69
 picture: bread-in-the-shade
-name: "الدعاء قبل الطعام"
+symbol: fork.knife
+name: "دعاء قبل الطعام"
 translations:
   en:
-    name: "Before eating"
-    checked: { name: "4b167cb3" }
+    name: "Before Eating"
+    checked: { name: "d733d16d" }
 practices:
   - id: 690101
     selection: { kind: dhikr, dhikr_id: 156 }

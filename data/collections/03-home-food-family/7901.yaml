@@ -1,11 +1,12 @@
 id: 7901
 book_item: 79
 picture: hillside-in-flower
-name: "الدعاء للمتزوج"
+symbol: figure.2.left.holdinghands
+name: "دعاء للمتزوج"
 translations:
   en:
-    name: "To the newlywed"
-    checked: { name: "1afe85ae" }
+    name: "Congratulating a Newlywed"
+    checked: { name: "aad08a3e" }
 practices:
   - id: 790101
     selection: { kind: dhikr, dhikr_id: 168 }

@@ -1,10 +1,11 @@
 id: 2101
 book_item: 21
 picture: s-sky
+symbol: custom:figure.prayer.prostrate
 name: "دعاء سجود التلاوة"
 translations:
   en:
-    name: "When prostrating due to recitation of the Quran"
+    name: "Prostration of Recitation"
     checked: { name: "173496ab" }
 practices:
   - id: 210101

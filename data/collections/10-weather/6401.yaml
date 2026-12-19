@@ -1,11 +1,12 @@
 id: 6401
 book_item: 64
 picture: w-gentle-rain
-name: "الدعاء إذا رأى المطر"
+symbol: cloud.rain
+name: "دعاء رؤية المطر"
 translations:
   en:
-    name: "When it rains"
-    checked: { name: "2a01a947" }
+    name: "Seeing Rain"
+    checked: { name: "24c8bd25" }
 practices:
   - id: 640101
     selection: { kind: dhikr, dhikr_id: 150 }

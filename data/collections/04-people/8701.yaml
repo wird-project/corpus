@@ -1,11 +1,12 @@
 id: 8701
 book_item: 87
 picture: w-two-cups
-name: "الدعاء لمن صنع إليك معروفاً"
+symbol: gift
+name: "دعاء لمن صنع إليك معروفاً"
 translations:
   en:
-    name: "To one who does you a favour"
-    checked: { name: "0f1fa089" }
+    name: "Thanking for a Favour"
+    checked: { name: "9d5b9ba6" }
 practices:
   - id: 870101
     selection: { kind: dhikr, dhikr_id: 176 }

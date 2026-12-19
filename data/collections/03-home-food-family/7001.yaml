@@ -1,11 +1,12 @@
 id: 7001
 book_item: 70
 picture: bread-in-the-shade
-name: "الدعاء عند الفراغ من الطعام"
+symbol: fork.knife.circle
+name: "دعاء بعد الطعام"
 translations:
   en:
-    name: "Upon completing the meal"
-    checked: { name: "6b795a30" }
+    name: "After Eating"
+    checked: { name: "9710c37d" }
 practices:
   - id: 700101
     selection: { kind: dhikr, dhikr_id: 158 }

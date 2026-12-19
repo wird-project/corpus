@@ -1,15 +1,16 @@
 id: 101
 picture: orchard-in-dew
-name: "أذكار الاستيقاظ من النوم"
+symbol: alarm
+name: "أذكار الاستيقاظ"
 translations:
   en:
     name: "Waking"
-    checked: { name: "3722fbda" }
+    checked: { name: "141d2681" }
 schedule:
   resets: daily
   daily:
     from: fajr
-    to: sunrise
+    to: dhuhr
 practices:
   - id: 10101
     selection: { kind: dhikr, dhikr_id: 1 }

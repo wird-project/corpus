@@ -1,10 +1,11 @@
 id: 9201
 book_item: 92
 picture: s-gold
+symbol: notequal.circle
 name: "دعاء الخوف من الشرك"
 translations:
   en:
-    name: "For fear of shirk"
+    name: "Fear of Shirk"
     checked: { name: "f06dc4d2" }
 practices:
   - id: 920101

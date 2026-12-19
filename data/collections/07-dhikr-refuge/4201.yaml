@@ -1,10 +1,11 @@
 id: 4201
 book_item: 42
 picture: s-sky
+symbol: ear
 name: "دعاء الوسوسة في الصلاة والقراءة"
 translations:
   en:
-    name: "For one afflicted by whisperings in prayer or recitation"
+    name: "Whispers in Prayer"
     checked: { name: "c54e1882" }
 practices:
   - id: 420101

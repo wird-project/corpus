@@ -1,11 +1,12 @@
 id: 7201
 book_item: 72
 picture: bread-in-the-shade
-name: "الدعاء إذا أراد الطعام أو الشراب"
+symbol: waterbottle
+name: "دعاء لمن أطعمك أو سقاك"
 translations:
   en:
-    name: "To one who intends to give food or drink"
-    checked: { name: "c8105976" }
+    name: "Given Food or Drink"
+    checked: { name: "cf6dac6c" }
 practices:
   - id: 720101
     selection: { kind: dhikr, dhikr_id: 161 }

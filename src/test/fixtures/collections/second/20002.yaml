@@ -1,6 +1,7 @@
 id: 20002
 book_item: 7
 picture: the-spring
+symbol: sun.max
 name: "البرنامج الثاني"
 schedule:
   resets: daily

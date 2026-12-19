@@ -1,11 +1,12 @@
 id: 5601
 book_item: 56
 picture: s-go
-name: "الدعاء للفرط في الصلاة عليه"
+symbol: heart
+name: "دعاء صلاة الجنازة على الطفل"
 translations:
   en:
-    name: "When the deceased is a child, during the funeral prayer"
-    checked: { name: "2eaccd10" }
+    name: "Funeral Prayer for a Child"
+    checked: { name: "b4018188" }
 practices:
   - id: 560101
     selection: { kind: dhikr, dhikr_id: 138 }

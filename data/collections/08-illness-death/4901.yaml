@@ -1,11 +1,12 @@
 id: 4901
 book_item: 49
 picture: herb-garden
-name: "الدعاء للمريض في عيادته"
+symbol: bandage
+name: "دعاء عيادة المريض"
 translations:
   en:
-    name: "When visiting the sick"
-    checked: { name: "4b47999f" }
+    name: "Visiting the Sick"
+    checked: { name: "0ff54d7b" }
 practices:
   - id: 490101
     selection: { kind: dhikr, dhikr_id: 126 }

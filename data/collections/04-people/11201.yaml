@@ -1,11 +1,12 @@
 id: 11201
 book_item: 112
 picture: w-two-cups
-name: "الدعاء لمن سببته"
+symbol: exclamationmark.bubble
+name: "دعاء لمن سببته"
 translations:
   en:
-    name: "For one you have insulted"
-    checked: { name: "ad890f31" }
+    name: "After Insulting Someone"
+    checked: { name: "ccfae50c" }
 practices:
   - id: 1120101
     selection: { kind: dhikr, dhikr_id: 203 }

@@ -1,10 +1,11 @@
 id: 13002
 book_item: 14
 picture: dome-midday
+symbol: figure.walk.departure
 name: "دعاء الخروج من المسجد"
 translations:
   en:
-    name: "Upon leaving the mosque"
+    name: "Leaving the Mosque"
     checked: { name: "60721513" }
 practices:
   - id: 1300201

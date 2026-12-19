@@ -1,11 +1,12 @@
 id: 4801
 book_item: 48
 picture: the-walled-garden
-name: "ما يعوذ به الأولاد"
+symbol: figure.child.shield
+name: "تعويذ الأولاد"
 translations:
   en:
-    name: "Placing children under Allah’s protection"
-    checked: { name: "85319f4b" }
+    name: "Protecting Children"
+    checked: { name: "cd98b831" }
 practices:
   - id: 480101
     selection: { kind: dhikr, dhikr_id: 125 }

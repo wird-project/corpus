@@ -1,11 +1,12 @@
 id: 9001
 book_item: 90
 picture: w-two-cups
-name: "الدعاء لمن عرض عليك ماله"
+symbol: banknote
+name: "دعاء لمن عرض عليك ماله"
 translations:
   en:
-    name: "To one who has offered you some of his wealth"
-    checked: { name: "b4d759ba" }
+    name: "An Offer of Wealth"
+    checked: { name: "2d75de30" }
 practices:
   - id: 900101
     selection: { kind: dhikr, dhikr_id: 178 }

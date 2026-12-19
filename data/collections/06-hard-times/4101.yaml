@@ -1,11 +1,12 @@
 id: 4101
 book_item: 41
 picture: o-gorge
-name: "الدعاء قضاء الدين"
+symbol: scalemass
+name: "دعاء قضاء الدين"
 translations:
   en:
-    name: "Settling a debt"
-    checked: { name: "1a1db625" }
+    name: "Paying Off a Debt"
+    checked: { name: "250f93a4" }
 practices:
   - id: 410101
     selection: { kind: dhikr, dhikr_id: 115 }

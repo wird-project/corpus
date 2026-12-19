@@ -1,11 +1,12 @@
 id: 1101
 book_item: 11
 picture: lamps-in-the-courtyard
-name: "الذكر عند الدخول المنزل"
+symbol: door.left.hand.closed
+name: "ذكر دخول المنزل"
 translations:
   en:
-    name: "Remembrance upon entering the home"
-    checked: { name: "2de5ee9a" }
+    name: "Entering Home"
+    checked: { name: "447e8d3f" }
 practices:
   - id: 110101
     selection: { kind: dhikr, dhikr_id: 16 }

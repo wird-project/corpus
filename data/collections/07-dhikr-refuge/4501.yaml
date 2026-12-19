@@ -1,10 +1,11 @@
 id: 4501
 book_item: 45
 picture: s-gold
+symbol: shield
 name: "دعاء طرد الشيطان ووساوسه"
 translations:
   en:
-    name: "For expelling the devil and his whisperings"
+    name: "Warding Off Satan"
     checked: { name: "155ac018" }
 practices:
   - id: 450101

@@ -1,11 +1,12 @@
 id: 2401
 book_item: 24
 picture: s-sky
-name: "الدعاء بعد التشهد الأخير وقبل السلام"
+symbol: custom:figure.prayer.sit.point.up
+name: "دعاء قبل السلام"
 translations:
   en:
-    name: "After the last tashahhud and before salam"
-    checked: { name: "28743fcb" }
+    name: "Before Ending the Prayer"
+    checked: { name: "05798b0c" }
 practices:
   - id: 240101
     selection: { kind: dhikr, dhikr_id: 49 }

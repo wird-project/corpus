@@ -1,10 +1,11 @@
 id: 10101
 book_item: 101
 picture: white-town
+symbol: figure.wave
 name: "دعاء المقيم للمسافر"
 translations:
   en:
-    name: "Supplication of the resident for the traveller"
+    name: "Farewell to a Traveller"
     checked: { name: "7f26c7a3" }
 practices:
   - id: 1010101

@@ -1,10 +1,11 @@
 id: 7701
 book_item: 77
 picture: w-two-cups
+symbol: nose
 name: "دعاء العطاس"
 translations:
   en:
-    name: "Upon sneezing"
+    name: "Sneezing"
     checked: { name: "c5e9dd0c" }
 practices:
   - id: 770101

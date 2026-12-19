@@ -1,11 +1,12 @@
 id: 8401
 book_item: 84
 picture: w-two-cups
-name: "ما يقال في المجلس"
+symbol: person.3
+name: "ذكر المجلس"
 translations:
   en:
-    name: "At a sitting or gathering"
-    checked: { name: "a36c3502" }
+    name: "In a Gathering"
+    checked: { name: "2878765b" }
 practices:
   - id: 840101
     selection: { kind: dhikr, dhikr_id: 282 }

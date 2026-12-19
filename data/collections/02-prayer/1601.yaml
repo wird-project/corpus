@@ -1,10 +1,11 @@
 id: 1601
 book_item: 16
 picture: s-sky
+symbol: play
 name: "دعاء الاستفتاح"
 translations:
   en:
-    name: "At the start of the prayer (after takbeer)"
+    name: "Opening the Prayer"
     checked: { name: "a94c292a" }
 practices:
   - id: 160101

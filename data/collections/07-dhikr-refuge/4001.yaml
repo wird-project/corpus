@@ -1,10 +1,11 @@
 id: 4001
 book_item: 40
 picture: o-gorge
+symbol: brain.head.profile
 name: "دعاء من أصابه شك في الإيمان"
 translations:
   en:
-    name: "For one afflicted with doubt in his faith"
+    name: "Doubts in Faith"
     checked: { name: "82efe661" }
 practices:
   - id: 400101

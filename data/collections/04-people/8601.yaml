@@ -1,11 +1,12 @@
 id: 8601
 book_item: 86
 picture: w-two-cups
-name: "الدعاء لمن قال غفر الله لك"
+symbol: arrowshape.turn.up.backward
+name: "دعاء لمن قال غفر الله لك"
 translations:
   en:
-    name: "Returning a supplication of forgiveness"
-    checked: { name: "df066f45" }
+    name: "Reply to “Allah Forgive You”"
+    checked: { name: "2e4e50c8" }
 practices:
   - id: 860101
     selection: { kind: dhikr, dhikr_id: 175 }

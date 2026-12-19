@@ -1,11 +1,12 @@
 id: 9501
 book_item: 95
 picture: dunes-before-the-sun
-name: "دعاء ركوب الدابة أو ما يقوم مقامها"
+symbol: car
+name: "دعاء الركوب"
 translations:
   en:
-    name: "When mounting an animal or any means of transport"
-    checked: { name: "33eaf425" }
+    name: "Boarding a Vehicle"
+    checked: { name: "b603f249" }
 practices:
   - id: 950101
     selection: { kind: dhikr, dhikr_id: 265 }

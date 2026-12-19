@@ -1,10 +1,11 @@
 id: 9801
 book_item: 98
 picture: white-town
+symbol: basket
 name: "دعاء دخول السوق"
 translations:
   en:
-    name: "When entering the market"
+    name: "Entering the Market"
     checked: { name: "f0c2e0cd" }
 practices:
   - id: 980101

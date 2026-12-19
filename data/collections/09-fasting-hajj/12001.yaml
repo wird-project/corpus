@@ -1,11 +1,12 @@
 id: 12001
 book_item: 120
 picture: open-plain
-name: "الذكر عند المشعر الحرام"
+symbol: mecca
+name: "ذكر المشعر الحرام"
 translations:
   en:
-    name: "Remembrance at Muzdalifa"
-    checked: { name: "7a03ed4d" }
+    name: "At Muzdalifah"
+    checked: { name: "fbeca45d" }
 practices:
   - id: 1200101
     selection: { kind: dhikr, dhikr_id: 209 }

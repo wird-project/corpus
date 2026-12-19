@@ -1,11 +1,12 @@
 id: 3301
 book_item: 33
 picture: crescent-over-palms
-name: "الذكر عقب السلام من الوتر"
+symbol: moon.haze
+name: "ذكر بعد الوتر"
 translations:
   en:
-    name: "Immediately after salam of the witr prayer"
-    checked: { name: "feed2bf9" }
+    name: "After Witr"
+    checked: { name: "2cb179cc" }
 schedule:
   resets: daily
   daily:

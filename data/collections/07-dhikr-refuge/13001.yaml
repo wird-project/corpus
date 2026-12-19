@@ -1,11 +1,17 @@
 id: 13001
 book_item: 130
 picture: hillside-in-flower
-name: "من فضل التسبيح والتحميد ، والتهليل ، والتكبير"
+symbol: circle.dotted
+name: "أذكار التسبيح"
 translations:
   en:
-    name: "Excellence of Tasbih, Tahmid, Tahlil, and Takbir"
-    checked: { name: "6dd14c3d" }
+    name: "Glorifying Allah"
+    checked: { name: "140a1d5d" }
+schedule:
+  resets: daily
+  daily:
+    from: maghrib
+    to: maghrib
 practices:
   - id: 1300101
     selection: { kind: dhikr, dhikr_id: 286 }

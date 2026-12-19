@@ -1,11 +1,17 @@
 id: 12901
 book_item: 129
 picture: washed-land
+symbol: arrow.uturn.backward
 name: "الاستغفار والتوبة"
 translations:
   en:
-    name: "Seeking forgiveness and repentance"
+    name: "Seeking Forgiveness"
     checked: { name: "95316a17" }
+schedule:
+  resets: daily
+  daily:
+    from: maghrib
+    to: maghrib
 practices:
   - id: 1290101
     selection: { kind: dhikr, dhikr_id: 244 }

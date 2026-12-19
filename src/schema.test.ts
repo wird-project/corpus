@@ -1,7 +1,7 @@
 import { describe, expect, test } from "bun:test";
 import { HadithFile, LanguagesFile, parseDhikrFile, PicturesFile, ProgramFile, publishedLanguages, scheduleError } from "./schema";
 
-const program = (selection: Record<string, unknown>) => ({ id: 1, picture: "p", name: "n", practices: [{ id: 1, selection, goal: null, proof: [] }] });
+const program = (selection: Record<string, unknown>) => ({ id: 1, picture: "p", symbol: "s", name: "n", practices: [{ id: 1, selection, goal: null, proof: [] }] });
 const selection = (s: Record<string, unknown>) => ProgramFile.parse(program(s)).practices[0]!.selection;
 const messages = (r: { error?: { issues: { message: string }[] } }) => r.error?.issues.map((i) => i.message) ?? [];
 
@@ -83,7 +83,7 @@ describe("dhikr variant", () => {
 describe("an occasional Program", () => {
   const scheduled = (schedule?: Record<string, unknown>) => ({
     id: 1,
-    picture: "p",
+    picture: "p", symbol: "s",
     name: "n",
     ...(schedule === undefined ? {} : { schedule }),
     practices: [{ id: 1, selection: { kind: "dhikr", dhikr_id: 1 }, goal: null, proof: [] }],
@@ -149,6 +149,22 @@ describe("pictures.yaml", () => {
   test("a Program with no picture is an issue", () => {
     const { picture: _, ...without } = program({ kind: "dhikr", dhikr_id: 1 });
     expect(messages(ProgramFile.safeParse(without))).toEqual([expect.stringContaining("names its picture")]);
+  });
+});
+
+describe("a Program's symbol", () => {
+  const parse = (symbol: unknown) => messages(ProgramFile.safeParse({ ...program({ kind: "dhikr", dhikr_id: 1 }), symbol }));
+
+  test("is an SF Symbol's name, or custom: and the name of one of the app's own", () => {
+    for (const good of ["sun.max", "figure.2.left.holdinghands", "exclamationmark.2", "custom:figure.prayer.bow", "custom:salawat"]) expect(parse(good)).toEqual([]);
+    for (const bad of ["", "Sun.max", "sun max", "sun..max", ".sun", "sun.", "app:sun", "custom:", "custom:Sun", "sun-max"]) {
+      expect(parse(bad)).toEqual([expect.stringContaining("a symbol's name")]);
+    }
+  });
+
+  test("a Program with no symbol is an issue", () => {
+    const { symbol: _, ...without } = program({ kind: "dhikr", dhikr_id: 1 });
+    expect(messages(ProgramFile.safeParse(without))).toEqual([expect.stringContaining("names its symbol")]);
   });
 });
 

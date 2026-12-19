@@ -1,10 +1,11 @@
 id: 1901
 book_item: 19
 picture: s-sky
+symbol: custom:figure.prayer.prostrate
 name: "دعاء السجود"
 translations:
   en:
-    name: "While prostrating"
+    name: "Prostrating in Prayer"
     checked: { name: "641235e9" }
 practices:
   - id: 190101

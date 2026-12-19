@@ -295,6 +295,10 @@ export const ProgramFile = z.strictObject({
   id: z.number().int().positive(),
   book_item: z.number().int().positive().optional(),
   picture: z.string({ error: "a Program names its picture, one of those in data/pictures.yaml" }),
+  /** An SF Symbol's exact name, or custom: and the name of a symbol the app draws itself. Only the shape is checked here. */
+  symbol: z
+    .string({ error: "a Program names its symbol: an SF Symbol, or custom: and one of the app's own" })
+    .regex(/^(custom:)?[a-z0-9]+(\.[a-z0-9]+)*$/, "a symbol's name is lowercase words joined by dots, such as sun.max, with custom: before one of the app's own"),
   name: arabic,
   translations: translations(z.strictObject({ name: filled.optional() })),
   schedule: Schedule.optional(),

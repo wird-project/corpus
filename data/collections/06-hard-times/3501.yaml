@@ -1,10 +1,11 @@
 id: 3501
 book_item: 35
 picture: still-water
+symbol: tornado
 name: "دعاء الكرب"
 translations:
   en:
-    name: "For one in distress"
+    name: "Distress"
     checked: { name: "50e217ee" }
 practices:
   - id: 350101

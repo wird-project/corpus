@@ -1,11 +1,12 @@
 id: 10901
 book_item: 109
 picture: w-two-cups
-name: "كيف يرد السلام على الكافر إذا سلم"
+symbol: hand.wave
+name: "رد السلام على الكافر"
 translations:
   en:
-    name: "Returning a greeting to a disbeliever"
-    checked: { name: "3004b66e" }
+    name: "Greeted by a Non-Muslim"
+    checked: { name: "64541591" }
 practices:
   - id: 1090101
     selection: { kind: dhikr, dhikr_id: 272 }

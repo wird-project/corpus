@@ -1,16 +1,12 @@
 id: 10301
 book_item: 103
 picture: dunes-before-the-sun
-name: "دعاء المسافر إذا أسحر"
+symbol: moon.road.lanes
+name: "دعاء المسافر في السحر"
 translations:
   en:
-    name: "Prayer of the traveller as dawn approaches"
-    checked: { name: "67970059" }
-schedule:
-  resets: daily
-  daily:
-    from: last_third_of_night
-    to: fajr
+    name: "Before Dawn on a Journey"
+    checked: { name: "6f1e4699" }
 practices:
   - id: 1030101
     selection: { kind: dhikr, dhikr_id: 190 }

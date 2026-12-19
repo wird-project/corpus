@@ -1,11 +1,12 @@
 id: 5501
 book_item: 55
 picture: s-go
-name: "الدعاء للميت في الصلاة عليه"
+symbol: person.3.sequence
+name: "دعاء صلاة الجنازة"
 translations:
   en:
-    name: "For the deceased at the funeral prayer"
-    checked: { name: "f1448a7c" }
+    name: "Funeral Prayer"
+    checked: { name: "5ac5743e" }
 practices:
   - id: 550101
     selection: { kind: dhikr, dhikr_id: 134 }

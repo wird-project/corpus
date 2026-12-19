@@ -1,11 +1,12 @@
 id: 11901
 book_item: 119
 picture: open-plain
-name: "الدعاء يوم عرفة"
+symbol: mecca
+name: "دعاء يوم عرفة"
 translations:
   en:
-    name: "The Day of 'Arafah"
-    checked: { name: "d6f36480" }
+    name: "Day of Arafah"
+    checked: { name: "cae03c97" }
 schedule:
   resets: yearly
   daily:

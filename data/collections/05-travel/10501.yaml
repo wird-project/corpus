@@ -1,11 +1,12 @@
 id: 10501
 book_item: 105
 picture: lamps-in-the-courtyard
-name: "ذكر الرجوع من السفر"
+symbol: point.bottomleft.forward.to.arrow.triangle.uturn.scurvepath
+name: "ذكر طريق الرجوع"
 translations:
   en:
-    name: "While returning from travel"
-    checked: { name: "a4df5b0f" }
+    name: "On the Way Home"
+    checked: { name: "1e58ba75" }
 practices:
   - id: 1050101
     selection: { kind: dhikr, dhikr_id: 269 }

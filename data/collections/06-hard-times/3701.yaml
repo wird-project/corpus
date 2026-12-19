@@ -1,10 +1,11 @@
 id: 3701
 book_item: 37
 picture: s-gold
+symbol: building.columns
 name: "دعاء من خاف ظلم السلطان"
 translations:
   en:
-    name: "For one afraid of the ruler's injustice"
+    name: "Fear of an Unjust Ruler"
     checked: { name: "acfd32e7" }
 practices:
   - id: 370101

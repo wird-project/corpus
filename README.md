@@ -32,6 +32,7 @@ The build writes `corpus-<lang>.sqlite` for each language `languages.yaml` marks
 
 1. Open a pull request that changes files under `data/`.
    A new picture goes into the app first, under its name, then into `data/pictures.yaml`. A picture's name never changes.
+   A Program's `symbol` is an SF Symbol's exact name that iOS 27 has, or `custom:` and the name of a symbol the app draws itself, which goes into the app first.
 2. CI runs the tests and checks the build against the latest release.
 3. A maintainer merges it into `main`.
 4. When `main` is ready to ship, a maintainer runs the release workflow by hand (Actions → release → Run workflow, or `gh workflow run release`). It builds release N, one more than the latest, and publishes its files and `corpus-manifest.json`. The app downloads the newest compatible release.

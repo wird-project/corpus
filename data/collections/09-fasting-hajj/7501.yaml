@@ -1,11 +1,12 @@
 id: 7501
 book_item: 75
 picture: w-dates-on-the-sill
-name: "ما يقول الصائم إذا سابه أحد"
+symbol: hand.raised
+name: "ذكر الصائم إذا سابه أحد"
 translations:
   en:
-    name: "When insulted while fasting"
-    checked: { name: "51554576" }
+    name: "Insulted While Fasting"
+    checked: { name: "3ccfed2a" }
 practices:
   - id: 750101
     selection: { kind: dhikr, dhikr_id: 164 }

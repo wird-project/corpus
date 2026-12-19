@@ -1,11 +1,12 @@
 id: 10401
 book_item: 104
 picture: lamps-in-the-courtyard
-name: "الدعاء إذا نزل منزلا في سفر أو غيره"
+symbol: house
+name: "دعاء نزول المنزل"
 translations:
   en:
-    name: "Stopping or lodging somewhere in travel and otherwise"
-    checked: { name: "ad375df6" }
+    name: "Stopping at a Place"
+    checked: { name: "492cf968" }
 practices:
   - id: 1040101
     selection: { kind: dhikr, dhikr_id: 191 }

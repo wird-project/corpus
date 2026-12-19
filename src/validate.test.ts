@@ -11,7 +11,7 @@ describe("a Program's schedule", () => {
   const program = (id: number, schedule?: Record<string, unknown>) => ({
     ...ProgramFile.parse({
       id,
-      picture: "p",
+      picture: "p", symbol: "s",
       name: "n",
       ...(schedule === undefined ? {} : { schedule }),
       practices: [],
@@ -36,7 +36,7 @@ describe("a Practice's dhikr", () => {
     collections: [{
       slug: "test",
       meta: { id: 1, colour: "henna", programs: [1] },
-      programs: [{ id: 1, picture: "p", name: "n", practices: [{ id: 1, selection: { kind: "dhikr", dhikr_id }, goal: null, proof: [] }], file: "collections/test/1.yaml", slug: "test" }],
+      programs: [{ id: 1, picture: "p", symbol: "s", name: "n", practices: [{ id: 1, selection: { kind: "dhikr", dhikr_id }, goal: null, proof: [] }], file: "collections/test/1.yaml", slug: "test" }],
     }],
   });
 
@@ -51,7 +51,7 @@ describe("a Practice's dhikr", () => {
 
 describe("a Program's picture", () => {
   test("one that pictures.yaml does not list is an error naming the Program's file", () => {
-    const program = { id: 1, picture: "q", name: "n", practices: [], file: "collections/test/1.yaml", slug: "test" };
+    const program = { id: 1, picture: "q", symbol: "s", name: "n", practices: [], file: "collections/test/1.yaml", slug: "test" };
     const collections = [{ slug: "test", meta: { id: 1, colour: "henna" as const, programs: [1] }, programs: [program] }];
     expect(validate({ ...empty, collections })).toEqual([{ level: "error", file: "collections/test/1.yaml", message: "picture q is not in data/pictures.yaml" }]);
   });

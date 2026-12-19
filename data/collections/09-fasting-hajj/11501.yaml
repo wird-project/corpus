@@ -1,11 +1,12 @@
 id: 11501
 book_item: 115
 picture: open-plain
-name: "كيف يلبي المحرم في الحج أو العمرة"
+symbol: person.wave.2
+name: "التلبية"
 translations:
   en:
-    name: "The Talbiya for the one doing Hajj or 'Umrah"
-    checked: { name: "eb547f96" }
+    name: "Talbiyah"
+    checked: { name: "14dc2054" }
 practices:
   - id: 1150101
     selection: { kind: dhikr, dhikr_id: 206 }

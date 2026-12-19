@@ -1,11 +1,12 @@
 id: 501
 book_item: 5
 picture: o-jasmine
-name: "ما يقول إذا وضع الثوب"
+symbol: hanger
+name: "ذكر خلع الثوب"
 translations:
   en:
-    name: "Before undressing"
-    checked: { name: "78ee255d" }
+    name: "Undressing"
+    checked: { name: "8c337686" }
 practices:
   - id: 50101
     selection: { kind: dhikr, dhikr_id: 8 }

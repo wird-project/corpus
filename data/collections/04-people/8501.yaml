@@ -1,10 +1,11 @@
 id: 8501
 book_item: 85
 picture: w-two-cups
+symbol: microphone.dynamic.on.stand
 name: "كفارة المجلس"
 translations:
   en:
-    name: "For the expiation of sins, said at the conclusion of a sitting or gathering"
+    name: "Closing a Gathering"
     checked: { name: "554d9dd5" }
 practices:
   - id: 850101

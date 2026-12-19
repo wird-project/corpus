@@ -1,11 +1,12 @@
 id: 12501
 book_item: 125
 picture: the-walled-garden
-name: "ما يقول من خشي أن يصيب شيئاً بعينه"
+symbol: eye.trianglebadge.exclamationmark
+name: "دعاء من خشي أن يصيب بعينه"
 translations:
   en:
-    name: "When in fear of afflicting something with an (evil) eye from oneself"
-    checked: { name: "637e139d" }
+    name: "Admiring Something"
+    checked: { name: "ae9ef174" }
 practices:
   - id: 1250101
     selection: { kind: dhikr, dhikr_id: 274 }

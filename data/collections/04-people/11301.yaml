@@ -1,11 +1,12 @@
 id: 11301
 book_item: 113
 picture: w-two-cups
-name: "ما يقول المسلم إذا مدح المسلم"
+symbol: laurel.leading.laurel.trailing
+name: "ذكر المادح"
 translations:
   en:
-    name: "The etiquette of praising a fellow Muslim"
-    checked: { name: "b1aca21d" }
+    name: "Praising Someone"
+    checked: { name: "ff0fa755" }
 practices:
   - id: 1130101
     selection: { kind: dhikr, dhikr_id: 204 }

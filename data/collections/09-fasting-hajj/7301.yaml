@@ -1,11 +1,12 @@
 id: 7301
 book_item: 73
 picture: w-dates-on-the-sill
-name: "الدعاء إذا أفطر عند أهل بيت"
+symbol: house.lodge
+name: "دعاء من أفطر عند قوم"
 translations:
   en:
-    name: "When breaking fast in someone’s home"
-    checked: { name: "5260beec" }
+    name: "Breaking Fast as a Guest"
+    checked: { name: "d87ba8cb" }
 practices:
   - id: 730101
     selection: { kind: dhikr, dhikr_id: 162 }

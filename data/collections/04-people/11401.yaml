@@ -1,11 +1,12 @@
 id: 11401
 book_item: 114
 picture: w-two-cups
-name: "ما يقول المسلم إذا زكي"
+symbol: rosette
+name: "دعاء الممدوح"
 translations:
   en:
-    name: "For the one that have been praised"
-    checked: { name: "5e460b38" }
+    name: "Being Praised"
+    checked: { name: "4acc53fd" }
 practices:
   - id: 1140101
     selection: { kind: dhikr, dhikr_id: 205 }

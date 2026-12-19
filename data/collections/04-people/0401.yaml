@@ -1,11 +1,12 @@
 id: 401
 book_item: 4
 picture: the-spring
-name: "الدعاء لمن لبس ثوباً جديداً"
+symbol: jacket
+name: "دعاء لمن لبس ثوباً جديداً"
 translations:
   en:
-    name: "To someone wearing a new garment"
-    checked: { name: "b335cbba" }
+    name: "Someone in New Clothes"
+    checked: { name: "6332266f" }
 practices:
   - id: 40101
     selection: { kind: dhikr, dhikr_id: 6 }

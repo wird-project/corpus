@@ -1,10 +1,11 @@
 id: 5901
 book_item: 59
 picture: s-go
+symbol: hand.raised.palm.facing
 name: "دعاء بعد دفن الميت"
 translations:
   en:
-    name: "After burying the deceased"
+    name: "After the Burial"
     checked: { name: "d431e981" }
 practices:
   - id: 590101

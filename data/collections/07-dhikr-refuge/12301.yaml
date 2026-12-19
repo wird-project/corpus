@@ -1,11 +1,12 @@
 id: 12301
 book_item: 123
 picture: hillside-in-flower
-name: "ما يفعل من أتاه أمر يسره"
+symbol: custom:figure.prayer.prostrate
+name: "سجود الشكر"
 translations:
   en:
-    name: "Upon receiving pleasant news"
-    checked: { name: "b7714649" }
+    name: "Prostration of Thanks"
+    checked: { name: "a66d4424" }
 practices:
   - id: 1230101
     selection: { kind: dhikr, dhikr_id: 213 }

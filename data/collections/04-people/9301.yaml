@@ -1,11 +1,12 @@
 id: 9301
 book_item: 93
 picture: w-two-cups
-name: "الدعاء لمن قال بارك الله فيك"
+symbol: arrow.left.arrow.right
+name: "دعاء لمن قال بارك الله فيك"
 translations:
   en:
-    name: "To someone who says \"May Allah bless you\""
-    checked: { name: "76bd7e0a" }
+    name: "Reply to “Allah Bless You”"
+    checked: { name: "b84c734e" }
 practices:
   - id: 930101
     selection: { kind: dhikr, dhikr_id: 181 }

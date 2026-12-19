@@ -1,11 +1,19 @@
 id: 6701
 book_item: 67
 picture: crescent-over-palms
+symbol: moon
 name: "دعاء رؤية الهلال"
 translations:
   en:
-    name: "Upon sighting the crescent moon"
+    name: "Sighting the New Moon"
     checked: { name: "e0e1c808" }
+schedule:
+  resets: monthly
+  daily:
+    from: maghrib
+    to: isha
+  monthly:
+    hijri_days: [1]
 practices:
   - id: 670101
     selection: { kind: dhikr, dhikr_id: 153 }

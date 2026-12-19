@@ -1,11 +1,12 @@
 id: 12201
 book_item: 122
 picture: hillside-in-flower
-name: "ما يقول عند التعجب والأمر السار"
+symbol: sparkles
+name: "ذكر التعجب والفرح"
 translations:
   en:
-    name: "At times of amazement and that which delights"
-    checked: { name: "515569a2" }
+    name: "Amazement and Delight"
+    checked: { name: "901f99c2" }
 practices:
   - id: 1220101
     selection: { kind: dhikr, dhikr_id: 211 }

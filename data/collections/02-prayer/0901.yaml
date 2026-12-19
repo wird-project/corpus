@@ -1,11 +1,12 @@
 id: 901
 book_item: 9
 picture: the-spring
-name: "الذكر بعد الفراغ من الوضوء"
+symbol: drop
+name: "ذكر بعد الوضوء"
 translations:
   en:
-    name: "Upon completing the ablution"
-    checked: { name: "f08717cf" }
+    name: "After Ablution"
+    checked: { name: "3c1673e0" }
 practices:
   - id: 90101
     selection: { kind: dhikr, dhikr_id: 12 }

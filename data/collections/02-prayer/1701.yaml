@@ -1,10 +1,11 @@
 id: 1701
 book_item: 17
 picture: s-sky
+symbol: custom:figure.prayer.bow
 name: "دعاء الركوع"
 translations:
   en:
-    name: "While bowing in prayer"
+    name: "Bowing in Prayer"
     checked: { name: "39f54e70" }
 practices:
   - id: 170101
