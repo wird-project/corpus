@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { HadithFile, LanguagesFile, parseDhikrFile, PicturesFile, ProgramFile, publishedLanguages, scheduleError } from "./schema";
+import { HadithFile, LanguagesFile, parseDhikrFile, PicturesFile, ProgramFile, publishedLanguages, scheduleError, SymbolsFile } from "./schema";
 
 const program = (selection: Record<string, unknown>) => ({ id: 1, picture: "p", symbol: "s", name: "n", practices: [{ id: 1, selection, goal: null, proof: [] }] });
 const selection = (s: Record<string, unknown>) => ProgramFile.parse(program(s)).practices[0]!.selection;
@@ -165,6 +165,17 @@ describe("a Program's symbol", () => {
   test("a Program with no symbol is an issue", () => {
     const { symbol: _, ...without } = program({ kind: "dhikr", dhikr_id: 1 });
     expect(messages(ProgramFile.safeParse(without))).toEqual([expect.stringContaining("names its symbol")]);
+  });
+});
+
+describe("symbols.yaml", () => {
+  const parse = (symbols: string[]) => messages(SymbolsFile.safeParse({ symbols }));
+
+  test("lists each symbol once, as a Program names it: an SF Symbol, or custom: and one of the app's own", () => {
+    expect(parse(["sun.max", "custom:figure.prayer.bow"])).toEqual([]);
+    expect(parse(["sun.max", "custom:salawat", "sun.max"])).toEqual(["lists sun.max more than once"]);
+    expect(parse([])).toHaveLength(1);
+    for (const bad of ["", "Sun.max", "sun max", "sun..max", "custom:", "app:sun", "sun-max"]) expect(parse([bad])).toEqual([expect.stringContaining("a symbol's name")]);
   });
 });
 

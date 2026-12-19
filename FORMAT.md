@@ -32,7 +32,7 @@ A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arab
 | --- | --- |
 | `collection` | `id`, `position` (order among Collections), `colour`, `name`, `name_meaning`, `author`, `description` |
 | `picture` | `name`, `position` (order from dawn to night): every picture a Program can wear. The app holds the images, under these names |
-| `program` | `id`, `collection_id`, `position` (order in its Collection), `book_item` (the item's number in the book), `picture` (a `picture.name`), `symbol` (an SF Symbol's exact name, or `custom:` and the name of a symbol the app draws itself), `name`, `schedule` |
+| `program` | `id`, `collection_id`, `position` (order in its Collection), `book_item` (the item's number in the book), `picture` (a `picture.name`), `symbol` (one of those `data/symbols.yaml` lists: an SF Symbol's exact name, or `custom:` and the name of a symbol the app draws itself), `name`, `schedule` |
 | `practice` | `id`, `program_id`, `position` (order in its Program), `selection`, `goal`, `proof` |
 
 `schedule`, `selection`, `goal` and `proof` are JSON:

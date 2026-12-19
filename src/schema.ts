@@ -290,15 +290,23 @@ export const PicturesFile = z.strictObject({
   }),
 });
 
+/** A symbol's name as a Program gives it: an SF Symbol's exact name, or custom: and the name of one the app draws itself. */
+const symbolName = z.string().regex(/^(custom:)?[a-z0-9]+(\.[a-z0-9]+)*$/, "a symbol's name is lowercase words joined by dots, such as sun.max, with custom: before one of the app's own");
+/** data/symbols.yaml: the names of the symbols a Program can use. The SF Symbols are Apple's, and the custom ones are drawn in the app. */
+export const SymbolsFile = z.strictObject({
+  symbols: z.array(symbolName).min(1).superRefine((names, ctx) => {
+    names.forEach((name, i) => {
+      if (names.indexOf(name) !== i) ctx.addIssue({ code: "custom", path: [i], message: `lists ${name} more than once` });
+    });
+  }),
+});
+
 /** One occasion → one Program (data/collections/<slug>/NNNN.yaml). */
 export const ProgramFile = z.strictObject({
   id: z.number().int().positive(),
   book_item: z.number().int().positive().optional(),
   picture: z.string({ error: "a Program names its picture, one of those in data/pictures.yaml" }),
-  /** An SF Symbol's exact name, or custom: and the name of a symbol the app draws itself. Only the shape is checked here. */
-  symbol: z
-    .string({ error: "a Program names its symbol: an SF Symbol, or custom: and one of the app's own" })
-    .regex(/^(custom:)?[a-z0-9]+(\.[a-z0-9]+)*$/, "a symbol's name is lowercase words joined by dots, such as sun.max, with custom: before one of the app's own"),
+  symbol: z.string({ error: "a Program names its symbol, one of those in data/symbols.yaml" }).pipe(symbolName),
   name: arabic,
   translations: translations(z.strictObject({ name: filled.optional() })),
   schedule: Schedule.optional(),

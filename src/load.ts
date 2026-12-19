@@ -9,6 +9,7 @@ import {
   LanguagesFile,
   parseDhikrFile,
   PicturesFile,
+  SymbolsFile,
   ProgramFile,
   type Dhikr,
   type DhikrFile,
@@ -26,11 +27,12 @@ const dhikrDir = resolve(corporaDir, "dhikr");
 const hadithDir = resolve(corporaDir, "hadith");
 const collectionsDir = resolve(root, "data", "collections");
 const picturesPath = resolve(root, "data", "pictures.yaml");
+const symbolsPath = resolve(root, "data", "symbols.yaml");
 const languagesPath = resolve(root, "languages.yaml");
 export const distDir = resolve(root, "dist");
 export const schemaDir = resolve(root, "src", "schema");
 
-/** Everything the build reads from data/: the two corpora, the pictures and every Collection. */
+/** Everything the build reads from data/: the two corpora, the pictures, the symbols and every Collection. */
 export interface Corpora {
   /** Each corpus's meta.yaml that loaded: its `corpus` row. */
   registry: { source: "Dhikr" | "Hadith"; file: string; meta: CorpusMeta }[];
@@ -38,6 +40,8 @@ export interface Corpora {
   hadith: Hadith[];
   /** The names a Program's `picture` may have, in order. */
   pictures: string[];
+  /** The names a Program's `symbol` may have. */
+  symbols: string[];
   collections: LoadedCollection[];
   issues: Issue[];
 }
@@ -139,7 +143,7 @@ async function loadCollections(dirs: string[], issues: Issue[]): Promise<LoadedC
   return collections;
 }
 
-/** The corpora, the pictures and the Collections, from data/ or from the Collection folders given. */
+/** The corpora, the pictures, the symbols and the Collections, from data/ or from the Collection folders given. */
 export async function loadCorpora(dirs?: string[]): Promise<Corpora> {
   const issues: Issue[] = [];
   const registry: Corpora["registry"] = [];
@@ -151,8 +155,9 @@ export async function loadCorpora(dirs?: string[]): Promise<Corpora> {
   const dhikr: Dhikr[] = await loadUnits<DhikrFile>(dhikrDir, "dhikr", issues, { safeParse: parseDhikrFile });
   const hadith: Hadith[] = await loadUnits(hadithDir, "hadith", issues, HadithFile);
   const pictures = (await loadYaml(picturesPath, "pictures.yaml", issues, PicturesFile))?.pictures ?? [];
+  const symbols = (await loadYaml(symbolsPath, "symbols.yaml", issues, SymbolsFile))?.symbols ?? [];
   const collections = await loadCollections(dirs ?? (await collectionDirs()), issues);
-  return { registry, dhikr, hadith, pictures, collections, issues };
+  return { registry, dhikr, hadith, pictures, symbols, collections, issues };
 }
 
 /** languages.yaml: every language and its state; Arabic is always published. */

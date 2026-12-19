@@ -5,7 +5,7 @@ import { ProgramFile } from "./schema";
 import { validate } from "./validate";
 
 const fixtures = resolve(import.meta.dir, "test", "fixtures", "collections");
-const empty: Corpora = { registry: [], dhikr: [], hadith: [], pictures: ["p"], collections: [], issues: [] };
+const empty: Corpora = { registry: [], dhikr: [], hadith: [], pictures: ["p"], symbols: ["s"], collections: [], issues: [] };
 
 describe("a Program's schedule", () => {
   const program = (id: number, schedule?: Record<string, unknown>) => ({
@@ -54,6 +54,20 @@ describe("a Program's picture", () => {
     const program = { id: 1, picture: "q", symbol: "s", name: "n", practices: [], file: "collections/test/1.yaml", slug: "test" };
     const collections = [{ slug: "test", meta: { id: 1, colour: "henna" as const, programs: [1] }, programs: [program] }];
     expect(validate({ ...empty, collections })).toEqual([{ level: "error", file: "collections/test/1.yaml", message: "picture q is not in data/pictures.yaml" }]);
+  });
+});
+
+describe("a Program's symbol", () => {
+  const issues = (symbol: string) => {
+    const program = { id: 1, picture: "p", symbol, name: "n", practices: [], file: "collections/test/1.yaml", slug: "test" };
+    return validate({ ...empty, collections: [{ slug: "test", meta: { id: 1, colour: "henna" as const, programs: [1] }, programs: [program] }] });
+  };
+
+  test("one that symbols.yaml does not list is an error naming the Program's file, an SF Symbol or a custom one", () => {
+    for (const symbol of ["q", "custom:s"]) {
+      expect(issues(symbol)).toEqual([{ level: "error", file: "collections/test/1.yaml", message: `symbol ${symbol} is not in data/symbols.yaml` }]);
+    }
+    expect(issues("s")).toEqual([]);
   });
 });
 
