@@ -1,5 +1,5 @@
 id: 117
-text: "أَعُوذُ بِاللَّهِ مِنَ الشَّيطَانِ الرَّجِيمِ، وَاتْفُلْ عَلَى يَسَارِكَ (ثلاثاً)"
+text: "أَعُوذُ بِاللَّهِ مِنَ الشَّيطَانِ الرَّجِيمِ، (وَاتْفُلْ عَلَى يَسَارِكَ ثلاثاً)"
 note: "دعاء الوسوسة في الصلاة والقراءة"
 citations:
   - "مسلم، ٤/ ١٧٢٩"
@@ -10,4 +10,4 @@ translations:
     note: "For one afflicted by whisperings in prayer or recitation"
     citations:
       - "Muslim 4/1729"
-    checked: { text: "8f801ac6", transliteration: "8f801ac6", note: "c54e1882", citation.0: "fabbea33" }
+    checked: { text: "bba7c82a", transliteration: "bba7c82a", note: "c54e1882", citation.0: "fabbea33" }

@@ -5,8 +5,8 @@ citations:
   - "البخاري مع الفتح، ١١/ ٢١٣"
 translations:
   en:
-    text: "Allah's Messenger (ﷺ) said: \"O Abdullah bin Qais, should I not point you to one of the treasures of Paradise?\" I said, \"Yes, O Messenger of Allah.\" So he told me to say: There is no power and no might except by Allah."
-    transliteration: "Allah's Messenger (ﷺ) said: \"O Abdullah bin Qais, should I not point you to one of the treasures of Paradise?\" I said, \"Yes, O Messenger of Allah.\" So he told me to say: Lā ḥawla wa lā quwwata 'illā billāh."
+    text: "Allah's Messenger ﷺ said: \"O Abdullah bin Qais, should I not point you to one of the treasures of Paradise?\" I said, \"Yes, O Messenger of Allah.\" So he told me to say: There is no power and no might except by Allah."
+    transliteration: "Allah's Messenger ﷺ said: \"O Abdullah bin Qais, should I not point you to one of the treasures of Paradise?\" I said, \"Yes, O Messenger of Allah.\" So he told me to say: Lā ḥawla wa lā quwwata 'illā billāh."
     citations:
       - "Al-Bukhari, cf. Al-Asqalani, Fathul-Bari 11/213"
     checked: { text: "e75bd7f8", transliteration: "e75bd7f8", citation.0: "4a744b4c" }

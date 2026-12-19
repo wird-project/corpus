@@ -1,5 +1,5 @@
 id: 16
-text: "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا، ثُمَّ لِيُسَلِّمْ عَلَى أَهْلِهِ"
+text: "بِسْمِ اللَّهِ وَلَجْنَا، وَبِسْمِ اللَّهِ خَرَجْنَا، وَعَلَى اللَّهِ رَبِّنَا تَوَكَّلْنَا، (ثُمَّ لِيُسَلِّمْ عَلَى أَهْلِهِ)"
 hadith: [20]
 citations:
   - "مسلم، برقم ٢٠١٨"
@@ -9,4 +9,4 @@ translations:
     transliteration: "Bismillāhi walajnā, wa bismillāhi kharajnā, wa `alallāhi Rabbinā tawakkalnā"
     citations:
       - "Muslim (Hadith no. 2018) says that one should mention the Name of Allah when entering the home and when beginning to eat; and that the devil, hearing this, says: \"There is no shelter for us here tonight and no food.\""
-    checked: { text: "589c709d", transliteration: "589c709d", citation.0: "f50cee61" }
+    checked: { text: "c5b3f6f3", transliteration: "c5b3f6f3", citation.0: "f50cee61" }

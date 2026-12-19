@@ -5,8 +5,8 @@ citations:
   - "أخرجه مسلم، ١/ ٢٨٨"
 translations:
   en:
-    text: "The Prophet (ﷺ) said: \"Whoever prays for Allah's blessings upon me once, will be blessed for it by Allah ten times.\""
-    note: "Excellence of sending prayers upon the Prophet (ﷺ)"
+    text: "The Prophet ﷺ said: \"Whoever prays for Allah's blessings upon me once, will be blessed for it by Allah ten times.\""
+    note: "Excellence of sending prayers upon the Prophet ﷺ"
     citations:
       - "Muslim 1/288"
     checked: { text: "1aab8f41", note: "bde8386c", citation.0: "2a25e89b" }
