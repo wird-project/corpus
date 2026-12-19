@@ -1,5 +1,5 @@
 id: 196
-text: "وَقَالَ صلى الله عليه وسلم:(إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الْأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ)"
+text: "وَقَالَ صلى الله عليه وسلم:«إِنَّ لِلَّهِ مَلاَئِكَةً سَيَّاحِينَ فِي الْأَرْضِ يُبَلِّغُونِي مِنْ أُمَّتِي السَّلاَمَ»"
 hadith: [189]
 citations:
   - "الحاكم، ٢/ ٤٢١"
@@ -10,4 +10,4 @@ translations:
     citations:
       - "Al-Hakim 2/421."
       - "Al-Albani graded it authentic in Sahih An-Nasa'i 1/274"
-    checked: { text: "e9dcadeb", citation.0: "510ae08d", citation.1: "6c8b4380" }
+    checked: { text: "22b71220", citation.0: "510ae08d", citation.1: "6c8b4380" }

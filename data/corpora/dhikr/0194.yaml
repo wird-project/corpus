@@ -1,5 +1,5 @@
 id: 194
-text: "قَالَ النَّبِيُّ صلى الله عليه وسلم: (مَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْراً)"
+text: "قَالَ النَّبِيُّ صلى الله عليه وسلم: «مَنْ صَلَّى عَلَيَّ صَلاَةً صَلَّى اللَّهُ عَلَيْهِ بِهَا عَشْراً»"
 note: "فضل الصلاة على النبي ﷺ"
 citations:
   - "أخرجه مسلم، ١/ ٢٨٨"
@@ -9,4 +9,4 @@ translations:
     note: "Excellence of sending prayers upon the Prophet (ﷺ)"
     citations:
       - "Muslim 1/288"
-    checked: { text: "335d1f43", note: "bde8386c", citation.0: "2a25e89b" }
+    checked: { text: "1aab8f41", note: "bde8386c", citation.0: "2a25e89b" }

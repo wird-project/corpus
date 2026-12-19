@@ -1,5 +1,5 @@
 id: 233
-text: "إِنَّ أَفْضَلَ الدُّعَاءِ (الْحَمْدُ لِلَّهِ)، وَأَفْضَلَ الذِّكْرِ (لاَ إِلَهَ إِلاَّ اللَّهُ)"
+text: "إِنَّ أَفْضَلَ الدُّعَاءِ «الْحَمْدُ لِلَّهِ»، وَأَفْضَلَ الذِّكْرِ «لاَ إِلَهَ إِلاَّ اللَّهُ»"
 hadith: [228, 229]
 citations:
   - "الحاكم، ١/ ٥٠٣"
@@ -11,4 +11,4 @@ translations:
     citations:
       - "Al-Hakim who graded it authentic and Ath-Tbahabi agreed 1/503"
       - "See Al-Albani, Sahihul-Jami' As-Saghir 1/362"
-    checked: { text: "03d972ec", transliteration: "03d972ec", citation.0: "e8516717", citation.1: "6cce61c5" }
+    checked: { text: "4709bebe", transliteration: "4709bebe", citation.0: "e8516717", citation.1: "6cce61c5" }
