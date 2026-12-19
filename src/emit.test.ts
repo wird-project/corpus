@@ -42,14 +42,14 @@ describe("the round trip: YAML → build → files", () => {
       dhikr_citation: count("corpus-ar.sqlite", "dhikr_citation"),
       hadith: count("corpus-ar.sqlite", "hadith"),
       dhikr_hadith: count("corpus-ar.sqlite", "dhikr_hadith"),
-    }).toEqual({ corpus: 2, dhikr: 281, dhikr_note: 37, dhikr_citation: 277, hadith: 351, dhikr_hadith: 397 });
+    }).toEqual({ corpus: 2, dhikr: 281, dhikr_note: 37, dhikr_citation: 280, hadith: 351, dhikr_hadith: 397 });
     expect({
       corpus_translation: count("corpus-en.sqlite", "corpus_translation"),
       dhikr_translation: count("corpus-en.sqlite", "dhikr_translation"),
       dhikr_note_translation: count("corpus-en.sqlite", "dhikr_note_translation"),
       dhikr_citation_translation: count("corpus-en.sqlite", "dhikr_citation_translation"),
       hadith_translation: count("corpus-en.sqlite", "hadith_translation"),
-    }).toEqual({ corpus_translation: 2, dhikr_translation: 281, dhikr_note_translation: 37, dhikr_citation_translation: 292, hadith_translation: 351 });
+    }).toEqual({ corpus_translation: 2, dhikr_translation: 281, dhikr_note_translation: 37, dhikr_citation_translation: 295, hadith_translation: 351 });
     expect({
       collection: count("corpus-ar.sqlite", "collection"),
       program: count("corpus-ar.sqlite", "program"),

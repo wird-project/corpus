@@ -4,5 +4,5 @@ hadith: [152, 153]
 translations:
   en:
     text: "All praise is to Allah, praise in abundance, good and blessed. It cannot [be compensated for, nor can it] be left, nor can it be done without, our Lord."
-    transliteration: "Alhamdu lillāhi ḥamdan kathīran tayyiban mubārakan fīh, ghayra makfiyyin wa lā muwadda`in, wa lā mustaghnan `anhu Rabbanā."
+    transliteration: "Alhamdu lillāhi ḥamdan kathīran tayyiban mubārakan fīh, ghayra [makfiyyin wa lā] muwadda`in, wa lā mustaghnan `anhu Rabbanā."
     checked: { text: "b54f93c4", transliteration: "b54f93c4" }

@@ -5,8 +5,8 @@ citations:
   - "مسلم، برقم ٢٠١٨"
 translations:
   en:
-    text: "In the Name of Allah we enter , in the Name of Allah we leave , and upon Allah, our Lord, we depend [then say As-Salāmu `Alaykum to those present]."
+    text: "In the Name of Allah we enter , in the Name of Allah we leave , and upon Allah, our Lord, we depend (then say As-Salāmu `Alaykum to those present)."
     transliteration: "Bismillāhi walajnā, wa bismillāhi kharajnā, wa `alallāhi Rabbinā tawakkalnā"
     citations:
-      - "Muslim {Hadith no. 2018) says that one should mention the Name of Allah when entering the home and when beginning to eat; and that the devil, hearing this, says: \"There is no shelter for us here tonight and no food.\""
+      - "Muslim (Hadith no. 2018) says that one should mention the Name of Allah when entering the home and when beginning to eat; and that the devil, hearing this, says: \"There is no shelter for us here tonight and no food.\""
     checked: { text: "589c709d", transliteration: "589c709d", citation.0: "f50cee61" }
