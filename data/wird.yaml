@@ -13,7 +13,7 @@ programs:
   - { id: 2505, in_wird: true }                   # After Isha Prayer
   - { id: 3201, in_wird: true }                   # Supplication in Witr
   - { id: 3301, in_wird: true }                   # After Witr
-  - { id: 2801, in_wird: true, reminder: true }   # Before Sleep
+  - { id: 2801, in_wird: true }                   # Before Sleep
   - { id: 12901, in_wird: true }                  # Seeking Forgiveness
   - { id: 13001, in_wird: true }                  # Glorifying Allah
   - { id: 6701, in_wird: true, reminder: true }   # Sighting the New Moon
