@@ -301,6 +301,20 @@ export const SymbolsFile = z.strictObject({
   }),
 });
 
+/** data/wird.yaml: what a new reader starts with, one entry per Program, in the default order across the Collections. */
+export const WirdFile = z.strictObject({
+  programs: z
+    .array(z.strictObject({ id: z.number().int().positive(), in_wird: z.boolean().default(false), reminder: z.boolean().default(false) }))
+    .min(1)
+    .superRefine((programs, ctx) => {
+      const ids = programs.map((p) => p.id);
+      ids.forEach((id, i) => {
+        if (ids.indexOf(id) !== i) ctx.addIssue({ code: "custom", path: [i], message: `lists Program ${id} more than once` });
+      });
+    }),
+});
+export type WirdFile = z.infer<typeof WirdFile>;
+
 /** One occasion → one Program (data/collections/<slug>/NNNN.yaml). */
 export const ProgramFile = z.strictObject({
   id: z.number().int().positive(),

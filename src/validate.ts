@@ -17,7 +17,7 @@ function emptyArabic(file: string, obj: object, fields: readonly string[]): Issu
 
 /** Build invariants for the corpora and the Collections. */
 export function validate(corpora: Corpora): Issue[] {
-  return [...validateCorpora(corpora), ...validateCollections(corpora)];
+  return [...validateCorpora(corpora), ...validateCollections(corpora), ...validateWird(corpora)];
 }
 
 /** Build invariants for the corpus registry and the Dhikr and Hadith corpora. */
@@ -67,6 +67,23 @@ function firstSeen(seen: Map<number, string>, id: number, file: string): string 
   const prior = seen.get(id);
   if (prior === undefined) seen.set(id, file);
   return prior;
+}
+
+/** Build invariants for the default Wird: it lists every Program and no other, and only a Program with a schedule has a reminder. */
+function validateWird({ collections, wird }: Corpora): Issue[] {
+  // An empty list is a wird.yaml that did not load, which is already an error of its own.
+  if (wird.length === 0) return [];
+  const error = (message: string): Issue => ({ level: "error", file: "wird.yaml", message });
+  const programs = new Map(collections.flatMap((c) => c.programs).map((p) => [p.id, p]));
+  const listed = new Set(wird.map((w) => w.id));
+  return [
+    ...[...programs.keys()].filter((id) => !listed.has(id)).map((id) => error(`Program ${id} is not listed`)),
+    ...wird.flatMap((w) => {
+      const program = programs.get(w.id);
+      if (program === undefined) return [error(`lists ${w.id}, which is no Program`)];
+      return w.reminder && program.schedule === undefined ? [error(`Program ${w.id} has a reminder but no schedule`)] : [];
+    }),
+  ];
 }
 
 /** Build invariants for the shipped Collection layer: ids, the programs manifest, and every reference into the corpora. */

@@ -86,12 +86,12 @@ describe("the round trip: YAML → build → files", () => {
   test("each file records its language and release once", () => {
     using db = new Database(resolve(dir, "corpus-en.sqlite"), { readonly: true });
     expect(db.query("SELECT key, value FROM meta ORDER BY key").all()).toEqual([
-      { key: "format_version", value: "3" },
+      { key: "format_version", value: "4" },
       { key: "language", value: "en" },
       { key: "release", value: "7" },
       { key: "released", value: "2026-12-11" },
     ]);
-    expect(db.query("PRAGMA user_version").get()).toEqual({ user_version: 3 });
+    expect(db.query("PRAGMA user_version").get()).toEqual({ user_version: 4 });
   });
 
   test("a Program's picture is one the file lists, and the file refuses any other", () => {
@@ -110,6 +110,12 @@ describe("the round trip: YAML → build → files", () => {
     ]);
   });
 
+  test("the Programs carry wird.yaml's order across the Collections, and its flags", () => {
+    using db = new Database(resolve(dir, "corpus-ar.sqlite"), { readonly: true });
+    const rows = db.query("SELECT id, default_position AS position, default_in_wird AS in_wird, default_reminder AS reminder FROM program ORDER BY default_position").all();
+    expect(rows).toEqual(corpora.wird.map((w, i) => ({ id: w.id, position: i + 1, in_wird: Number(w.in_wird), reminder: Number(w.reminder) })));
+  });
+
   test("a language's strings JOIN onto the Arabic in the same file", () => {
     using db = new Database(resolve(dir, "corpus-en.sqlite"), { readonly: true });
     const row = db
@@ -121,7 +127,7 @@ describe("the round trip: YAML → build → files", () => {
 
 describe("the manifest", () => {
   test("lists each language's file, with a hash and size that match it", async () => {
-    expect(manifest.format_version).toBe(3);
+    expect(manifest.format_version).toBe(4);
     expect(manifest.release).toBe(7);
     expect(manifest.files.map((f) => Object.keys(f))).toEqual([["name", "lang", "sha256", "bytes"], ["name", "lang", "sha256", "bytes"]]);
     expect(manifest.files.map((f) => [f.name, f.lang])).toEqual([
@@ -158,6 +164,7 @@ describe("a second Collection", () => {
   test("builds beside the real Collections and keeps its own order", async () => {
     const out = await mkdtemp(resolve(tmpdir(), "corpus-two-"));
     const two = await loadCorpora([...(await collectionDirs()), resolve(fixtures, "collections", "second")]);
+    two.wird.push({ id: 20001, in_wird: false, reminder: false }, { id: 20002, in_wird: false, reminder: false });
     await build({ corpora: two, languages: { ar: { state: "published" }, en: { state: "published" } }, outDir: out, release: 0, released: "2026-12-11" });
     const db = new Database(resolve(out, "corpus-en.sqlite"), { readonly: true });
     const collectionRows = db.query("SELECT id, position FROM collection ORDER BY position").all();

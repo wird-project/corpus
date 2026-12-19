@@ -48,6 +48,7 @@ describe("ids are never reused", () => {
     const dir = await mkdtemp(resolve(tmpdir(), "corpus-prev-"));
     try {
       const two = await loadCorpora([...(await collectionDirs()), resolve(import.meta.dir, "test", "fixtures", "collections", "second")]);
+      two.wird.push({ id: 20001, in_wird: false, reminder: false }, { id: 20002, in_wird: false, reminder: false });
       await build({ corpora: two, languages: { ar: { state: "published" } }, outDir: dir, release: 1, released: "2026-12-11" });
       const prev = await readPreviousRelease(dir);
       expect(prev.release).toBe(1);

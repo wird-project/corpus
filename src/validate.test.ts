@@ -5,7 +5,7 @@ import { ProgramFile } from "./schema";
 import { validate } from "./validate";
 
 const fixtures = resolve(import.meta.dir, "test", "fixtures", "collections");
-const empty: Corpora = { registry: [], dhikr: [], hadith: [], pictures: ["p"], symbols: ["s"], collections: [], issues: [] };
+const empty: Corpora = { registry: [], dhikr: [], hadith: [], pictures: ["p"], symbols: ["s"], collections: [], wird: [], issues: [] };
 
 describe("a Program's schedule", () => {
   const program = (id: number, schedule?: Record<string, unknown>) => ({
@@ -71,6 +71,28 @@ describe("a Program's symbol", () => {
   });
 });
 
+describe("the default Wird", () => {
+  const program = (id: number, schedule?: Record<string, unknown>) => ({
+    ...ProgramFile.parse({ id, picture: "p", symbol: "s", name: "n", schedule, practices: [] }),
+    file: `collections/test/${id}.yaml`,
+    slug: "test",
+  });
+  const programs = [program(1, { resets: "daily", daily: { from: "fajr", to: "dhuhr" } }), program(2)];
+  const errors = (wird: Corpora["wird"]) =>
+    validate({ ...empty, wird, collections: [{ slug: "test", meta: { id: 1, colour: "henna", programs: [1, 2] }, programs }] }).map((i) => `${i.level} ${i.file}: ${i.message}`);
+  const entry = (id: number, reminder = false) => ({ id, in_wird: false, reminder });
+
+  test("lists every Program, in any order; a reminder needs a schedule, not a place in the Wird", () => {
+    expect(errors([entry(2), entry(1, true)])).toEqual([]);
+  });
+
+  test("a missing Program, an unknown one and a reminder with no schedule are errors", () => {
+    expect(errors([entry(1)])).toEqual(["error wird.yaml: Program 2 is not listed"]);
+    expect(errors([entry(1), entry(2), entry(3)])).toEqual(["error wird.yaml: lists 3, which is no Program"]);
+    expect(errors([entry(1), entry(2, true)])).toEqual(["error wird.yaml: Program 2 has a reminder but no schedule"]);
+  });
+});
+
 describe("several Collections", () => {
   test("every folder under data/collections/ is a Collection", async () => {
     const dirs = await collectionDirs();
@@ -79,6 +101,7 @@ describe("several Collections", () => {
 
   test("a second Collection loads beside the real ones, validates, and keeps its own Program order", async () => {
     const corpora = await loadCorpora([...(await collectionDirs()), resolve(fixtures, "second")]);
+    corpora.wird.push({ id: 20001, in_wird: false, reminder: false }, { id: 20002, in_wird: false, reminder: true });
     expect(corpora.issues).toEqual([]);
     expect(corpora.collections.at(-1)!.slug).toBe("second");
     expect(corpora.collections.at(-1)!.meta.programs).toEqual([20002, 20001]);

@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test";
-import { HadithFile, LanguagesFile, parseDhikrFile, PicturesFile, ProgramFile, publishedLanguages, scheduleError, SymbolsFile } from "./schema";
+import { HadithFile, LanguagesFile, parseDhikrFile, PicturesFile, ProgramFile, publishedLanguages, scheduleError, SymbolsFile, WirdFile } from "./schema";
 
 const program = (selection: Record<string, unknown>) => ({ id: 1, picture: "p", symbol: "s", name: "n", practices: [{ id: 1, selection, goal: null, proof: [] }] });
 const selection = (s: Record<string, unknown>) => ProgramFile.parse(program(s)).practices[0]!.selection;
@@ -176,6 +176,19 @@ describe("symbols.yaml", () => {
     expect(parse(["sun.max", "custom:salawat", "sun.max"])).toEqual(["lists sun.max more than once"]);
     expect(parse([])).toHaveLength(1);
     for (const bad of ["", "Sun.max", "sun max", "sun..max", "custom:", "app:sun", "sun-max"]) expect(parse([bad])).toEqual([expect.stringContaining("a symbol's name")]);
+  });
+});
+
+describe("wird.yaml", () => {
+  const parse = (programs: unknown) => WirdFile.safeParse({ programs });
+
+  test("a flag left out is false", () => {
+    expect(parse([{ id: 2, in_wird: true }, { id: 1 }]).data?.programs).toEqual([{ id: 2, in_wird: true, reminder: false }, { id: 1, in_wird: false, reminder: false }]);
+  });
+
+  test("a Program listed twice, an unknown flag, a flag that is not true or false, or an empty list is an issue", () => {
+    expect(messages(parse([{ id: 1 }, { id: 2 }, { id: 1 }]))).toEqual(["lists Program 1 more than once"]);
+    for (const bad of [[{ id: 1, remind: true }], [{ id: 1, in_wird: "yes" }], [{ in_wird: true }], []]) expect(messages(parse(bad))).toHaveLength(1);
   });
 });
 

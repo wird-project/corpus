@@ -1,0 +1,135 @@
+# What a new reader starts with. Every Program is listed once, across the Collections, in the default order.
+# in_wird: it is in the reader's Wird from the start. reminder: its reminder starts on, whether it is in the
+# Wird from the start or added later; only a Program with a schedule can have one. Left out, each means no.
+# The app copies these once. From then on they are the reader's to change.
+programs:
+  - { id: 101, in_wird: true }                    # Waking
+  - { id: 2501, in_wird: true }                   # After Fajr Prayer
+  - { id: 2701, in_wird: true, reminder: true }   # Morning
+  - { id: 2502, in_wird: true }                   # After Dhuhr Prayer
+  - { id: 2503, in_wird: true }                   # After Asr Prayer
+  - { id: 2702, in_wird: true, reminder: true }   # Evening
+  - { id: 2504, in_wird: true }                   # After Maghrib Prayer
+  - { id: 2505, in_wird: true }                   # After Isha Prayer
+  - { id: 3201, in_wird: true }                   # Supplication in Witr
+  - { id: 3301, in_wird: true }                   # After Witr
+  - { id: 2801, in_wird: true, reminder: true }   # Before Sleep
+  - { id: 12901, in_wird: true }                  # Seeking Forgiveness
+  - { id: 13001, in_wird: true }                  # Glorifying Allah
+  - { id: 6701, in_wird: true, reminder: true }   # Sighting the New Moon
+  - { id: 6801, in_wird: true, reminder: true }   # Breaking the Fast
+  - { id: 11901, in_wird: true, reminder: true }  # Day of Arafah
+  - { id: 2901, in_wird: true }                   # Restless at Night
+  - { id: 3001, in_wird: true }                   # Fear in Sleep
+  - { id: 3101, in_wird: true }                   # Good and Bad Dreams
+  - { id: 801, in_wird: true }                    # Before Ablution
+  - { id: 901, in_wird: true }                    # After Ablution
+  - { id: 1201, in_wird: true }                   # Going to the Mosque
+  - { id: 1301, in_wird: true }                   # Entering the Mosque
+  - { id: 13002, in_wird: true }                  # Leaving the Mosque
+  - { id: 1501, in_wird: true }                   # Call to Prayer
+  - { id: 1601 }                                  # Opening the Prayer
+  - { id: 1701 }                                  # Bowing in Prayer
+  - { id: 1801 }                                  # Rising from Bowing
+  - { id: 1901 }                                  # Prostrating in Prayer
+  - { id: 2001 }                                  # Between Prostrations
+  - { id: 2101, in_wird: true }                   # Prostration of Recitation
+  - { id: 2201 }                                  # Tashahhud
+  - { id: 2301, in_wird: true }                   # Prayers on the Prophet ﷺ
+  - { id: 2401 }                                  # Before Ending the Prayer
+  - { id: 2601, in_wird: true }                   # Seeking Guidance
+  - { id: 201, in_wird: true }                    # Getting Dressed
+  - { id: 301, in_wird: true }                    # Wearing New Clothes
+  - { id: 501, in_wird: true }                    # Undressing
+  - { id: 601, in_wird: true }                    # Entering the Bathroom
+  - { id: 701, in_wird: true }                    # Leaving the Bathroom
+  - { id: 1001, in_wird: true }                   # Leaving Home
+  - { id: 1101, in_wird: true }                   # Entering Home
+  - { id: 4701, in_wird: true }                   # Congratulating on a Birth
+  - { id: 4801, in_wird: true }                   # Protecting Children
+  - { id: 6901, in_wird: true }                   # Before Eating
+  - { id: 7001, in_wird: true }                   # After Eating
+  - { id: 7101, in_wird: true }                   # Thanking the Host
+  - { id: 7201, in_wird: true }                   # Given Food or Drink
+  - { id: 7601, in_wird: true }                   # Seeing the First Fruits
+  - { id: 7901, in_wird: true }                   # Congratulating a Newlywed
+  - { id: 8001 }                                  # Marrying or Buying an Animal
+  - { id: 8101 }                                  # Before Intimacy
+  - { id: 9801, in_wird: true }                   # Entering the Market
+  - { id: 401, in_wird: true }                    # Someone in New Clothes
+  - { id: 7701, in_wird: true }                   # Sneezing
+  - { id: 7801, in_wird: true }                   # A Non-Muslim Who Sneezes
+  - { id: 8301, in_wird: true }                   # Seeing Someone Afflicted
+  - { id: 8401, in_wird: true }                   # In a Gathering
+  - { id: 8501, in_wird: true }                   # Closing a Gathering
+  - { id: 8601, in_wird: true }                   # Reply to “Allah Forgive You”
+  - { id: 8701, in_wird: true }                   # Thanking for a Favour
+  - { id: 8901, in_wird: true }                   # Reply to “I Love You for Allah”
+  - { id: 9001, in_wird: true }                   # An Offer of Wealth
+  - { id: 9101, in_wird: true }                   # Repaying a Loan
+  - { id: 9301, in_wird: true }                   # Reply to “Allah Bless You”
+  - { id: 10901, in_wird: true }                  # Greeted by a Non-Muslim
+  - { id: 11201, in_wird: true }                  # After Insulting Someone
+  - { id: 11301, in_wird: true }                  # Praising Someone
+  - { id: 11401, in_wird: true }                  # Being Praised
+  - { id: 9501, in_wird: true }                   # Boarding a Vehicle
+  - { id: 9601, in_wird: true }                   # Setting Out on a Journey
+  - { id: 9602, in_wird: true }                   # Returning from a Journey
+  - { id: 9701, in_wird: true }                   # Entering a Town
+  - { id: 9901, in_wird: true }                   # Stumbling on the Way
+  - { id: 10001, in_wird: true }                  # Farewell from a Traveller
+  - { id: 10101, in_wird: true }                  # Farewell to a Traveller
+  - { id: 10301, in_wird: true }                  # Before Dawn on a Journey
+  - { id: 10401, in_wird: true }                  # Stopping at a Place
+  - { id: 10501, in_wird: true }                  # On the Way Home
+  - { id: 3401, in_wird: true }                   # Anxiety and Sorrow
+  - { id: 3501, in_wird: true }                   # Distress
+  - { id: 3601 }                                  # Facing an Enemy or Ruler
+  - { id: 3701 }                                  # Fear of an Unjust Ruler
+  - { id: 3801 }                                  # Praying Against Enemies
+  - { id: 3901 }                                  # Fearing a Hostile Group
+  - { id: 4101, in_wird: true }                   # Paying Off a Debt
+  - { id: 4301, in_wird: true }                   # Facing a Difficulty
+  - { id: 4601, in_wird: true }                   # Facing a Setback
+  - { id: 5301, in_wird: true }                   # Struck by Calamity
+  - { id: 12601, in_wird: true }                  # Being Startled
+  - { id: 4001, in_wird: true }                   # Doubts in Faith
+  - { id: 4201 }                                  # Whispers in Prayer
+  - { id: 4401, in_wird: true }                   # After a Sin
+  - { id: 4501, in_wird: true }                   # Warding Off Satan
+  - { id: 8201, in_wird: true }                   # Anger
+  - { id: 8801, in_wird: true }                   # Protection from the Dajjal
+  - { id: 9201, in_wird: true }                   # Fear of Shirk
+  - { id: 9401, in_wird: true }                   # Bad Omens
+  - { id: 10601, in_wird: true }                  # Good or Bad News
+  - { id: 12201, in_wird: true }                  # Amazement and Delight
+  - { id: 12301, in_wird: true }                  # Prostration of Thanks
+  - { id: 12501, in_wird: true }                  # Admiring Something
+  - { id: 12801, in_wird: true }                  # Against Devils’ Plots
+  - { id: 4901, in_wird: true }                   # Visiting the Sick
+  - { id: 5101 }                                  # Facing Death
+  - { id: 5201 }                                  # Beside the Dying
+  - { id: 5401 }                                  # Closing the Deceased’s Eyes
+  - { id: 5501 }                                  # Funeral Prayer
+  - { id: 5601 }                                  # Funeral Prayer for a Child
+  - { id: 5701, in_wird: true }                   # Offering Condolences
+  - { id: 5801 }                                  # Lowering into the Grave
+  - { id: 5901 }                                  # After the Burial
+  - { id: 6001, in_wird: true }                   # Visiting the Graves
+  - { id: 12401, in_wird: true }                  # Feeling Pain
+  - { id: 7301, in_wird: true }                   # Breaking Fast as a Guest
+  - { id: 7401, in_wird: true }                   # Invited While Fasting
+  - { id: 7501, in_wird: true }                   # Insulted While Fasting
+  - { id: 11501 }                                 # Talbiyah
+  - { id: 11601 }                                 # Passing the Black Stone
+  - { id: 11701 }                                 # Between the Two Corners
+  - { id: 13003 }                                 # Safa and Marwah
+  - { id: 12001 }                                 # At Muzdalifah
+  - { id: 13004 }                                 # Stoning the Pillars
+  - { id: 12701 }                                 # Slaughtering a Sacrifice
+  - { id: 6101, in_wird: true }                   # Strong Wind
+  - { id: 6201, in_wird: true }                   # Thunder
+  - { id: 6301, in_wird: true }                   # Praying for Rain
+  - { id: 6401, in_wird: true }                   # Seeing Rain
+  - { id: 6501, in_wird: true }                   # After the Rain
+  - { id: 6601, in_wird: true }                   # Praying for Clear Skies

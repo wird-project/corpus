@@ -2,7 +2,7 @@
 -- language's file has these tables; a language other than Arabic adds its translation tables
 -- (translation-schema.sql).
 
-PRAGMA user_version = 3;
+PRAGMA user_version = 4;
 
 CREATE TABLE meta (
   key   TEXT PRIMARY KEY,
@@ -71,15 +71,19 @@ CREATE TABLE picture (
   position INTEGER NOT NULL                 -- order from dawn to night
 );
 
+-- The default_ columns are what a new reader starts with. The app copies them once; then they are the reader's.
 CREATE TABLE program (
-  id            INTEGER PRIMARY KEY,
-  collection_id INTEGER NOT NULL REFERENCES collection(id),
-  position      INTEGER NOT NULL,           -- order within its Collection
-  book_item     INTEGER,                    -- the item's number in the book, when it has one
-  picture       TEXT NOT NULL REFERENCES picture(name),
-  symbol        TEXT NOT NULL,              -- an SF Symbol's name, or custom: and the name of one the app draws
-  name          TEXT,
-  schedule      TEXT                        -- JSON, NULL for an occasional Program
+  id               INTEGER PRIMARY KEY,
+  collection_id    INTEGER NOT NULL REFERENCES collection(id),
+  position         INTEGER NOT NULL,        -- order within its Collection
+  book_item        INTEGER,                 -- the item's number in the book, when it has one
+  picture          TEXT NOT NULL REFERENCES picture(name),
+  symbol           TEXT NOT NULL,           -- an SF Symbol's name, or custom: and the name of one the app draws
+  name             TEXT,
+  schedule         TEXT,                    -- JSON, NULL for an occasional Program
+  default_position INTEGER NOT NULL,        -- order among all Programs, across the Collections
+  default_in_wird  INTEGER NOT NULL,        -- 1: in the reader's Wird from the start
+  default_reminder INTEGER NOT NULL         -- 1: its reminder starts on, also when it is added later
 );
 
 CREATE TABLE practice (

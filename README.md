@@ -7,6 +7,7 @@ The adhkar, the hadith and the Collections that the app ships, with the build th
 - `data/collections/<slug>/`: one folder per Collection: `meta.yaml` (its name, colour and Program order) and one `NNNN.yaml` per Program. Folders sort into the app's order, so each name starts with its position (`01-day-night`). Today's ten Collections split Ḥiṣn al-Muslim, by al-Qaḥṭānī, by occasion.
 - `data/pictures.yaml`: the names of the pictures a Program can wear. Every Program names one, and the build refuses a name that is not listed. The images are in the app.
 - `data/symbols.yaml`: the names of the symbols a Program can use: SF Symbols, and `custom:` ones the app draws itself. Every Program names one, and the build refuses a name that is not listed. The custom drawings are in the app.
+- `data/wird.yaml`: what a new reader starts with. It lists every Program once, in the default order across the Collections, and says which are in the reader's Wird and which have their reminder on. The build refuses a Program left out, one that does not exist, and a reminder on a Program with no schedule.
 - `languages.yaml`: every language and its state, draft or published. Only the owner edits it.
 - `src/`: the build and its tests
 - `FORMAT.md`: the release files and their tables
@@ -34,6 +35,7 @@ The build writes `corpus-<lang>.sqlite` for each language `languages.yaml` marks
 1. Open a pull request that changes files under `data/`.
    A new picture goes into the app first, under its name, then into `data/pictures.yaml`. A picture's name never changes.
    A new symbol goes into `data/symbols.yaml` first: an SF Symbol by its exact name, which iOS 27 must have, or `custom:` and the name of one the app draws, which goes into the app first. A symbol's name never changes.
+   A new Program also takes a line in `data/wird.yaml`.
 2. CI runs the tests and checks the build against the latest release.
 3. A maintainer merges it into `main`.
 4. When `main` is ready to ship, a maintainer runs the release workflow by hand (Actions → release → Run workflow, or `gh workflow run release`). It builds release N, one more than the latest, and publishes its files and `corpus-manifest.json`. The app downloads the newest compatible release.

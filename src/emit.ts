@@ -6,7 +6,7 @@ import { schemaDir, type Corpora } from "./load";
 import { MANIFEST, publishedLanguages, stripTashkil, type Languages, type LoadedCollection, type Manifest, type Program } from "./schema";
 
 /** The version of the file format: FORMAT.md says what each one added. It goes up with every change to the format. */
-const FORMAT_VERSION = 3;
+const FORMAT_VERSION = 4;
 
 export const sha256 = (bytes: Uint8Array): string => Bun.CryptoHasher.hash("sha256", bytes, "hex");
 
@@ -68,7 +68,7 @@ async function emitCorpus(corpora: Corpora, lang: string, path: string, release:
   const collections = corpora.collections.map((c) => ({ ...c, programs: orderedPrograms(c) }));
   db.transaction(() => {
     writeAdhkarArabic(db, corpora);
-    writeCollectionsArabic(db, corpora.pictures, collections);
+    writeCollectionsArabic(db, corpora, collections);
     if (translated) {
       writeAdhkarTranslations(db, corpora, lang);
       writeCollectionsTranslations(db, collections, lang);
@@ -128,15 +128,17 @@ function orderedPrograms(c: LoadedCollection): Program[] {
   return c.meta.programs.flatMap((id) => byId.get(id) ?? []);
 }
 
-function writeCollectionsArabic(db: Database, pictures: string[], collections: LoadedCollection[]): void {
+function writeCollectionsArabic(db: Database, { pictures, wird }: Corpora, collections: LoadedCollection[]): void {
   const insPicture = db.prepare("INSERT INTO picture (name, position) VALUES (?, ?)");
   pictures.forEach((name, i) => insPicture.run(name, i + 1));
 
+  const defaults = new Map(wird.map((w, i) => [w.id, { ...w, position: i + 1 }]));
   const insCollection = db.prepare(
     "INSERT INTO collection (id, position, colour, name, name_meaning, author, description) VALUES (?, ?, ?, ?, ?, ?, ?)",
   );
   const insProgram = db.prepare(
-    "INSERT INTO program (id, collection_id, position, book_item, picture, symbol, name, schedule) VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+    `INSERT INTO program (id, collection_id, position, book_item, picture, symbol, name, schedule, default_position, default_in_wird, default_reminder)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
   );
   const insPractice = db.prepare(
     "INSERT INTO practice (id, program_id, position, selection, goal, proof) VALUES (?, ?, ?, ?, ?, ?)",
@@ -148,9 +150,11 @@ function writeCollectionsArabic(db: Database, pictures: string[], collections: L
       arabicOrNull(m.name), arabicOrNull(m.name_meaning), arabicOrNull(m.author), arabicOrNull(m.description),
     );
     c.programs.forEach((p, pi) => {
+      const d = defaults.get(p.id)!;
       insProgram.run(
         p.id, m.id, pi + 1, p.book_item ?? null, p.picture, p.symbol, arabicOrNull(p.name),
         p.schedule === undefined ? null : JSON.stringify(p.schedule),
+        d.position, d.in_wird, d.reminder,
       );
       p.practices.forEach((pr, pri) => {
         insPractice.run(

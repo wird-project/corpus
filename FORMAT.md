@@ -32,7 +32,7 @@ A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arab
 | --- | --- |
 | `collection` | `id`, `position` (order among Collections), `colour`, `name`, `name_meaning`, `author`, `description` |
 | `picture` | `name`, `position` (order from dawn to night): every picture a Program can wear. The app holds the images, under these names |
-| `program` | `id`, `collection_id`, `position` (order in its Collection), `book_item` (the item's number in the book), `picture` (a `picture.name`), `symbol` (one of those `data/symbols.yaml` lists: an SF Symbol's exact name, or `custom:` and the name of a symbol the app draws itself), `name`, `schedule` |
+| `program` | `id`, `collection_id`, `position` (order in its Collection), `book_item` (the item's number in the book), `picture` (a `picture.name`), `symbol` (one of those `data/symbols.yaml` lists: an SF Symbol's exact name, or `custom:` and the name of a symbol the app draws itself), `name`, `schedule`, `default_position`, `default_in_wird`, `default_reminder` |
 | `practice` | `id`, `program_id`, `position` (order in its Program), `selection`, `goal`, `proof` |
 
 `schedule`, `selection`, `goal` and `proof` are JSON:
@@ -41,6 +41,14 @@ A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arab
 - `selection`: `{ kind, … }`, one of `dhikr` (`dhikr_id`), `quran_ayah` (`ayah_id`), `quran_ayah_range` (`from_ayah_id`, `to_ayah_id`), `quran_surah` (`surah_id`), `quran_juz` (`juz_id`), `quran_surah_range` (`start_surah_id`, `count`), `quran_juz_range` (`start_juz_id`, `count`).
 - `goal`: `{ count, open }`, or NULL.
 - `proof`: an array of hadith ids.
+
+The `default_` columns are what a new reader starts with:
+
+- `default_position`: the Program's order among all Programs, across the Collections, from 1.
+- `default_in_wird`: 1 when it is in the reader's Wird from the start, else 0.
+- `default_reminder`: 1 when its reminder starts on, whether it is in the Wird from the start or the reader adds it later, else 0. It is always 0 for a Program with no schedule.
+
+An app copies them once, when the reader starts. From then on they are the reader's, and a later release's defaults never change them.
 
 `dhikr_id` and the hadith ids point into the `dhikr` and `hadith` tables of the same file.
 
@@ -60,8 +68,8 @@ A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arab
 
 ```json
 {
-  "format_version": 3,
-  "release": 11,
+  "format_version": 4,
+  "release": 13,
   "files": [{ "name": "corpus-ar.sqlite", "lang": "ar", "sha256": "…", "bytes": 1142784 }],
   "max_ids": { "dhikr": 295, "hadith": 353, "collection": 11, "program": 13004, "practice": 1300401 },
   "languages": { "ar": { "state": "published" }, "en": { "state": "published" }, "fr": { "state": "draft" } }
@@ -70,6 +78,6 @@ A dhikr is hadith-backed (rows in `dhikr_hadith`) or note-backed (a note in Arab
 
 `files` lists every file of the release: one per published language. `languages` lists every language in `languages.yaml` with its state, drafts included; a draft has no file yet. `max_ids` is the highest id of each kind in this release or any before it. `format_version` goes up with every change to the files' tables, columns or `meta` rows, or to the manifest's shape.
 
-Format 3, from release 11, adds `program.symbol`. Format 2, from release 10, adds the `picture` table and `program.picture`. Releases 1–9 are format 1.
+Format 4, from release 13, adds `program.default_position`, `program.default_in_wird` and `program.default_reminder`. Format 3, from release 11, adds `program.symbol`. Format 2, from release 10, adds the `picture` table and `program.picture`. Releases 1–9 are format 1.
 
 Releases 1–4 name the manifest `manifest.json` and have no `languages`, and their files have no `released`. Releases 2 and 3 split the tables between `adhkar-<lang>.sqlite` (the corpora) and `collections-<lang>.sqlite` (the Collections); release 2 names its Arabic files `adhkar.sqlite` and `collections.sqlite`, and its other languages' files hold the translation tables only. Their manifests and `meta` tables also give each file a `kind`, `adhkar` or `collections`.
